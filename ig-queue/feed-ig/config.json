@@ -869,19 +869,6 @@
       ]
     },
     {
-      "id": "mrcmwwgkcp42wpzyf-ig",
-      "matId": "rcmwwgkcp42wpzyf",
-      "tipo": "video",
-      "fmt": "reel",
-      "media": "ig-queue/feed/media/rcmwwgkcp42wpzyf.mp4",
-      "caption": "¿Probaste ese café cortado bien espumoso que te cambia el día al primer sorbo? ☕ Pasá a buscar tu cafetera Nero Essenza por Maipú 175, Agencia Albor. \n\n#neroessenza #cafe #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1795560622092,
-      "prov": "Clarin",
-      "shas": [
-        "3de52ee4fb52b49f94a23c14cf392af6c264ed56"
-      ]
-    },
-    {
       "id": "cmwxr95t2-ig",
       "matId": "rcmwxmyhdv0mp18w",
       "matIds": [
@@ -1031,7 +1018,8 @@
     "rcmwatfr3zfx4d4r",
     "rcmvzbmi68xxlvdo",
     "rcmvr08nxeykj1h9",
-    "rcmwxr779vnr847i"
+    "rcmwxr779vnr847i",
+    "rcmwwgkcp42wpzyf"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
