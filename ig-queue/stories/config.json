@@ -200,13 +200,6 @@
       "origen": "rcmwclosdvzhb8ry"
     },
     {
-      "id": "mweub8xgwzj",
-      "media": "ig-queue/stories/pool-p/mweub8xgwzj.jpg",
-      "tipo": "image",
-      "nombre": "coleccionesclarin-2026-11-12.webp",
-      "origen": "rcmwe2dopzkbcmkv"
-    },
-    {
       "id": "mweubd1si44",
       "media": "ig-queue/stories/pool-p/mweubd1si44.jpg",
       "tipo": "image",
@@ -610,7 +603,8 @@
     "rcmvjhi1vvlousc8",
     "rcmwwgkcp42wpzyf",
     "rcmwpagjdal320um",
-    "rcmwnx3bsxbivj41"
+    "rcmwnx3bsxbivj41",
+    "rcmwe2dopzkbcmkv"
   ],
   "rotar": {
     "ids": [
@@ -939,6 +933,7 @@
     "rcmvjhi1vvlousc8",
     "rcmwwgkcp42wpzyf",
     "rcmwpagjdal320um",
-    "rcmwnx3bsxbivj41"
+    "rcmwnx3bsxbivj41",
+    "rcmwe2dopzkbcmkv"
   ]
 }
