@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-11-28 09:00": "ok",
     "2026-11-28 15:30": "ok",
-    "2026-11-28 17:30": "ok"
+    "2026-11-28 17:30": "ok",
+    "2026-11-28 20:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -69,21 +70,22 @@
     "mwycksqmzi3",
     "mwyckxhs1q6",
     "mx0hs9bkzh0",
-    "mwycl27p9cb"
+    "mwycl27p9cb",
+    "mwycknpk6c7"
   ],
-  "statsEl": "2026-11-28T22:01:53.216Z",
+  "statsEl": "2026-11-28T23:02:20.148Z",
   "stUltima": {
-    "cuando": "2026-11-28T22:01:44.397Z",
-    "franja": "17:30",
+    "cuando": "2026-11-28T23:01:48.743Z",
+    "franja": "20:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-28T22:01:30.113Z",
+    "cuando": "2026-11-28T23:01:36.533Z",
     "cola": 71,
     "enRepo": 70,
     "pendientes": [
-      "17:30"
+      "20:00"
     ]
   },
   "fdig": {
@@ -171,7 +173,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmvqqgjigs4t5n3-ig": "2026-10-29T22:01:59.001Z",
       "mrcmvqw4j9ncuo4l7-ig": "2026-10-30T01:02:18.629Z",
       "mrcmvv4ugay58g2am-ig": "2026-10-30T16:02:42.578Z",
       "mrcmvp3e1oalc1fe5-ig": "2026-10-30T21:02:32.392Z",
@@ -276,7 +277,8 @@
   },
   "fdfb": {
     "franjas": {
-      "2026-11-28 08:00": "ok"
+      "2026-11-28 08:00": "ok",
+      "2026-11-28 19:45": "ok"
     },
     "usados": [
       "cmvk52c23-fb",
@@ -350,11 +352,12 @@
       "mrcmwxr779vnr847i-fb",
       "mrcmvv4ugay58g2am-fb",
       "mrcmwzaujndhj87op-fb",
-      "mrcmwgbb6kcf5epba-fb"
+      "mrcmwgbb6kcf5epba-fb",
+      "mrcmx0k3f5ft10bf2-fb"
     ],
     "ultima": {
-      "cuando": "2026-11-28T11:01:34.324Z",
-      "franja": "08:00",
+      "cuando": "2026-11-28T23:02:13.087Z",
+      "franja": "19:45",
       "ok": 1,
       "fallos": 0
     },
@@ -418,10 +421,12 @@
       "mrcmwxr779vnr847i-fb": "2026-11-27T00:01:45.151Z",
       "mrcmvv4ugay58g2am-fb": "2026-11-27T11:03:03.639Z",
       "mrcmwzaujndhj87op-fb": "2026-11-28T00:01:40.589Z",
-      "mrcmwgbb6kcf5epba-fb": "2026-11-28T11:01:34.324Z"
+      "mrcmwgbb6kcf5epba-fb": "2026-11-28T11:01:34.324Z",
+      "mrcmx0k3f5ft10bf2-fb": "2026-11-28T23:02:13.086Z"
     },
     "usadosDia": {
-      "mrcmwgbb6kcf5epba-fb": "2026-11-28"
+      "mrcmwgbb6kcf5epba-fb": "2026-11-28",
+      "mrcmx0k3f5ft10bf2-fb": "2026-11-28"
     },
     "carga": {
       "nivel": 1,
@@ -433,7 +438,7 @@
       "cambio": "2026-11-27"
     },
     "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 5 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 22:00 (noche) en lugar de 16:45.",
-    "ultimaProv": "La nación",
+    "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-11-28",
       "h": "22:00",
@@ -461,7 +466,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwycl27p9cb",
+  "stUltimaId": "mwycknpk6c7",
   "stPublicadoEn": {
     "mvl599jl55g": "2026-11-22T23:02:02.126Z",
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
@@ -525,12 +530,14 @@
     "mwycksqmzi3": "2026-11-27T23:01:53.148Z",
     "mwyckxhs1q6": "2026-11-28T12:01:46.958Z",
     "mx0hs9bkzh0": "2026-11-28T19:02:21.375Z",
-    "mwycl27p9cb": "2026-11-28T22:01:44.397Z"
+    "mwycl27p9cb": "2026-11-28T22:01:44.397Z",
+    "mwycknpk6c7": "2026-11-28T23:01:48.743Z"
   },
   "stUsadosDia": {
     "mwyckxhs1q6": "2026-11-28",
     "mx0hs9bkzh0": "2026-11-28",
-    "mwycl27p9cb": "2026-11-28"
+    "mwycl27p9cb": "2026-11-28",
+    "mwycknpk6c7": "2026-11-28"
   },
   "autoBase": {
     "feed-ig/config.json": {
