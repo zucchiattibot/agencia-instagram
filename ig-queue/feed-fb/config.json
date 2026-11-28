@@ -956,19 +956,6 @@
       ]
     },
     {
-      "id": "mrcmwwgkcp42wpzyf-fb",
-      "matId": "rcmwwgkcp42wpzyf",
-      "tipo": "video",
-      "fmt": "reel",
-      "media": "ig-queue/feed/media/rcmwwgkcp42wpzyf.mp4",
-      "caption": "El cafecito de la mañana rinde mucho más cuando sale con esa espumita perfecta que te levanta de inmediato en cualquier momento del día ☕ Te esperamos\n en Maipú 175, Agencia Albor para que veas cómo funciona esta maravilla.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1795560622092,
-      "prov": "Clarin",
-      "shas": [
-        "3de52ee4fb52b49f94a23c14cf392af6c264ed56"
-      ]
-    },
-    {
       "id": "cmwxr95t2-fb",
       "matId": "rcmwxmyhdv0mp18w",
       "matIds": [
@@ -1110,7 +1097,8 @@
     "rcmwatfr3zfx4d4r",
     "rcmvzbmi68xxlvdo",
     "rcmvr08nxeykj1h9",
-    "rcmwxr779vnr847i"
+    "rcmwxr779vnr847i",
+    "rcmwwgkcp42wpzyf"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
