@@ -214,23 +214,6 @@
       "ord": 1792610600619
     },
     {
-      "id": "cmvk52c23-ig",
-      "matId": "rcmvk22n2tbhwzkv",
-      "matIds": [
-        "rcmvk22n2tbhwzkv",
-        "rcmvk22hky3wautu"
-      ],
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmvk22n2tbhwzkv.jpg",
-      "medias": [
-        "ig-queue/feed/media/rcmvk22n2tbhwzkv.jpg",
-        "ig-queue/feed/media/rcmvk22hky3wautu.jpg"
-      ],
-      "caption": "Cortar verduras sin renegar y preparar recetas ricas ahora es mucho más fácil con el cuchillo multiuso y el recetario que trae la entrega de Santiago Giorgini. Pasá por Agencia Albor, Carlos Casares, y reservala antes de que vuele.\n\n#santiagogiorgini #recetas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1792704773998
-    },
-    {
       "id": "mrcmvi6y6jv2e815k-ig",
       "matId": "rcmvi6y6jv2e815k",
       "tipo": "image",
@@ -974,7 +957,8 @@
     "rcmwpagjdal320um",
     "rcmwnx3bsxbivj41",
     "rcmwe2dopzkbcmkv",
-    "rcmvvax283ikddiz"
+    "rcmvvax283ikddiz",
+    "rcmvk22n2tbhwzkv"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
