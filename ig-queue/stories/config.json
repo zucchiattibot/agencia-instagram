@@ -382,13 +382,6 @@
       "origen": "rcmwm7lsykmd3wp4"
     },
     {
-      "id": "mwmbo3ygh0c",
-      "media": "ig-queue/stories/pool-p/mwmbo3ygh0c.jpg",
-      "tipo": "image",
-      "nombre": "camera_17950116520831824660308710026197.jpg",
-      "origen": "rcmwm7lib9hk7735"
-    },
-    {
       "id": "mwmbo7gocyz",
       "media": "ig-queue/stories/pool-p/mwmbo7gocyz.jpg",
       "tipo": "image",
@@ -700,7 +693,8 @@
     "rcmt1l71t5zy1t6z",
     "rcmwwgkcm6qdlsds",
     "rcmvqm1wgtmobmxo",
-    "rcmwm7mhg3ubuo7s"
+    "rcmwm7mhg3ubuo7s",
+    "rcmwm7lib9hk7735"
   ],
   "rotar": {
     "ids": [
@@ -1015,6 +1009,7 @@
     "rcmwgi9n0hi5ye26",
     "rcmvjw5vgqq1prmt",
     "rcmvqm1wgtmobmxo",
-    "rcmwm7mhg3ubuo7s"
+    "rcmwm7mhg3ubuo7s",
+    "rcmwm7lib9hk7735"
   ]
 }
