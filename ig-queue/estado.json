@@ -4,9 +4,7 @@
   "stFranjas": {
     "2026-11-28 09:00": "ok",
     "2026-11-28 15:30": "ok",
-    "2026-11-28 17:30": {
-      "intentos": 1
-    }
+    "2026-11-28 17:30": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -70,17 +68,18 @@
     "mwyclsje1kk",
     "mwycksqmzi3",
     "mwyckxhs1q6",
-    "mx0hs9bkzh0"
+    "mx0hs9bkzh0",
+    "mwycl27p9cb"
   ],
-  "statsEl": "2026-11-28T21:01:39.963Z",
+  "statsEl": "2026-11-28T22:01:53.216Z",
   "stUltima": {
-    "cuando": "2026-11-28T21:01:30.186Z",
+    "cuando": "2026-11-28T22:01:44.397Z",
     "franja": "17:30",
-    "ok": 0,
-    "fallos": 1
+    "ok": 1,
+    "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-28T21:01:25.606Z",
+    "cuando": "2026-11-28T22:01:30.113Z",
     "cola": 71,
     "enRepo": 70,
     "pendientes": [
@@ -360,7 +359,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmvqqgjigs4t5n3-fb": "2026-10-29T21:01:42.946Z",
       "cmvqnd634-fb": "2026-10-29T23:01:54.146Z",
       "mrcmvvax283ikddiz-fb": "2026-10-30T20:02:23.789Z",
       "mrcmvqw4j9ncuo4l7-fb": "2026-10-30T23:02:45.556Z",
@@ -463,7 +461,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mx0hs9bkzh0",
+  "stUltimaId": "mwycl27p9cb",
   "stPublicadoEn": {
     "mvl599jl55g": "2026-11-22T23:02:02.126Z",
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
@@ -526,11 +524,13 @@
     "mwyclsje1kk": "2026-11-27T11:02:40.640Z",
     "mwycksqmzi3": "2026-11-27T23:01:53.148Z",
     "mwyckxhs1q6": "2026-11-28T12:01:46.958Z",
-    "mx0hs9bkzh0": "2026-11-28T19:02:21.375Z"
+    "mx0hs9bkzh0": "2026-11-28T19:02:21.375Z",
+    "mwycl27p9cb": "2026-11-28T22:01:44.397Z"
   },
   "stUsadosDia": {
     "mwyckxhs1q6": "2026-11-28",
-    "mx0hs9bkzh0": "2026-11-28"
+    "mx0hs9bkzh0": "2026-11-28",
+    "mwycl27p9cb": "2026-11-28"
   },
   "autoBase": {
     "feed-ig/config.json": {
@@ -667,6 +667,5 @@
       "t": "2026-11-25T19:01:54.749Z"
     }
   },
-  "stInfoPrueba": "Prueba de cantidad hoy: una tanda menos (19:30) para comparar el alcance.",
-  "stError": "The media with 18,137,433,685,670,222 cannot be found. (código 24)"
+  "stInfoPrueba": "Prueba de cantidad hoy: una tanda menos (19:30) para comparar el alcance."
 }
