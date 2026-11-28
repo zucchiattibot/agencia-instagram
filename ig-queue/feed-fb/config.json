@@ -217,23 +217,6 @@
       "ord": 1792610662744
     },
     {
-      "id": "cmvk52c23-fb",
-      "matId": "rcmvk22n2tbhwzkv",
-      "matIds": [
-        "rcmvk22n2tbhwzkv",
-        "rcmvk22hky3wautu"
-      ],
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmvk22n2tbhwzkv.jpg",
-      "medias": [
-        "ig-queue/feed/media/rcmvk22n2tbhwzkv.jpg",
-        "ig-queue/feed/media/rcmvk22hky3wautu.jpg"
-      ],
-      "caption": "Ya está disponible la entrega N° 3 de la colección Cocina en Familia. En esta oportunidad vas a encontrar el cuchillo multiuso acompañado de su recetario para sumar practicidad a tus preparaciones diarias. 🔪🍳\n\nRecordá que podés consultarnos por mensaje privado o escribirnos a nuestro WhatsApp para encargar la tuya o pasar a buscarla por Agencia Albor en Carlos Casares. ¡Te esperamos!\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1792704786895
-    },
-    {
       "id": "mrcmvi6y6jv2e815k-fb",
       "matId": "rcmvi6y6jv2e815k",
       "tipo": "image",
@@ -402,6 +385,16 @@
       "media": "ig-queue/feed/media/rcmvv4ugay58g2am.mp4",
       "caption": "Renová tus hornallas con ollas que no se pegan y tienen fondo de silicona antigolpes. 🍲 Para cocinar con la comodidad que te mereces todos los días en Carlos Casares, escribinos y reservá tu set por mensaje privado.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "ord": 1793374856405,
+      "prov": "Clarín"
+    },
+    {
+      "id": "mrcmvvax283ikddiz-fb",
+      "matId": "rcmvvax283ikddiz",
+      "tipo": "video",
+      "fmt": "reel",
+      "media": "ig-queue/feed/media/rcmvvax283ikddiz.mp4",
+      "caption": "¿Se acerca un cumpleaños o querés hacerle un regalo súper útil a alguien que ama cocinar? 🎁 Con este set de cuchillos y tijeras de alta gama vas a quedar 10 puntos, porque cortar carne o verduras va a ser un placer y te dura toda la vida. Escribinos un mensaje privado o pasá a vernos por Agencia Albor, Carlos Casares.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1793384700393,
       "prov": "Clarín"
     },
     {
@@ -1065,7 +1058,7 @@
     "rcmwpagjdal320um",
     "rcmwnx3bsxbivj41",
     "rcmwe2dopzkbcmkv",
-    "rcmvvax283ikddiz"
+    "rcmvk22n2tbhwzkv"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
