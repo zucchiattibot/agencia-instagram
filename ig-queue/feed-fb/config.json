@@ -190,15 +190,6 @@
   ],
   "pool": [
     {
-      "id": "mrcmvjw60jjyli615-fb",
-      "matId": "rcmvjw60jjyli615",
-      "tipo": "video",
-      "fmt": "reel",
-      "media": "ig-queue/feed/media/rcmvjw60jjyli615.mp4",
-      "caption": "Renovar las hornallas de casa con ollas y sartenes de buena calidad que no se pegan y se limpian al instante cambia por completo el ritmo de todos los días. 🍳 Si querés dejar la cocina a punto con este set completo, mandanos un mensaje privado o escribinos a nuestro WhatsApp para encargar la tuya sin vueltas. Te esperamos en Agencia Albor, Carlos Casares.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1792696954194
-    },
-    {
       "id": "mrcmvjw5vgqq1prmt-fb",
       "matId": "rcmvjw5vgqq1prmt",
       "tipo": "video",
@@ -322,6 +313,16 @@
       "media": "ig-queue/feed/media/rcmvqw4j9ncuo4l7.mp4",
       "caption": "Renová las hornallas de casa con un diseño alemán que aguanta todo y te hace lucir como un chef profesional 🍳✨\n\nEscribinos al WhatsApp y te contamos cómo encargarla en Agencia Albor, Carlos Casares.\n\n#soklingen #ollas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "ord": 1793118302288
+    },
+    {
+      "id": "mrcmvv4ugay58g2am-fb",
+      "matId": "rcmvv4ugay58g2am",
+      "tipo": "video",
+      "fmt": "reel",
+      "media": "ig-queue/feed/media/rcmvv4ugay58g2am.mp4",
+      "caption": "Renová tus hornallas con ollas que no se pegan y tienen fondo de silicona antigolpes. 🍲 Para cocinar con la comodidad que te mereces todos los días en Carlos Casares, escribinos y reservá tu set por mensaje privado.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1793374856405,
+      "prov": "Clarín"
     },
     {
       "id": "mrcmvvax283ikddiz-fb",
@@ -999,7 +1000,7 @@
     "rcmvp3dmrgv06grk",
     "rcmvci9b9wxht7er",
     "rcmvl9eh2gjav6ib",
-    "rcmvv4ugay58g2am"
+    "rcmvjw60jjyli615"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
