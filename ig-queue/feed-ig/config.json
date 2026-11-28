@@ -187,15 +187,6 @@
   ],
   "pool": [
     {
-      "id": "mrcmvjw60jjyli615-ig",
-      "matId": "rcmvjw60jjyli615",
-      "tipo": "video",
-      "fmt": "reel",
-      "media": "ig-queue/feed/media/rcmvjw60jjyli615.mp4",
-      "caption": "¿Te imaginás cocinar sin que se te pegue absolutamente nada y limpiar en dos segundos cuando terminás? 🍳 Esta batería de cocina viene con tapas de vidrio templado y borde de silicona para que te dure años en la mesada. Pasá por Agencia Albor, Carlos Casares y llevatela.\n#bateria #carloscasares #cocina\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1792696868956
-    },
-    {
       "id": "mrcmvjw5vgqq1prmt-ig",
       "matId": "rcmvjw5vgqq1prmt",
       "tipo": "video",
@@ -899,7 +890,8 @@
     "rcmvp3dmrgv06grk",
     "rcmvci9b9wxht7er",
     "rcmvl9eh2gjav6ib",
-    "rcmvv4ugay58g2am"
+    "rcmvv4ugay58g2am",
+    "rcmvjw60jjyli615"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
