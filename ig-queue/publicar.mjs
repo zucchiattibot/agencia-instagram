@@ -1,4 +1,4 @@
-// ig-motor-v61
+// ig-motor-v62
 // Publica en Instagram lo que esté programado y ya llegó a su hora.
 // Lo ejecuta GitHub Actions cada ~10 minutos (.github/workflows/ig-publicar.yml). No usa librerías externas.
 import fs from 'node:fs';
@@ -1235,12 +1235,13 @@ function armarItemFeed(id, link, fecha, titulo, html, meds, extraHtml) {
   }
   // v61: CARRUSELES. rss.app suele mandar como adjunto solo la portada y poner TODAS las fotos como <img> dentro del contenido.
   // Se leen las <img> de todo el contenido (descripción + content:encoded); si hay más fotos ahí que en los adjuntos, se usan esas.
-  const clave = (u) => String(u || '').split('#')[0].split('?')[0];
+  const clave = (u) => { const s = String(u || '').split('#')[0], i = s.indexOf('?'); if (i < 0) return s; const base = s.slice(0, i), mq = s.slice(i + 1).match(/(?:^|&)(?:url|src|u|image|img|file|media|path|link)=([^&]+)/i); if (!mq) return base; let v = mq[1]; try { v = decodeURIComponent(v); } catch (e) {} return base + '|' + v.split('?')[0]; }; // v62: si las fotos se distinguen por un parámetro (url=...), no se pisan entre sí
   const imgsHtml = [], vi = new Set();
   for (const bloque of [h, String(extraHtml || '')]) {
     for (const m of bloque.matchAll(/<img\b[^>]*>/gi)) {
       const tag = m[0];
-      const u = xmlDec((tag.match(/\s(?:src|data-src)=["']([^"']+)["']/i) || [])[1] || '');
+      let u = xmlDec((tag.match(/\s(?:src|data-src)=["']([^"']+)["']/i) || [])[1] || '');
+      if (!u || /^data:/i.test(u)) { const ss = (tag.match(/\s(?:srcset|data-srcset)=["']([^"']+)["']/i) || [])[1]; if (ss) u = xmlDec(ss.split(',').pop().trim().split(/\s+/)[0]); }
       if (!u || /^data:/i.test(u) || /emoji|twemoji|\/avatar|profile_pic/i.test(u)) continue;
       const w = parseInt((tag.match(/\swidth=["']?(\d+)/i) || [])[1] || '0', 10); if (w && w < 120) continue;
       const k = clave(u); if (vi.has(k)) continue; vi.add(k); imgsHtml.push({ url: u, video: false });
