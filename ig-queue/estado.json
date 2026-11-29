@@ -1,7 +1,9 @@
 {
   "tokenRenovado": "2026-11-06T01:01:31.066Z",
   "latido": "2026-11-21T03:01:27.235Z",
-  "stFranjas": {},
+  "stFranjas": {
+    "2026-11-29 08:45": "ok"
+  },
   "stUsados": [
     "mvig7p62n3p",
     "mvjo0vz4xbo",
@@ -42,20 +44,23 @@
     "mwyckxhs1q6",
     "mx0hs9bkzh0",
     "mwycl27p9cb",
-    "mwycknpk6c7"
+    "mwycknpk6c7",
+    "mwzjinwcmif"
   ],
-  "statsEl": "2026-11-29T11:02:08.522Z",
+  "statsEl": "2026-11-29T12:01:16.001Z",
   "stUltima": {
-    "cuando": "2026-11-28T23:01:48.743Z",
-    "franja": "20:00",
+    "cuando": "2026-11-29T12:01:06.808Z",
+    "franja": "08:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-29T11:01:30.423Z",
+    "cuando": "2026-11-29T12:00:52.715Z",
     "cola": 46,
     "enRepo": 46,
-    "pendientes": []
+    "pendientes": [
+      "08:45"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -280,7 +285,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-11-29",
@@ -313,7 +318,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwycknpk6c7",
+  "stUltimaId": "mwzjinwcmif",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -354,9 +359,12 @@
     "mwyckxhs1q6": "2026-11-28T12:01:46.958Z",
     "mx0hs9bkzh0": "2026-11-28T19:02:21.375Z",
     "mwycl27p9cb": "2026-11-28T22:01:44.397Z",
-    "mwycknpk6c7": "2026-11-28T23:01:48.743Z"
+    "mwycknpk6c7": "2026-11-28T23:01:48.743Z",
+    "mwzjinwcmif": "2026-11-29T12:01:06.808Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mwzjinwcmif": "2026-11-29"
+  },
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-11-25T19:01:54.718Z",
