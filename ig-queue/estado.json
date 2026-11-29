@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-11-06T01:01:31.066Z",
   "latido": "2026-11-21T03:01:27.235Z",
   "stFranjas": {
-    "2026-11-29 08:45": "ok"
+    "2026-11-29 08:45": "ok",
+    "2026-11-29 13:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -45,20 +46,23 @@
     "mx0hs9bkzh0",
     "mwycl27p9cb",
     "mwycknpk6c7",
-    "mwzjinwcmif"
+    "mwzjinwcmif",
+    "mwzjifx9297"
   ],
-  "statsEl": "2026-11-29T15:01:37.570Z",
+  "statsEl": "2026-11-29T16:01:51.014Z",
   "stUltima": {
-    "cuando": "2026-11-29T12:01:06.808Z",
-    "franja": "08:45",
+    "cuando": "2026-11-29T16:01:40.357Z",
+    "franja": "13:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-29T15:01:31.569Z",
+    "cuando": "2026-11-29T16:01:28.226Z",
     "cola": 46,
     "enRepo": 46,
-    "pendientes": []
+    "pendientes": [
+      "13:00"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -317,7 +321,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwzjinwcmif",
+  "stUltimaId": "mwzjifx9297",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -359,10 +363,12 @@
     "mx0hs9bkzh0": "2026-11-28T19:02:21.375Z",
     "mwycl27p9cb": "2026-11-28T22:01:44.397Z",
     "mwycknpk6c7": "2026-11-28T23:01:48.743Z",
-    "mwzjinwcmif": "2026-11-29T12:01:06.808Z"
+    "mwzjinwcmif": "2026-11-29T12:01:06.808Z",
+    "mwzjifx9297": "2026-11-29T16:01:40.357Z"
   },
   "stUsadosDia": {
-    "mwzjinwcmif": "2026-11-29"
+    "mwzjinwcmif": "2026-11-29",
+    "mwzjifx9297": "2026-11-29"
   },
   "autoBase": {
     "feed-ig/config.json": {
@@ -464,7 +470,12 @@
     "de": "15:00",
     "tramo": "mediodía"
   },
-  "stPruebaRec": [],
+  "stPruebaRec": [
+    {
+      "t": "2026-11-29T16:01:40.357Z",
+      "tramo": "mediodía"
+    }
+  ],
   "agendaInicial": {
     "stories/config.json": "ya-tenia",
     "feed-ig/config.json": "ya-tenia",
