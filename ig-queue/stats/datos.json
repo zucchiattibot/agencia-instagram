@@ -1396,25 +1396,25 @@
       "t": "2026-11-28T12:01:39+0000",
       "tipo": "IMAGE",
       "a": 75,
-      "v": 91
+      "v": 92
     },
     "18084433400340989": {
       "t": "2026-11-28T19:01:51+0000",
       "tipo": "VIDEO",
-      "a": 64,
-      "v": 67
+      "a": 65,
+      "v": 68
     },
     "17990635596086835": {
       "t": "2026-11-28T22:01:36+0000",
       "tipo": "IMAGE",
       "a": 53,
-      "v": 55
+      "v": 56
     },
     "17997179222848881": {
       "t": "2026-11-28T23:01:42+0000",
       "tipo": "IMAGE",
       "a": 48,
-      "v": 49
+      "v": 50
     }
   },
   "seguidores": {
@@ -1475,13 +1475,13 @@
     "follows_count": 668,
     "media_count": 687,
     "id": "28888466970748824",
-    "el": "2026-11-29T06:01:25.766Z"
+    "el": "2026-11-29T07:01:31.779Z"
   },
   "res30": {
-    "reach": 2612,
-    "views": 20534,
-    "profile_views": 82,
-    "accounts_engaged": 91
+    "reach": 2341,
+    "views": 19562,
+    "profile_views": 79,
+    "accounts_engaged": 79
   },
   "posts": [
     {
@@ -1492,8 +1492,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Volver a conectar con uno mismo y sanar los vínculos requiere herramientas claras y mucha lectura consciente. 📖 Encontrá este ejemplar de Alaleh Nejafian pasando por Agencia Albor, Carlos Casares. \n\nMandanos un mensaje con la palabra VINCULO y te lo separamos.\n\n#elamorcontratodo #alalehnejafian #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 27,
-      "views": 55,
+      "reach": 28,
+      "views": 58,
       "saved": 0,
       "shares": 0
     },
@@ -1531,8 +1531,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás cuando en casa se afilaban los cuchillos a mano y cada corte salía impecable? 🔪 Volvé a esa costumbre que nunca falla y dejá tus utensilios listos para preparar cualquier receta. Pasá por Maipú 175, Agencia Albor, Maipú 175, y reservá tu pieza de la colección Cocina fácil y casera. Comentá AFILADO y te paso más info por mensaje.\n\n#cocinafacilycasera #cuchillos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 26,
-      "views": 36,
+      "reach": 27,
+      "views": 37,
       "saved": 0,
       "shares": 0
     },
@@ -2837,7 +2837,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-11-29T06:01:31.948Z",
+  "actualizado": "2026-11-29T07:01:36.110Z",
   "aud": {
     "edad": [
       {
