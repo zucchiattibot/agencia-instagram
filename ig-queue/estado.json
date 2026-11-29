@@ -1,12 +1,7 @@
 {
   "tokenRenovado": "2026-11-06T01:01:31.066Z",
   "latido": "2026-11-21T03:01:27.235Z",
-  "stFranjas": {
-    "2026-11-28 09:00": "ok",
-    "2026-11-28 15:30": "ok",
-    "2026-11-28 17:30": "ok",
-    "2026-11-28 20:00": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvjo0vz4xbo",
@@ -49,7 +44,7 @@
     "mwycl27p9cb",
     "mwycknpk6c7"
   ],
-  "statsEl": "2026-11-29T02:01:36.554Z",
+  "statsEl": "2026-11-29T03:01:47.826Z",
   "stUltima": {
     "cuando": "2026-11-28T23:01:48.743Z",
     "franja": "20:00",
@@ -57,15 +52,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-29T02:01:27.185Z",
+    "cuando": "2026-11-29T03:01:28.332Z",
     "cola": 46,
     "enRepo": 46,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-11-28 11:00": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -142,29 +135,25 @@
       "mrcmwuv9omzh4pk7a-ig": "2026-11-27T02:01:40.274Z",
       "mrcmwzaujndhj87op-ig": "2026-11-27T22:02:03.147Z"
     },
-    "usadosDia": {
-      "cmvk5ixvr-ig": "2026-11-28"
-    },
+    "usadosDia": {},
     "carga": {
-      "nivel": 0,
-      "dia": "2026-11-28",
-      "extras": [],
-      "motivo": "las estadísticas no justifican cambiar la cantidad"
+      "nivel": 1,
+      "dia": "2026-11-29",
+      "extras": [
+        "21:00"
+      ],
+      "motivo": "hay material acumulado y publicar más no baja el alcance por publicación (101%)",
+      "cambio": "2026-11-29"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de cantidad hoy: una salida menos (21:15) para comparar el alcance por publicación.",
+    "infoCarga": "1 salida hoy (1 sumada por estadísticas), separadas al menos 2 h; 3 esperando (hay material acumulado y publicar más no baja el alcance por publicación (101%)).",
     "ultimaProv": "La nación",
     "prueba": {
-      "dia": "2026-11-28",
+      "dia": "2026-11-29",
       "h": "",
       "de": "",
       "tramo": ""
     },
-    "pruebaRec": [
-      {
-        "t": "2026-11-25T11:01:47.217Z",
-        "tramo": "primera mañana"
-      }
-    ],
+    "pruebaRec": [],
     "pruebaUlt": "2026-11-25",
     "repruebaUlt": "2026-11-25",
     "menos": {
@@ -180,15 +169,10 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ],
-    "infoMenos": "Prueba de cantidad hoy: una salida menos (21:15) para comparar el alcance por publicación."
+    ]
   },
   "fdfb": {
-    "franjas": {
-      "2026-11-28 08:00": "ok",
-      "2026-11-28 19:45": "ok",
-      "2026-11-28 22:00": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -280,27 +264,23 @@
       "mrcmx0k3f5ft10bf2-fb": "2026-11-28T23:02:13.086Z",
       "mrcmvl9fcivg188e4-fb": "2026-11-29T01:01:48.341Z"
     },
-    "usadosDia": {
-      "mrcmwgbb6kcf5epba-fb": "2026-11-28",
-      "mrcmx0k3f5ft10bf2-fb": "2026-11-28",
-      "mrcmvl9fcivg188e4-fb": "2026-11-28"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-11-28",
+      "dia": "2026-11-29",
       "extras": [
         "08:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 22:00 (noche) en lugar de 16:45.",
+    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-11-28",
-      "h": "22:00",
-      "de": "16:45",
-      "tramo": "noche"
+      "dia": "2026-11-29",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [
       {
@@ -370,12 +350,7 @@
     "mwycl27p9cb": "2026-11-28T22:01:44.397Z",
     "mwycknpk6c7": "2026-11-28T23:01:48.743Z"
   },
-  "stUsadosDia": {
-    "mwyckxhs1q6": "2026-11-28",
-    "mx0hs9bkzh0": "2026-11-28",
-    "mwycl27p9cb": "2026-11-28",
-    "mwycknpk6c7": "2026-11-28"
-  },
+  "stUsadosDia": {},
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-11-25T19:01:54.718Z",
@@ -471,10 +446,10 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-11-25T19:01:54.718Z",
   "stPrueba": {
-    "dia": "2026-11-28",
-    "h": "",
-    "de": "",
-    "tramo": ""
+    "dia": "2026-11-29",
+    "h": "13:00",
+    "de": "15:00",
+    "tramo": "mediodía"
   },
   "stPruebaRec": [],
   "agendaInicial": {
@@ -482,8 +457,8 @@
     "feed-ig/config.json": "ya-tenia",
     "feed-fb/config.json": "ya-tenia"
   },
-  "stPruebaUlt": "2026-11-15",
-  "stRepruebaUlt": "2026-11-15",
+  "stPruebaUlt": "2026-11-29",
+  "stRepruebaUlt": "2026-11-29",
   "provUlt": {
     "cuando": "2026-11-28T15:01:38.633Z",
     "n": 1
@@ -511,5 +486,5 @@
       "t": "2026-11-25T19:01:54.749Z"
     }
   },
-  "stInfoPrueba": "Prueba de cantidad hoy: una tanda menos (19:30) para comparar el alcance."
+  "stInfoPrueba": "Prueba de horario hoy: 13:00 (mediodía) en lugar de 15:00."
 }
