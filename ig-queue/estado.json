@@ -51,7 +51,7 @@
     "mwzjifx9297",
     "mwzjhzl1152"
   ],
-  "statsEl": "2026-11-29T21:01:55.514Z",
+  "statsEl": "2026-11-29T22:01:34.783Z",
   "stUltima": {
     "cuando": "2026-11-29T21:01:45.443Z",
     "franja": "18:00",
@@ -59,12 +59,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-29T21:01:28.628Z",
+    "cuando": "2026-11-29T22:01:27.885Z",
     "cola": 46,
     "enRepo": 46,
-    "pendientes": [
-      "18:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},
