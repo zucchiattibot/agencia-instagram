@@ -44,7 +44,7 @@
     "mwycl27p9cb",
     "mwycknpk6c7"
   ],
-  "statsEl": "2026-11-29T04:01:32.089Z",
+  "statsEl": "2026-11-29T05:01:37.255Z",
   "stUltima": {
     "cuando": "2026-11-28T23:01:48.743Z",
     "franja": "20:00",
@@ -52,7 +52,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-29T04:01:25.337Z",
+    "cuando": "2026-11-29T05:01:28.834Z",
     "cola": 46,
     "enRepo": 46,
     "pendientes": []
