@@ -1401,32 +1401,32 @@
     "18084433400340989": {
       "t": "2026-11-28T19:01:51+0000",
       "tipo": "VIDEO",
-      "a": 80,
-      "v": 87
+      "a": 83,
+      "v": 90
     },
     "17990635596086835": {
       "t": "2026-11-28T22:01:36+0000",
       "tipo": "IMAGE",
-      "a": 73,
-      "v": 79
+      "a": 77,
+      "v": 82
     },
     "17997179222848881": {
       "t": "2026-11-28T23:01:42+0000",
       "tipo": "IMAGE",
-      "a": 67,
-      "v": 71
+      "a": 71,
+      "v": 75
     },
     "18041298563894094": {
       "t": "2026-11-29T12:00:58+0000",
       "tipo": "IMAGE",
-      "a": 41,
-      "v": 46
+      "a": 46,
+      "v": 51
     },
     "18120797425813717": {
       "t": "2026-11-29T16:01:34+0000",
       "tipo": "IMAGE",
-      "a": 8,
-      "v": 11
+      "a": 22,
+      "v": 24
     }
   },
   "seguidores": {
@@ -1487,11 +1487,11 @@
     "follows_count": 668,
     "media_count": 687,
     "id": "28888466970748824",
-    "el": "2026-11-29T17:01:31.511Z"
+    "el": "2026-11-29T18:01:33.406Z"
   },
   "res30": {
     "reach": 2350,
-    "views": 19705,
+    "views": 19744,
     "profile_views": 79,
     "accounts_engaged": 79
   },
@@ -1504,8 +1504,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Volver a conectar con uno mismo y sanar los vínculos requiere herramientas claras y mucha lectura consciente. 📖 Encontrá este ejemplar de Alaleh Nejafian pasando por Agencia Albor, Carlos Casares. \n\nMandanos un mensaje con la palabra VINCULO y te lo separamos.\n\n#elamorcontratodo #alalehnejafian #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 29,
-      "views": 63,
+      "reach": 31,
+      "views": 69,
       "saved": 0,
       "shares": 0
     },
@@ -2849,7 +2849,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-11-29T17:01:36.206Z",
+  "actualizado": "2026-11-29T18:01:37.958Z",
   "aud": {
     "edad": [
       {
