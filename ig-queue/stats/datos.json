@@ -1437,32 +1437,32 @@
     "18098978567149601": {
       "t": "2026-11-29T23:01:47+0000",
       "tipo": "IMAGE",
-      "a": 92,
-      "v": 99
+      "a": 93,
+      "v": 100
     },
     "18077590400504433": {
       "t": "2026-11-29T22:55:35+0000",
       "tipo": "IMAGE",
-      "a": 91,
-      "v": 100
+      "a": 94,
+      "v": 102
     },
     "18387047962231685": {
       "t": "2026-11-30T11:02:07+0000",
       "tipo": "VIDEO",
-      "a": 64,
-      "v": 70
+      "a": 66,
+      "v": 71
     },
     "18418749382093184": {
       "t": "2026-11-30T12:02:28+0000",
       "tipo": "VIDEO",
-      "a": 59,
-      "v": 64
+      "a": 60,
+      "v": 65
     },
     "18318670738303550": {
       "t": "2026-11-30T20:01:36+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 9,
+      "v": 14
     }
   },
   "seguidores": {
@@ -1522,17 +1522,30 @@
     "username": "agenciaalbor",
     "followers_count": 1401,
     "follows_count": 668,
-    "media_count": 689,
+    "media_count": 690,
     "id": "28888466970748824",
-    "el": "2026-11-30T20:01:47.271Z"
+    "el": "2026-11-30T21:02:17.536Z"
   },
   "res30": {
     "reach": 2258,
-    "views": 19815,
+    "views": 19849,
     "profile_views": 78,
     "accounts_engaged": 70
   },
   "posts": [
+    {
+      "id": "18083242397396091",
+      "timestamp": "2026-11-30T21:02:04+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgYUqh4hn41/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18129491125931845",
       "timestamp": "2026-11-30T12:03:07+0000",
@@ -1568,7 +1581,7 @@
       "comments_count": 0,
       "caption": "Volver a conectar con uno mismo y sanar los vínculos requiere herramientas claras y mucha lectura consciente. 📖 Encontrá este ejemplar de Alaleh Nejafian pasando por Agencia Albor, Carlos Casares. \n\nMandanos un mensaje con la palabra VINCULO y te lo separamos.\n\n#elamorcontratodo #alalehnejafian #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 38,
-      "views": 81,
+      "views": 82,
       "saved": 0,
       "shares": 0
     },
@@ -1594,7 +1607,7 @@
       "comments_count": 0,
       "caption": "Las tardes de taller en casa tienen otra emoción cuando hay que ajustar cada tuerca y dar forma a este clásico de siempre. 🔧\n\nNo te quedes sin tu kit: reservalo mandándonos un mensaje directo y pasá a retirarlo por Maipú 175, Agencia Albor. \n\n#MeccanoMasters #armables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 12,
-      "views": 33,
+      "views": 35,
       "saved": 1,
       "shares": 0
     },
@@ -1632,8 +1645,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Querés llevar tu música al parque, a una juntada con amigos o simplemente escucharla fuerte mientras cocinas en casa? Con sonido potente, luces LED de colores y batería recargable, este parlante portátil es todo lo que necesitás para musicalizar cualquier momento sin depender de cables 🎶🔋\n\nPasá a buscarlo por Maipú 175, Agencia Albor. Mandanos un mensaje con la palabra RITMO y te guardamos el tuyo 🎸\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#parlanteportatil #sonidopotente #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 16,
-      "views": 40,
+      "reach": 17,
+      "views": 41,
       "saved": 0,
       "shares": 0
     },
@@ -2912,7 +2925,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-11-30T20:01:55.114Z",
+  "actualizado": "2026-11-30T21:02:25.268Z",
   "aud": {
     "edad": [
       {
