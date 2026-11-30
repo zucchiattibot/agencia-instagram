@@ -1437,32 +1437,32 @@
     "18098978567149601": {
       "t": "2026-11-29T23:01:47+0000",
       "tipo": "IMAGE",
-      "a": 93,
-      "v": 100
+      "a": 94,
+      "v": 101
     },
     "18077590400504433": {
       "t": "2026-11-29T22:55:35+0000",
       "tipo": "IMAGE",
-      "a": 94,
-      "v": 102
+      "a": 95,
+      "v": 103
     },
     "18387047962231685": {
       "t": "2026-11-30T11:02:07+0000",
       "tipo": "VIDEO",
-      "a": 66,
-      "v": 71
+      "a": 68,
+      "v": 74
     },
     "18418749382093184": {
       "t": "2026-11-30T12:02:28+0000",
       "tipo": "VIDEO",
-      "a": 60,
-      "v": 65
+      "a": 61,
+      "v": 68
     },
     "18318670738303550": {
       "t": "2026-11-30T20:01:36+0000",
       "tipo": "IMAGE",
-      "a": 9,
-      "v": 14
+      "a": 18,
+      "v": 22
     }
   },
   "seguidores": {
@@ -1524,13 +1524,13 @@
     "follows_count": 668,
     "media_count": 690,
     "id": "28888466970748824",
-    "el": "2026-11-30T21:02:17.536Z"
+    "el": "2026-11-30T22:01:33.696Z"
   },
   "res30": {
-    "reach": 2258,
-    "views": 19849,
+    "reach": 2264,
+    "views": 19880,
     "profile_views": 78,
-    "accounts_engaged": 70
+    "accounts_engaged": 71
   },
   "posts": [
     {
@@ -1541,8 +1541,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 4,
+      "views": 5,
       "saved": 0,
       "shares": 0
     },
@@ -1567,8 +1567,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Buscás una opción distinta para estimular la curiosidad de los chicos en casa? 🦒🔍\n\nDejá tu mensaje y te contamos cómo conseguirlo en Maipú 175, Agencia Albor.\n\n#juguetesinfantiles #carloscasares #Magnetix\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 25,
-      "views": 38,
+      "reach": 26,
+      "views": 39,
       "saved": 0,
       "shares": 0
     },
@@ -1606,8 +1606,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes de taller en casa tienen otra emoción cuando hay que ajustar cada tuerca y dar forma a este clásico de siempre. 🔧\n\nNo te quedes sin tu kit: reservalo mandándonos un mensaje directo y pasá a retirarlo por Maipú 175, Agencia Albor. \n\n#MeccanoMasters #armables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 12,
-      "views": 35,
+      "reach": 13,
+      "views": 36,
       "saved": 1,
       "shares": 0
     },
@@ -1646,7 +1646,7 @@
       "comments_count": 0,
       "caption": "¿Querés llevar tu música al parque, a una juntada con amigos o simplemente escucharla fuerte mientras cocinas en casa? Con sonido potente, luces LED de colores y batería recargable, este parlante portátil es todo lo que necesitás para musicalizar cualquier momento sin depender de cables 🎶🔋\n\nPasá a buscarlo por Maipú 175, Agencia Albor. Mandanos un mensaje con la palabra RITMO y te guardamos el tuyo 🎸\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#parlanteportatil #sonidopotente #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 17,
-      "views": 41,
+      "views": 42,
       "saved": 0,
       "shares": 0
     },
@@ -1697,8 +1697,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Hacer bizcochuelos perfectos y que no se pegue nada sin renegar con el molde viejo? Con este molde redondo de silicona premium de la entrega Nº3 de Super Repostería te olvidás de andar renegando con el fondo. 🧁 Reservalo hoy mismo y pasá a buscarlo por Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #moldesdesilicona #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 21,
-      "views": 31,
+      "reach": 22,
+      "views": 32,
       "saved": 0,
       "shares": 0
     },
@@ -2925,7 +2925,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-11-30T21:02:25.268Z",
+  "actualizado": "2026-11-30T22:01:40.212Z",
   "aud": {
     "edad": [
       {
