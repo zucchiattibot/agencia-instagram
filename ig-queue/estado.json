@@ -55,7 +55,7 @@
     "mwzjisitde6",
     "mwzji493wb7"
   ],
-  "statsEl": "2026-11-30T01:01:36.845Z",
+  "statsEl": "2026-11-30T02:01:31.513Z",
   "stUltima": {
     "cuando": "2026-11-29T23:01:54.003Z",
     "franja": "20:00",
@@ -63,7 +63,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-30T01:01:30.561Z",
+    "cuando": "2026-11-30T02:01:23.120Z",
     "cola": 46,
     "enRepo": 46,
     "pendientes": []
