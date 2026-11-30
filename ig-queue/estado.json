@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-11-06T01:01:31.066Z",
   "latido": "2026-11-21T03:01:27.235Z",
   "stFranjas": {
-    "2026-11-30 07:15": "ok"
+    "2026-11-30 07:15": "ok",
+    "2026-11-30 09:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -51,23 +52,25 @@
     "mwzjisitde6",
     "mwzji493wb7"
   ],
-  "statsEl": "2026-11-30T11:02:34.502Z",
+  "statsEl": "2026-11-30T12:03:21.054Z",
   "stUltima": {
-    "cuando": "2026-11-30T11:02:28.851Z",
-    "franja": "07:15",
+    "cuando": "2026-11-30T12:02:59.639Z",
+    "franja": "09:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-30T11:01:34.674Z",
+    "cuando": "2026-11-30T12:01:39.246Z",
     "cola": 46,
     "enRepo": 46,
     "pendientes": [
-      "07:15"
+      "09:00"
     ]
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-11-30 09:00": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -105,11 +108,12 @@
       "cmwxr95t2-ig",
       "mrcmwuv9omzh4pk7a-ig",
       "mrcmwzaujndhj87op-ig",
-      "mrcmx0k3f5ft10bf2-ig"
+      "mrcmx0k3f5ft10bf2-ig",
+      "mrcmvi6y6jv2e815k-ig"
     ],
     "ultima": {
-      "cuando": "2026-11-30T00:02:00.248Z",
-      "franja": "21:00",
+      "cuando": "2026-11-30T12:03:11.684Z",
+      "franja": "09:00",
       "ok": 1,
       "fallos": 0
     },
@@ -144,9 +148,12 @@
       "cmwxr95t2-ig": "2026-11-26T22:01:59.129Z",
       "mrcmwuv9omzh4pk7a-ig": "2026-11-27T02:01:40.274Z",
       "mrcmwzaujndhj87op-ig": "2026-11-27T22:02:03.147Z",
-      "mrcmx0k3f5ft10bf2-ig": "2026-11-30T00:02:00.247Z"
+      "mrcmx0k3f5ft10bf2-ig": "2026-11-30T00:02:00.247Z",
+      "mrcmvi6y6jv2e815k-ig": "2026-11-30T12:03:11.683Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmvi6y6jv2e815k-ig": "2026-11-30"
+    },
     "carga": {
       "nivel": 1,
       "dia": "2026-11-30",
@@ -314,14 +321,14 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mvwm6in8xad",
+  "stUltimaId": "mwezromh0kg",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
     "mw2fnb7trf9": "2026-11-25T21:01:51.776Z",
     "mvr0j1osn65": "2026-11-27T20:01:44.415Z",
     "mvwm6in8xad": "2026-11-30T11:02:28.851Z",
-    "mwezromh0kg": "2026-11-13T15:32:43.310Z",
+    "mwezromh0kg": "2026-11-30T12:02:59.639Z",
     "mwbhw30jqu6": "2026-11-13T20:01:48.850Z",
     "mw9hq0a7jll": "2026-11-13T23:02:01.012Z",
     "mw9hq4ldr0a": "2026-11-14T12:01:39.828Z",
@@ -363,7 +370,8 @@
     "mwzji493wb7": "2026-11-29T23:01:54.003Z"
   },
   "stUsadosDia": {
-    "mvwm6in8xad": "2026-11-30"
+    "mvwm6in8xad": "2026-11-30",
+    "mwezromh0kg": "2026-11-30"
   },
   "autoBase": {
     "feed-ig/config.json": {
