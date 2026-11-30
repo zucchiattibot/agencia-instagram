@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-11-30 07:15": "ok",
     "2026-11-30 09:00": "ok",
-    "2026-11-30 16:45": "ok"
+    "2026-11-30 16:45": "ok",
+    "2026-11-30 20:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -53,18 +54,20 @@
     "mwzjisitde6",
     "mwzji493wb7"
   ],
-  "statsEl": "2026-11-30T22:01:40.212Z",
+  "statsEl": "2026-11-30T23:01:55.978Z",
   "stUltima": {
-    "cuando": "2026-11-30T20:01:45.056Z",
-    "franja": "16:45",
+    "cuando": "2026-11-30T23:01:47.916Z",
+    "franja": "20:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-30T22:01:31.808Z",
+    "cuando": "2026-11-30T23:01:33.016Z",
     "cola": 46,
     "enRepo": 46,
-    "pendientes": []
+    "pendientes": [
+      "20:00"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -193,7 +196,9 @@
     ]
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-11-30 16:30": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -325,7 +330,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwbhw30jqu6",
+  "stUltimaId": "mw9hq0a7jll",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -334,7 +339,7 @@
     "mvwm6in8xad": "2026-11-30T11:02:28.851Z",
     "mwezromh0kg": "2026-11-30T12:02:59.639Z",
     "mwbhw30jqu6": "2026-11-30T20:01:45.056Z",
-    "mw9hq0a7jll": "2026-11-13T23:02:01.012Z",
+    "mw9hq0a7jll": "2026-11-30T23:01:47.916Z",
     "mw9hq4ldr0a": "2026-11-14T12:01:39.828Z",
     "mwbhvyjvxia": "2026-11-14T18:57:36.180Z",
     "mwdmob3sgr9": "2026-11-14T23:01:39.674Z",
@@ -376,7 +381,8 @@
   "stUsadosDia": {
     "mvwm6in8xad": "2026-11-30",
     "mwezromh0kg": "2026-11-30",
-    "mwbhw30jqu6": "2026-11-30"
+    "mwbhw30jqu6": "2026-11-30",
+    "mw9hq0a7jll": "2026-11-30"
   },
   "autoBase": {
     "feed-ig/config.json": {

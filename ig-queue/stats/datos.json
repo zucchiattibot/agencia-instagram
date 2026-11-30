@@ -1449,20 +1449,26 @@
     "18387047962231685": {
       "t": "2026-11-30T11:02:07+0000",
       "tipo": "VIDEO",
-      "a": 68,
-      "v": 74
+      "a": 70,
+      "v": 77
     },
     "18418749382093184": {
       "t": "2026-11-30T12:02:28+0000",
       "tipo": "VIDEO",
-      "a": 61,
-      "v": 68
+      "a": 64,
+      "v": 71
     },
     "18318670738303550": {
       "t": "2026-11-30T20:01:36+0000",
       "tipo": "IMAGE",
-      "a": 18,
-      "v": 22
+      "a": 25,
+      "v": 31
+    },
+    "17908529016599949": {
+      "t": "2026-11-30T23:01:39+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1524,11 +1530,11 @@
     "follows_count": 668,
     "media_count": 690,
     "id": "28888466970748824",
-    "el": "2026-11-30T22:01:33.696Z"
+    "el": "2026-11-30T23:01:49.204Z"
   },
   "res30": {
     "reach": 2264,
-    "views": 19880,
+    "views": 19910,
     "profile_views": 78,
     "accounts_engaged": 71
   },
@@ -1541,8 +1547,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 4,
-      "views": 5,
+      "reach": 6,
+      "views": 9,
       "saved": 0,
       "shares": 0
     },
@@ -1554,8 +1560,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Empezá a armar tu propia vajilla de diseño con este primer fascículo. ☕ El tazón de porcelana de 450cc ya está disponible para que lo sumes a tus desayunos. Pasá a retirarlo por Agencia Albor, en Carlos Casares. \n\n#tazasvolf #porcelana #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 14,
-      "views": 20,
+      "reach": 17,
+      "views": 26,
       "saved": 0,
       "shares": 0
     },
@@ -1606,8 +1612,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes de taller en casa tienen otra emoción cuando hay que ajustar cada tuerca y dar forma a este clásico de siempre. 🔧\n\nNo te quedes sin tu kit: reservalo mandándonos un mensaje directo y pasá a retirarlo por Maipú 175, Agencia Albor. \n\n#MeccanoMasters #armables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 13,
-      "views": 36,
+      "reach": 14,
+      "views": 37,
       "saved": 1,
       "shares": 0
     },
@@ -2925,7 +2931,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-11-30T22:01:40.212Z",
+  "actualizado": "2026-11-30T23:01:55.978Z",
   "aud": {
     "edad": [
       {
