@@ -1,5 +1,5 @@
 {
-  "tokenRenovado": "2026-11-06T01:01:31.066Z",
+  "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-11-21T03:01:27.235Z",
   "stFranjas": {
     "2026-11-30 07:15": "ok",
@@ -54,7 +54,7 @@
     "mwzjisitde6",
     "mwzji493wb7"
   ],
-  "statsEl": "2026-12-01T00:01:39.669Z",
+  "statsEl": "2026-12-01T01:01:42.121Z",
   "stUltima": {
     "cuando": "2026-11-30T23:01:47.916Z",
     "franja": "20:00",
@@ -62,7 +62,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-01T00:01:31.850Z",
+    "cuando": "2026-12-01T01:01:37.153Z",
     "cola": 46,
     "enRepo": 46,
     "pendientes": []
