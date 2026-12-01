@@ -1455,20 +1455,26 @@
     "18418749382093184": {
       "t": "2026-11-30T12:02:28+0000",
       "tipo": "VIDEO",
-      "a": 85,
-      "v": 91
+      "a": 88,
+      "v": 95
     },
     "18318670738303550": {
       "t": "2026-11-30T20:01:36+0000",
       "tipo": "IMAGE",
-      "a": 67,
-      "v": 72
+      "a": 70,
+      "v": 76
     },
     "17908529016599949": {
       "t": "2026-11-30T23:01:39+0000",
       "tipo": "IMAGE",
-      "a": 53,
-      "v": 64
+      "a": 58,
+      "v": 70
+    },
+    "18097977902176922": {
+      "t": "2026-12-01T11:02:00+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1531,11 +1537,11 @@
     "follows_count": 668,
     "media_count": 690,
     "id": "28888466970748824",
-    "el": "2026-12-01T10:01:30.889Z"
+    "el": "2026-12-01T11:02:44.144Z"
   },
   "res30": {
-    "reach": 2325,
-    "views": 19310,
+    "reach": 2328,
+    "views": 19329,
     "profile_views": 81,
     "accounts_engaged": 72
   },
@@ -1548,8 +1554,8 @@
       "like_count": 3,
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 109,
-      "views": 130,
+      "reach": 112,
+      "views": 133,
       "saved": 0,
       "shares": 0
     },
@@ -1653,7 +1659,7 @@
       "comments_count": 0,
       "caption": "¿Querés llevar tu música al parque, a una juntada con amigos o simplemente escucharla fuerte mientras cocinas en casa? Con sonido potente, luces LED de colores y batería recargable, este parlante portátil es todo lo que necesitás para musicalizar cualquier momento sin depender de cables 🎶🔋\n\nPasá a buscarlo por Maipú 175, Agencia Albor. Mandanos un mensaje con la palabra RITMO y te guardamos el tuyo 🎸\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#parlanteportatil #sonidopotente #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 18,
-      "views": 44,
+      "views": 45,
       "saved": 0,
       "shares": 0
     },
@@ -2932,7 +2938,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-01T10:01:35.752Z",
+  "actualizado": "2026-12-01T11:02:49.814Z",
   "aud": {
     "edad": [
       {
@@ -3092,18 +3098,6 @@
       },
       {
         "d": [
-          "Santa Ana, Corrientes"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Palhoça, Santa Catarina"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -3134,13 +3128,13 @@
       },
       {
         "d": [
-          "Bahía Blanca, Buenos Aires"
+          "Junín, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Junín, Buenos Aires"
+          "Bahía Blanca, Buenos Aires"
         ],
         "v": 2
       },
@@ -3148,11 +3142,11 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 52
+        "v": 49
       },
       {
         "d": [
-          "Lincoln, Buenos Aires"
+          "Apatzingan, Michoacán de Ocampo"
         ],
         "v": 1
       },
@@ -3214,7 +3208,19 @@
         "d": [
           "Moctezuma, Buenos Aires"
         ],
-        "v": 17
+        "v": 18
+      },
+      {
+        "d": [
+          "Ciudadela, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "La Rioja, La Rioja"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3230,21 +3236,15 @@
       },
       {
         "d": [
-          "Panama City, Panamá Province"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
           "González Catán, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Villa Leloir, Buenos Aires"
+          "Panama City, Panamá Province"
         ],
-        "v": 1
+        "v": 2
       },
       {
         "d": [
@@ -3254,7 +3254,7 @@
       },
       {
         "d": [
-          "Colonia Seré, Buenos Aires"
+          "Olavarría, Buenos Aires"
         ],
         "v": 1
       },
@@ -3262,7 +3262,19 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1055
+        "v": 1057
+      },
+      {
+        "d": [
+          "Risskov, Central Denmark Region"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Ituzaingó, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3280,11 +3292,11 @@
         "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
-        "v": 3
+        "v": 4
       },
       {
         "d": [
-          "El Palomar, Buenos Aires"
+          "Pereyra, Buenos Aires"
         ],
         "v": 1
       },
@@ -3329,12 +3341,6 @@
           "Rosario, Santa Fe"
         ],
         "v": 4
-      },
-      {
-        "d": [
-          "Sáenz Peña, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -3453,7 +3459,7 @@
         "v": 2
       }
     ],
-    "el": "2026-11-30T15:01:54.782Z"
+    "el": "2026-12-01T11:02:48.471Z"
   },
   "dias": {
     "2026-10-11": {
