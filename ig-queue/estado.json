@@ -11,7 +11,6 @@
     "mvjo13ej29y",
     "mvzk7tbtj4y",
     "mw2fnb7trf9",
-    "mvr0j1osn65",
     "mvwm6in8xad",
     "mwezromh0kg",
     "mwbhw30jqu6",
@@ -53,7 +52,7 @@
     "mwzji493wb7",
     "mx0k3s7ppe6"
   ],
-  "statsEl": "2026-12-01T13:01:55.175Z",
+  "statsEl": "2026-12-01T14:01:47.631Z",
   "stUltima": {
     "cuando": "2026-12-01T13:01:48.223Z",
     "franja": "09:45",
@@ -61,12 +60,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-01T13:01:33.326Z",
-    "cola": 46,
-    "enRepo": 46,
-    "pendientes": [
-      "09:45"
-    ]
+    "cuando": "2026-12-01T14:01:38.030Z",
+    "cola": 45,
+    "enRepo": 45,
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},
@@ -75,7 +72,6 @@
       "mrcmvig01i5uxqlqa-ig",
       "mrcmvpmo3uzx0q0bp-ig",
       "mrcmvqsm5x4etos0t-ig",
-      "mrcmvqqgjigs4t5n3-ig",
       "mrcmvqw4j9ncuo4l7-ig",
       "mrcmvl9ewp8zu938d-ig",
       "mrcmvl9fcivg188e4-ig",
@@ -195,7 +191,6 @@
       "mrcmvig01i5uxqlqa-fb",
       "mrcmvpmo3uzx0q0bp-fb",
       "mrcmvqsm5x4etos0t-fb",
-      "mrcmvqqgjigs4t5n3-fb",
       "mrcmvvax283ikddiz-fb",
       "mrcmvqw4j9ncuo4l7-fb",
       "cmvlrq0ss-fb",
@@ -327,7 +322,6 @@
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
     "mw2fnb7trf9": "2026-11-25T21:01:51.776Z",
-    "mvr0j1osn65": "2026-11-27T20:01:44.415Z",
     "mvwm6in8xad": "2026-11-30T11:02:28.851Z",
     "mwezromh0kg": "2026-11-30T12:02:59.639Z",
     "mwbhw30jqu6": "2026-11-30T20:01:45.056Z",
@@ -484,7 +478,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-11-29T17:01:29.816Z",
+    "cuando": "2026-12-01T14:01:37.784Z",
     "n": 1
   },
   "stM": {
