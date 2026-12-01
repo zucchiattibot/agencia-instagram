@@ -54,7 +54,7 @@
     "mwzjisitde6",
     "mwzji493wb7"
   ],
-  "statsEl": "2026-11-30T23:01:55.978Z",
+  "statsEl": "2026-12-01T00:01:39.669Z",
   "stUltima": {
     "cuando": "2026-11-30T23:01:47.916Z",
     "franja": "20:00",
@@ -62,12 +62,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-11-30T23:01:33.016Z",
+    "cuando": "2026-12-01T00:01:31.850Z",
     "cola": 46,
     "enRepo": 46,
-    "pendientes": [
-      "20:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -193,7 +191,8 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
     "franjas": {
@@ -253,7 +252,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "cmvlrq0ss-fb": "2026-10-31T23:03:53.076Z",
       "mrcmw0m77zomyubui-fb": "2026-11-03T15:56:15.428Z",
       "mrcmw2fesseg7i1d1-fb": "2026-11-05T15:01:45.470Z",
       "mrcmvi6y6jv2e815k-fb": "2026-11-05T21:01:38.238Z",
