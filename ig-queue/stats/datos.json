@@ -1467,20 +1467,20 @@
     "17908529016599949": {
       "t": "2026-11-30T23:01:39+0000",
       "tipo": "IMAGE",
-      "a": 80,
-      "v": 96
+      "a": 84,
+      "v": 100
     },
     "18097977902176922": {
       "t": "2026-12-01T11:02:00+0000",
       "tipo": "VIDEO",
-      "a": 58,
-      "v": 63
+      "a": 64,
+      "v": 70
     },
     "18231882586330619": {
       "t": "2026-12-01T13:01:40+0000",
       "tipo": "IMAGE",
-      "a": 46,
-      "v": 49
+      "a": 50,
+      "v": 57
     }
   },
   "seguidores": {
@@ -1543,11 +1543,11 @@
     "follows_count": 669,
     "media_count": 690,
     "id": "28888466970748824",
-    "el": "2026-12-01T19:01:42.567Z"
+    "el": "2026-12-01T20:01:38.241Z"
   },
   "res30": {
     "reach": 2344,
-    "views": 19542,
+    "views": 19568,
     "profile_views": 82,
     "accounts_engaged": 73
   },
@@ -1573,8 +1573,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Empezá a armar tu propia vajilla de diseño con este primer fascículo. ☕ El tazón de porcelana de 450cc ya está disponible para que lo sumes a tus desayunos. Pasá a retirarlo por Agencia Albor, en Carlos Casares. \n\n#tazasvolf #porcelana #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 21,
-      "views": 33,
+      "reach": 22,
+      "views": 37,
       "saved": 0,
       "shares": 0
     },
@@ -2944,7 +2944,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-01T19:01:51.248Z",
+  "actualizado": "2026-12-01T20:01:45.373Z",
   "aud": {
     "edad": [
       {

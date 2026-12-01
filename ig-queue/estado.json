@@ -52,7 +52,7 @@
     "mwzji493wb7",
     "mx0k3s7ppe6"
   ],
-  "statsEl": "2026-12-01T19:01:51.248Z",
+  "statsEl": "2026-12-01T20:01:45.373Z",
   "stUltima": {
     "cuando": "2026-12-01T13:01:48.223Z",
     "franja": "09:45",
@@ -60,7 +60,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-01T19:01:40.001Z",
+    "cuando": "2026-12-01T20:01:36.909Z",
     "cola": 45,
     "enRepo": 45,
     "pendientes": []
@@ -159,7 +159,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-01",
@@ -293,7 +293,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de cantidad hoy: una salida menos (20:00) para comparar el alcance por publicación.",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de cantidad hoy: una salida menos (20:00) para comparar el alcance por publicación.",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-01",
@@ -485,7 +485,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-01T17:01:46.079Z",
+    "cuando": "2026-12-01T20:01:36.706Z",
     "n": 1
   },
   "stM": {
