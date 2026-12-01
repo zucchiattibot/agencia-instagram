@@ -52,7 +52,7 @@
     "mwzji493wb7",
     "mx0k3s7ppe6"
   ],
-  "statsEl": "2026-12-01T16:01:40.900Z",
+  "statsEl": "2026-12-01T17:01:56.972Z",
   "stUltima": {
     "cuando": "2026-12-01T13:01:48.223Z",
     "franja": "09:45",
@@ -60,7 +60,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-01T16:01:30.402Z",
+    "cuando": "2026-12-01T17:01:46.376Z",
     "cola": 45,
     "enRepo": 45,
     "pendientes": []
@@ -485,7 +485,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-01T16:01:30.179Z",
+    "cuando": "2026-12-01T17:01:46.079Z",
     "n": 1
   },
   "stM": {

@@ -1461,26 +1461,26 @@
     "18318670738303550": {
       "t": "2026-11-30T20:01:36+0000",
       "tipo": "IMAGE",
-      "a": 88,
-      "v": 99
+      "a": 91,
+      "v": 101
     },
     "17908529016599949": {
       "t": "2026-11-30T23:01:39+0000",
       "tipo": "IMAGE",
-      "a": 74,
-      "v": 89
+      "a": 76,
+      "v": 90
     },
     "18097977902176922": {
       "t": "2026-12-01T11:02:00+0000",
       "tipo": "VIDEO",
-      "a": 42,
-      "v": 47
+      "a": 48,
+      "v": 54
     },
     "18231882586330619": {
       "t": "2026-12-01T13:01:40+0000",
       "tipo": "IMAGE",
-      "a": 29,
-      "v": 32
+      "a": 37,
+      "v": 40
     }
   },
   "seguidores": {
@@ -1543,11 +1543,11 @@
     "follows_count": 669,
     "media_count": 690,
     "id": "28888466970748824",
-    "el": "2026-12-01T16:01:32.012Z"
+    "el": "2026-12-01T17:01:48.798Z"
   },
   "res30": {
     "reach": 2338,
-    "views": 19491,
+    "views": 19512,
     "profile_views": 82,
     "accounts_engaged": 73
   },
@@ -1560,7 +1560,7 @@
       "like_count": 3,
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 113,
+      "reach": 114,
       "views": 134,
       "saved": 0,
       "shares": 0
@@ -1573,7 +1573,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Empezá a armar tu propia vajilla de diseño con este primer fascículo. ☕ El tazón de porcelana de 450cc ya está disponible para que lo sumes a tus desayunos. Pasá a retirarlo por Agencia Albor, en Carlos Casares. \n\n#tazasvolf #porcelana #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 20,
+      "reach": 21,
       "views": 33,
       "saved": 0,
       "shares": 0
@@ -1586,7 +1586,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Buscás una opción distinta para estimular la curiosidad de los chicos en casa? 🦒🔍\n\nDejá tu mensaje y te contamos cómo conseguirlo en Maipú 175, Agencia Albor.\n\n#juguetesinfantiles #carloscasares #Magnetix\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 28,
+      "reach": 29,
       "views": 44,
       "saved": 0,
       "shares": 0
@@ -2944,7 +2944,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-01T16:01:40.900Z",
+  "actualizado": "2026-12-01T17:01:56.972Z",
   "aud": {
     "edad": [
       {
