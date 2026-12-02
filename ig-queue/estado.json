@@ -54,7 +54,7 @@
     "mx0k3s7ppe6",
     "mx59jelxnca"
   ],
-  "statsEl": "2026-12-02T01:01:49.933Z",
+  "statsEl": "2026-12-02T02:01:32.854Z",
   "stUltima": {
     "cuando": "2026-12-02T00:02:29.818Z",
     "franja": "20:45",
@@ -62,7 +62,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-02T01:01:31.743Z",
+    "cuando": "2026-12-02T02:01:26.039Z",
     "cola": 49,
     "enRepo": 49,
     "pendientes": []
@@ -170,7 +170,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-01",

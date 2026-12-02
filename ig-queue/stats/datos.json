@@ -1473,26 +1473,26 @@
     "18097977902176922": {
       "t": "2026-12-01T11:02:00+0000",
       "tipo": "VIDEO",
-      "a": 83,
-      "v": 90
+      "a": 85,
+      "v": 95
     },
     "18231882586330619": {
       "t": "2026-12-01T13:01:40+0000",
       "tipo": "IMAGE",
-      "a": 71,
-      "v": 77
+      "a": 73,
+      "v": 81
     },
     "17908243305607636": {
       "t": "2026-12-01T22:01:40+0000",
       "tipo": "IMAGE",
-      "a": 36,
-      "v": 45
+      "a": 45,
+      "v": 52
     },
     "18121617125465310": {
       "t": "2026-12-02T00:01:59+0000",
       "tipo": "VIDEO",
-      "a": 19,
-      "v": 26
+      "a": 28,
+      "v": 38
     }
   },
   "seguidores": {
@@ -1555,11 +1555,11 @@
     "follows_count": 669,
     "media_count": 692,
     "id": "28888466970748824",
-    "el": "2026-12-02T01:01:43.380Z"
+    "el": "2026-12-02T02:01:28.067Z"
   },
   "res30": {
     "reach": 2347,
-    "views": 19709,
+    "views": 19736,
     "profile_views": 82,
     "accounts_engaged": 73
   },
@@ -1572,8 +1572,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Preparando la pastaflora o unas ricas tartas dulces para el finde? 🥧✨ Con la tartera anti adherente de silicona premium de la entrega N°5 de Super Repostería te asegurás que el fondo quede crocante y nada se pegue. \n\nPasá a buscar tu ejemplar por Maipú 175, Agencia Albor, Carlos Casares.\n\nMandanos un mensaje para reservar la tuya.\n\n#soklingen #carloscasares #superreposteria\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 1,
+      "views": 2,
       "saved": 0,
       "shares": 0
     },
@@ -1585,8 +1585,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 5,
-      "views": 10,
+      "reach": 6,
+      "views": 11,
       "saved": 0,
       "shares": 0
     },
@@ -2982,7 +2982,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-02T01:01:49.933Z",
+  "actualizado": "2026-12-02T02:01:32.854Z",
   "aud": {
     "edad": [
       {
