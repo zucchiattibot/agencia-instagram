@@ -1485,14 +1485,20 @@
     "17908243305607636": {
       "t": "2026-12-01T22:01:40+0000",
       "tipo": "IMAGE",
-      "a": 68,
-      "v": 74
+      "a": 71,
+      "v": 79
     },
     "18121617125465310": {
       "t": "2026-12-02T00:01:59+0000",
       "tipo": "VIDEO",
-      "a": 57,
-      "v": 64
+      "a": 58,
+      "v": 67
+    },
+    "18113065430576851": {
+      "t": "2026-12-02T13:01:41+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1556,11 +1562,11 @@
     "follows_count": 669,
     "media_count": 692,
     "id": "28888466970748824",
-    "el": "2026-12-02T12:01:41.474Z"
+    "el": "2026-12-02T13:01:54.269Z"
   },
   "res30": {
     "reach": 2124,
-    "views": 18876,
+    "views": 18891,
     "profile_views": 79,
     "accounts_engaged": 59
   },
@@ -1573,8 +1579,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Preparando la pastaflora o unas ricas tartas dulces para el finde? 🥧✨ Con la tartera anti adherente de silicona premium de la entrega N°5 de Super Repostería te asegurás que el fondo quede crocante y nada se pegue. \n\nPasá a buscar tu ejemplar por Maipú 175, Agencia Albor, Carlos Casares.\n\nMandanos un mensaje para reservar la tuya.\n\n#soklingen #carloscasares #superreposteria\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 6,
-      "views": 7,
+      "reach": 7,
+      "views": 10,
       "saved": 0,
       "shares": 0
     },
@@ -1586,8 +1592,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 9,
-      "views": 21,
+      "reach": 11,
+      "views": 23,
       "saved": 0,
       "shares": 0
     },
@@ -1625,8 +1631,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Buscás una opción distinta para estimular la curiosidad de los chicos en casa? 🦒🔍\n\nDejá tu mensaje y te contamos cómo conseguirlo en Maipú 175, Agencia Albor.\n\n#juguetesinfantiles #carloscasares #Magnetix\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 29,
-      "views": 44,
+      "reach": 30,
+      "views": 45,
       "saved": 0,
       "shares": 0
     },
@@ -1638,8 +1644,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Volver a conectar con uno mismo y sanar los vínculos requiere herramientas claras y mucha lectura consciente. 📖 Encontrá este ejemplar de Alaleh Nejafian pasando por Agencia Albor, Carlos Casares. \n\nMandanos un mensaje con la palabra VINCULO y te lo separamos.\n\n#elamorcontratodo #alalehnejafian #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 45,
-      "views": 102,
+      "reach": 46,
+      "views": 103,
       "saved": 0,
       "shares": 0
     },
@@ -2983,7 +2989,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-02T12:01:46.939Z",
+  "actualizado": "2026-12-02T13:02:00.139Z",
   "aud": {
     "edad": [
       {
