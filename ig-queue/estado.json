@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-11-21T03:01:27.235Z",
   "stFranjas": {
-    "2026-12-02 09:15": "ok"
+    "2026-12-02 09:15": "ok",
+    "2026-12-02 17:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -51,18 +52,20 @@
     "mx0k3s7ppe6",
     "mx59jelxnca"
   ],
-  "statsEl": "2026-12-02T19:01:39.038Z",
+  "statsEl": "2026-12-02T20:02:31.152Z",
   "stUltima": {
-    "cuando": "2026-12-02T13:01:53.273Z",
-    "franja": "09:15",
+    "cuando": "2026-12-02T20:02:22.077Z",
+    "franja": "17:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-02T19:01:30.998Z",
+    "cuando": "2026-12-02T20:01:25.956Z",
     "cola": 49,
     "enRepo": 49,
-    "pendientes": []
+    "pendientes": [
+      "17:00"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -318,7 +321,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwdmob3sgr9",
+  "stUltimaId": "mwf0qmmpll8",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -330,7 +333,7 @@
     "mw9hq4ldr0a": "2026-12-01T13:01:48.223Z",
     "mwbhvyjvxia": "2026-12-01T22:01:47.465Z",
     "mwdmob3sgr9": "2026-12-02T13:01:53.273Z",
-    "mwf0qmmpll8": "2026-11-15T12:02:22.742Z",
+    "mwf0qmmpll8": "2026-12-02T20:02:22.077Z",
     "mwfq9hkkpel": "2026-11-15T21:02:23.525Z",
     "mwhzbofe18y": "2026-11-16T17:01:42.965Z",
     "mweubd1si44": "2026-11-16T23:01:42.946Z",
@@ -367,7 +370,8 @@
     "mx59jelxnca": "2026-12-02T00:02:29.818Z"
   },
   "stUsadosDia": {
-    "mwdmob3sgr9": "2026-12-02"
+    "mwdmob3sgr9": "2026-12-02",
+    "mwf0qmmpll8": "2026-12-02"
   },
   "autoBase": {
     "feed-ig/config.json": {
@@ -440,21 +444,92 @@
         }
       ],
       "reelBaja": true
+    },
+    "feed-fb/config.json": {
+      "t": "2026-12-02T20:02:31.154Z",
+      "med": 4,
+      "franjas": [
+        {
+          "h": "12:00",
+          "n": 1,
+          "f": "feed",
+          "d": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "h": "12:00",
+          "n": 1,
+          "f": "feed",
+          "d": [
+            2,
+            4
+          ]
+        },
+        {
+          "h": "18:00",
+          "n": 1,
+          "f": "feed",
+          "d": [
+            2,
+            4
+          ]
+        },
+        {
+          "h": "16:00",
+          "n": 1,
+          "f": "feed",
+          "d": [
+            6
+          ]
+        },
+        {
+          "h": "17:00",
+          "n": 1,
+          "f": "reel",
+          "d": [
+            0,
+            1
+          ]
+        },
+        {
+          "h": "20:00",
+          "n": 1,
+          "f": "feed",
+          "d": [
+            1,
+            5
+          ]
+        },
+        {
+          "h": "20:00",
+          "n": 1,
+          "f": "feed",
+          "d": [
+            2,
+            4,
+            6
+          ]
+        }
+      ],
+      "reelBaja": false,
+      "src": "csv"
     }
   },
   "autoPausa": {},
-  "autoOptimizacionUltimoChequeo": "2026-11-25T19:01:54.718Z",
+  "autoOptimizacionUltimoChequeo": "2026-12-02T20:02:31.154Z",
   "autoOptimizacionUltimoResultado": [
     {
       "red": "Instagram Feed/Reels",
-      "estado": "ajustado",
-      "detalle": "Ritmo de Reels: de 13 a 11 por semana. Los Reels de las últimas 3 semanas rindieron 55% menos (alcance mediano 47 contra 106 antes, 18 y 26 Reels). Saqué la salida del día con más Reels / peor alcance. Mínimo configurado: 3 por semana. Si se recuperan, vuelvo a sumar de a uno.",
-      "reelBaja": true
+      "estado": "en-observacion",
+      "detalle": "Último ajuste hace 7 días: espero 14 para medir el efecto (si los Reels siguen cayendo, puedo bajar otro paso a los 7)."
     },
     {
       "red": "Facebook Feed/Reels",
-      "estado": "sin-muestra",
-      "detalle": "Menos de 12 publicaciones/historias con métricas maduras; no se modifica la agenda."
+      "estado": "ajustado",
+      "detalle": "Formato de la franja 17:00: reel → feed; diferencia mediana de al menos 40% con 44 videos y 60 fotos."
     },
     {
       "red": "Historias",
@@ -462,7 +537,7 @@
       "detalle": "La muestra no justifica un cambio seguro en horarios, formato o cantidad."
     }
   ],
-  "autoOptimizacionUltimoAjuste": "2026-11-25T19:01:54.718Z",
+  "autoOptimizacionUltimoAjuste": "2026-12-02T20:02:31.154Z",
   "stPrueba": {
     "dia": "2026-12-02",
     "h": "",
@@ -505,5 +580,10 @@
       "t": "2026-11-25T19:01:54.749Z"
     }
   },
-  "stInfoPrueba": "Prueba de cantidad hoy: una tanda menos (07:15) para comparar el alcance."
+  "stInfoPrueba": "Prueba de cantidad hoy: una tanda menos (07:15) para comparar el alcance.",
+  "fbFuente": {
+    "fuente": "csv",
+    "n": 104,
+    "revisado": "2026-12-02T20:02:31.154Z"
+  }
 }
