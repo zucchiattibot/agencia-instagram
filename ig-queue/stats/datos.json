@@ -1556,13 +1556,13 @@
     "follows_count": 669,
     "media_count": 692,
     "id": "28888466970748824",
-    "el": "2026-12-02T07:01:33.280Z"
+    "el": "2026-12-02T08:01:27.802Z"
   },
   "res30": {
-    "reach": 2347,
-    "views": 19811,
-    "profile_views": 82,
-    "accounts_engaged": 73
+    "reach": 2124,
+    "views": 18827,
+    "profile_views": 79,
+    "accounts_engaged": 59
   },
   "posts": [
     {
@@ -2983,7 +2983,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-02T07:01:40.220Z",
+  "actualizado": "2026-12-02T08:01:32.473Z",
   "aud": {
     "edad": [
       {
@@ -3012,14 +3012,14 @@
           "35-44",
           "F"
         ],
-        "v": 261
+        "v": 262
       },
       {
         "d": [
           "45-54",
           "F"
         ],
-        "v": 194
+        "v": 195
       },
       {
         "d": [
@@ -3096,7 +3096,7 @@
           "18-24",
           "U"
         ],
-        "v": 19
+        "v": 20
       },
       {
         "d": [
@@ -3110,7 +3110,7 @@
           "35-44",
           "U"
         ],
-        "v": 51
+        "v": 50
       },
       {
         "d": [
@@ -3135,6 +3135,12 @@
       }
     ],
     "ciudades": [
+      {
+        "d": [
+          "Santiago de Cali, Valle del Cauca"
+        ],
+        "v": 1
+      },
       {
         "d": [
           "Merlo, Buenos Aires"
@@ -3167,13 +3173,19 @@
       },
       {
         "d": [
-          "Eva Perón, Buenos Aires"
+          "Junín, Mendoza"
         ],
-        "v": 2
+        "v": 1
       },
       {
         "d": [
-          "Junín, Buenos Aires"
+          "Berazategui, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Eva Perón, Buenos Aires"
         ],
         "v": 2
       },
@@ -3185,15 +3197,15 @@
       },
       {
         "d": [
-          "C. Casares, Buenos Aires"
+          "Junín, Buenos Aires"
         ],
-        "v": 49
+        "v": 2
       },
       {
         "d": [
-          "Apatzingan, Michoacán de Ocampo"
+          "C. Casares, Buenos Aires"
         ],
-        "v": 1
+        "v": 49
       },
       {
         "d": [
@@ -3257,33 +3269,9 @@
       },
       {
         "d": [
-          "Ciudadela, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "La Rioja, La Rioja"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Pergamino, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Quiroga, Buenos Aires"
         ],
         "v": 3
-      },
-      {
-        "d": [
-          "González Catán, Buenos Aires"
-        ],
-        "v": 2
       },
       {
         "d": [
@@ -3293,33 +3281,45 @@
       },
       {
         "d": [
+          "González Catán, Buenos Aires"
+        ],
+        "v": 2
+      },
+      {
+        "d": [
+          "Badalona, Cataluña"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "San Miguel de Tucumán, Tucuman"
+        ],
+        "v": 2
+      },
+      {
+        "d": [
+          "Timon, Maranhão"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Manuel Ocampo, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Coronel Martínez de Hoz, Buenos Aires"
         ],
         "v": 9
       },
       {
         "d": [
-          "Olavarría, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Carlos Casares, Buenos Aires"
         ],
         "v": 1057
-      },
-      {
-        "d": [
-          "Risskov, Central Denmark Region"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Ituzaingó, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -3341,7 +3341,7 @@
       },
       {
         "d": [
-          "Pereyra, Buenos Aires"
+          "El Palomar, Buenos Aires"
         ],
         "v": 1
       },
@@ -3477,7 +3477,7 @@
         "d": [
           "AR"
         ],
-        "v": 1343
+        "v": 1345
       },
       {
         "d": [
@@ -3504,7 +3504,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-01T11:02:48.471Z"
+    "el": "2026-12-02T08:01:31.237Z"
   },
   "dias": {
     "2026-10-11": {
