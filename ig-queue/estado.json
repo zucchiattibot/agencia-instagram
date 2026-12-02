@@ -54,7 +54,7 @@
     "mx0k3s7ppe6",
     "mx59jelxnca"
   ],
-  "statsEl": "2026-12-02T00:02:35.339Z",
+  "statsEl": "2026-12-02T01:01:49.933Z",
   "stUltima": {
     "cuando": "2026-12-02T00:02:29.818Z",
     "franja": "20:45",
@@ -62,17 +62,16 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-02T00:01:33.265Z",
-    "cola": 45,
-    "enRepo": 45,
-    "pendientes": [
-      "20:45"
-    ]
+    "cuando": "2026-12-02T01:01:31.743Z",
+    "cola": 49,
+    "enRepo": 49,
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
       "2026-12-01 09:00": "omitida",
-      "2026-12-01 19:15": "ok"
+      "2026-12-01 19:15": "ok",
+      "2026-12-01 21:45": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -113,11 +112,12 @@
       "mrcmx0k3f5ft10bf2-ig",
       "mrcmvi6y6jv2e815k-ig",
       "mrcmx0hrgmrkcowxs-ig",
-      "cmx4rxcrd-ig"
+      "cmx4rxcrd-ig",
+      "mrcmx4wlm6gh5h7xz-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-01T23:02:01.130Z",
-      "franja": "19:15",
+      "cuando": "2026-12-02T01:01:42.518Z",
+      "franja": "21:45",
       "ok": 1,
       "fallos": 0
     },
@@ -154,10 +154,12 @@
       "mrcmx0k3f5ft10bf2-ig": "2026-11-30T00:02:00.247Z",
       "mrcmvi6y6jv2e815k-ig": "2026-11-30T12:03:11.683Z",
       "mrcmx0hrgmrkcowxs-ig": "2026-11-30T21:02:15.127Z",
-      "cmx4rxcrd-ig": "2026-12-01T23:02:01.129Z"
+      "cmx4rxcrd-ig": "2026-12-01T23:02:01.129Z",
+      "mrcmx4wlm6gh5h7xz-ig": "2026-12-02T01:01:42.517Z"
     },
     "usadosDia": {
-      "cmx4rxcrd-ig": "2026-12-01"
+      "cmx4rxcrd-ig": "2026-12-01",
+      "mrcmx4wlm6gh5h7xz-ig": "2026-12-01"
     },
     "carga": {
       "nivel": 1,
@@ -169,7 +171,7 @@
       "cambio": "2026-11-29"
     },
     "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
-    "ultimaProv": "La Nacion",
+    "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-01",
       "h": "",
