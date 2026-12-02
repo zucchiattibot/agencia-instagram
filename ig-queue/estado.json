@@ -51,7 +51,7 @@
     "mx0k3s7ppe6",
     "mx59jelxnca"
   ],
-  "statsEl": "2026-12-02T18:01:35.852Z",
+  "statsEl": "2026-12-02T19:01:39.038Z",
   "stUltima": {
     "cuando": "2026-12-02T13:01:53.273Z",
     "franja": "09:15",
@@ -59,13 +59,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-02T18:01:28.158Z",
+    "cuando": "2026-12-02T19:01:30.998Z",
     "cola": 49,
     "enRepo": 49,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-02 12:30": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
