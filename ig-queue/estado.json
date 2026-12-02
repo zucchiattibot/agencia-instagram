@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-01 07:15": "ok",
     "2026-12-01 09:45": "ok",
-    "2026-12-01 17:30": "ok"
+    "2026-12-01 17:30": "ok",
+    "2026-12-01 20:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -50,20 +51,23 @@
     "mwzjhzl1152",
     "mwzjisitde6",
     "mwzji493wb7",
-    "mx0k3s7ppe6"
+    "mx0k3s7ppe6",
+    "mx59jelxnca"
   ],
-  "statsEl": "2026-12-01T23:02:05.772Z",
+  "statsEl": "2026-12-02T00:02:35.339Z",
   "stUltima": {
-    "cuando": "2026-12-01T22:01:47.465Z",
-    "franja": "17:30",
+    "cuando": "2026-12-02T00:02:29.818Z",
+    "franja": "20:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-01T23:01:35.578Z",
+    "cuando": "2026-12-02T00:01:33.265Z",
     "cola": 45,
     "enRepo": 45,
-    "pendientes": []
+    "pendientes": [
+      "20:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -164,7 +168,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-01",
@@ -332,7 +336,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (20:00) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwbhvyjvxia",
+  "stUltimaId": "mx59jelxnca",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -377,12 +381,14 @@
     "mwzjhzl1152": "2026-11-29T21:01:45.443Z",
     "mwzjisitde6": "2026-11-29T22:55:45.677Z",
     "mwzji493wb7": "2026-11-29T23:01:54.003Z",
-    "mx0k3s7ppe6": "2026-12-01T11:02:42.862Z"
+    "mx0k3s7ppe6": "2026-12-01T11:02:42.862Z",
+    "mx59jelxnca": "2026-12-02T00:02:29.818Z"
   },
   "stUsadosDia": {
     "mx0k3s7ppe6": "2026-12-01",
     "mw9hq4ldr0a": "2026-12-01",
-    "mwbhvyjvxia": "2026-12-01"
+    "mwbhvyjvxia": "2026-12-01",
+    "mx59jelxnca": "2026-12-01"
   },
   "autoBase": {
     "feed-ig/config.json": {
