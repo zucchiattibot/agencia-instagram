@@ -52,7 +52,7 @@
     "mx0k3s7ppe6",
     "mx59jelxnca"
   ],
-  "statsEl": "2026-12-02T20:02:31.152Z",
+  "statsEl": "2026-12-02T21:01:43.382Z",
   "stUltima": {
     "cuando": "2026-12-02T20:02:22.077Z",
     "franja": "17:00",
@@ -60,12 +60,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-02T20:01:25.956Z",
+    "cuando": "2026-12-02T21:01:33.036Z",
     "cola": 49,
     "enRepo": 49,
-    "pendientes": [
-      "17:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -580,10 +578,10 @@
       "t": "2026-11-25T19:01:54.749Z"
     }
   },
-  "stInfoPrueba": "Prueba de cantidad hoy: una tanda menos (07:15) para comparar el alcance.",
   "fbFuente": {
     "fuente": "csv",
     "n": 104,
     "revisado": "2026-12-02T20:02:31.154Z"
-  }
+  },
+  "stInfoPrueba": "Prueba de cantidad hoy: una tanda menos (07:15) para comparar el alcance."
 }
