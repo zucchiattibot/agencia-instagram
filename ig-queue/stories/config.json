@@ -394,6 +394,34 @@
       "tipo": "video",
       "nombre": "coleccionesclarin-2026-12-01.mp4",
       "origen": "rcmx59d9t703zbd4"
+    },
+    {
+      "id": "mx5d316febu",
+      "media": "ig-queue/stories/pool-p/mx5d316febu.jpg",
+      "tipo": "image",
+      "nombre": "coleccionesclarin-2026-12-01.webp",
+      "origen": "rcmx4wlm6gh5h7xz"
+    },
+    {
+      "id": "mx5d35m0cjo",
+      "media": "ig-queue/stories/pool-p/mx5d35m0cjo.jpg",
+      "tipo": "image",
+      "nombre": "1000931965.jpg",
+      "origen": "rcmx4ru8jwawdo5n"
+    },
+    {
+      "id": "mx5d3b6knmp",
+      "media": "ig-queue/stories/pool-p/mx5d3b6knmp.jpg",
+      "tipo": "image",
+      "nombre": "1000931958.jpg",
+      "origen": "rcmx4rtzwp6ts8m9"
+    },
+    {
+      "id": "mx5d3ernoha",
+      "media": "ig-queue/stories/pool-p/mx5d3ernoha.jpg",
+      "tipo": "image",
+      "nombre": "coleccionesclarin-2026-12-01.webp",
+      "origen": "rcmx4rt3oppu7z84"
     }
   ],
   "autoNuevas": true,
