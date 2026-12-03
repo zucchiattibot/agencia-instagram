@@ -50,7 +50,7 @@
     "mx59jelxnca",
     "mx5d3ernoha"
   ],
-  "statsEl": "2026-12-03T16:02:08.599Z",
+  "statsEl": "2026-12-03T17:01:50.904Z",
   "stUltima": {
     "cuando": "2026-12-02T23:59:24.550Z",
     "franja": "20:15",
@@ -58,14 +58,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-03T16:01:36.572Z",
+    "cuando": "2026-12-03T17:01:35.837Z",
     "cola": 50,
     "enRepo": 50,
     "pendientes": []
   },
   "fdig": {
     "franjas": {
-      "2026-12-03 09:00": "ok"
+      "2026-12-03 09:00": "ok",
+      "2026-12-03 13:45": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -109,11 +110,12 @@
       "cmx4rxcrd-ig",
       "mrcmx4wlm6gh5h7xz-ig",
       "mrcmx6s82fj913y4g-ig",
-      "mrcmx59d9t703zbd4-ig"
+      "mrcmx59d9t703zbd4-ig",
+      "mrcmx7s7fvh311778-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-03T12:02:17.600Z",
-      "franja": "09:00",
+      "cuando": "2026-12-03T17:01:45.067Z",
+      "franja": "13:45",
       "ok": 1,
       "fallos": 0
     },
@@ -151,10 +153,12 @@
       "cmx4rxcrd-ig": "2026-12-01T23:02:01.129Z",
       "mrcmx4wlm6gh5h7xz-ig": "2026-12-02T01:01:42.517Z",
       "mrcmx6s82fj913y4g-ig": "2026-12-03T01:02:00.392Z",
-      "mrcmx59d9t703zbd4-ig": "2026-12-03T12:02:17.599Z"
+      "mrcmx59d9t703zbd4-ig": "2026-12-03T12:02:17.599Z",
+      "mrcmx7s7fvh311778-ig": "2026-12-03T17:01:45.067Z"
     },
     "usadosDia": {
-      "mrcmx59d9t703zbd4-ig": "2026-12-03"
+      "mrcmx59d9t703zbd4-ig": "2026-12-03",
+      "mrcmx7s7fvh311778-ig": "2026-12-03"
     },
     "carga": {
       "nivel": 1,
@@ -165,7 +169,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-03",
