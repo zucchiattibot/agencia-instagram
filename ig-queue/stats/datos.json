@@ -1497,20 +1497,20 @@
     "18113065430576851": {
       "t": "2026-12-02T13:01:41+0000",
       "tipo": "IMAGE",
-      "a": 99,
+      "a": 100,
       "v": 114
     },
     "18050454176635322": {
       "t": "2026-12-02T20:01:53+0000",
       "tipo": "VIDEO",
-      "a": 80,
+      "a": 82,
       "v": 94
     },
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 50,
-      "v": 56
+      "a": 53,
+      "v": 58
     }
   },
   "seguidores": {
@@ -1575,11 +1575,11 @@
     "follows_count": 669,
     "media_count": 693,
     "id": "28888466970748824",
-    "el": "2026-12-03T04:01:33.319Z"
+    "el": "2026-12-03T05:01:33.557Z"
   },
   "res30": {
     "reach": 2202,
-    "views": 19431,
+    "views": 19437,
     "profile_views": 80,
     "accounts_engaged": 66
   },
@@ -1592,8 +1592,8 @@
       "like_count": 6,
       "comments_count": 0,
       "caption": "¿Ya sabés en qué repisa vas a ubicar a Hello Kitty con este tierno disfraz de oso de la colección Hello Kitty and Friends? 🧸✨ Pasá a buscarla por Maipú 175, Agencia Albor.\n#sanrio #carloscasares #figuras\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 108,
-      "views": 119,
+      "reach": 109,
+      "views": 120,
       "saved": 0,
       "shares": 1
     },
@@ -3015,7 +3015,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T04:01:40.252Z",
+  "actualizado": "2026-12-03T05:01:41.647Z",
   "aud": {
     "edad": [
       {
