@@ -1503,14 +1503,20 @@
     "18050454176635322": {
       "t": "2026-12-02T20:01:53+0000",
       "tipo": "VIDEO",
-      "a": 114,
-      "v": 128
+      "a": 117,
+      "v": 131
     },
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 96,
-      "v": 103
+      "a": 99,
+      "v": 106
+    },
+    "18119782553027883": {
+      "t": "2026-12-03T20:01:33+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1575,11 +1581,11 @@
     "follows_count": 668,
     "media_count": 695,
     "id": "28888466970748824",
-    "el": "2026-12-03T19:01:35.915Z"
+    "el": "2026-12-03T20:01:43.082Z"
   },
   "res30": {
-    "reach": 2246,
-    "views": 19009,
+    "reach": 2249,
+    "views": 19018,
     "profile_views": 83,
     "accounts_engaged": 67
   },
@@ -1592,7 +1598,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 6,
+      "reach": 8,
       "views": 10,
       "saved": 0,
       "shares": 0
@@ -1605,8 +1611,8 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 75,
-      "views": 89,
+      "reach": 76,
+      "views": 91,
       "saved": 0,
       "shares": 0
     },
@@ -3041,7 +3047,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T19:01:41.630Z",
+  "actualizado": "2026-12-03T20:01:47.914Z",
   "aud": {
     "edad": [
       {
