@@ -1503,14 +1503,14 @@
     "18050454176635322": {
       "t": "2026-12-02T20:01:53+0000",
       "tipo": "VIDEO",
-      "a": 109,
-      "v": 123
+      "a": 112,
+      "v": 126
     },
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 88,
-      "v": 96
+      "a": 94,
+      "v": 100
     }
   },
   "seguidores": {
@@ -1575,11 +1575,11 @@
     "follows_count": 668,
     "media_count": 695,
     "id": "28888466970748824",
-    "el": "2026-12-03T17:01:45.742Z"
+    "el": "2026-12-03T18:01:30.128Z"
   },
   "res30": {
-    "reach": 2243,
-    "views": 18967,
+    "reach": 2246,
+    "views": 18990,
     "profile_views": 81,
     "accounts_engaged": 67
   },
@@ -1592,8 +1592,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 4,
+      "views": 8,
       "saved": 0,
       "shares": 0
     },
@@ -1605,8 +1605,8 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 72,
-      "views": 83,
+      "reach": 73,
+      "views": 85,
       "saved": 0,
       "shares": 0
     },
@@ -1618,8 +1618,8 @@
       "like_count": 6,
       "comments_count": 0,
       "caption": "¿Ya sabés en qué repisa vas a ubicar a Hello Kitty con este tierno disfraz de oso de la colección Hello Kitty and Friends? 🧸✨ Pasá a buscarla por Maipú 175, Agencia Albor.\n#sanrio #carloscasares #figuras\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 112,
-      "views": 124,
+      "reach": 113,
+      "views": 125,
       "saved": 0,
       "shares": 1
     },
@@ -3041,7 +3041,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T17:01:50.904Z",
+  "actualizado": "2026-12-03T18:01:35.964Z",
   "aud": {
     "edad": [
       {
