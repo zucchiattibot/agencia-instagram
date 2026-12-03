@@ -1497,20 +1497,20 @@
     "18113065430576851": {
       "t": "2026-12-02T13:01:41+0000",
       "tipo": "IMAGE",
-      "a": 96,
-      "v": 110
+      "a": 99,
+      "v": 114
     },
     "18050454176635322": {
       "t": "2026-12-02T20:01:53+0000",
       "tipo": "VIDEO",
-      "a": 74,
-      "v": 85
+      "a": 80,
+      "v": 94
     },
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 43,
-      "v": 49
+      "a": 50,
+      "v": 56
     }
   },
   "seguidores": {
@@ -1575,13 +1575,13 @@
     "follows_count": 669,
     "media_count": 693,
     "id": "28888466970748824",
-    "el": "2026-12-03T03:01:31.434Z"
+    "el": "2026-12-03T04:01:33.319Z"
   },
   "res30": {
-    "reach": 2196,
-    "views": 19397,
+    "reach": 2202,
+    "views": 19431,
     "profile_views": 80,
-    "accounts_engaged": 65
+    "accounts_engaged": 66
   },
   "posts": [
     {
@@ -1592,8 +1592,8 @@
       "like_count": 6,
       "comments_count": 0,
       "caption": "¿Ya sabés en qué repisa vas a ubicar a Hello Kitty con este tierno disfraz de oso de la colección Hello Kitty and Friends? 🧸✨ Pasá a buscarla por Maipú 175, Agencia Albor.\n#sanrio #carloscasares #figuras\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 104,
-      "views": 114,
+      "reach": 108,
+      "views": 119,
       "saved": 0,
       "shares": 1
     },
@@ -1631,7 +1631,7 @@
       "like_count": 3,
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 117,
+      "reach": 118,
       "views": 140,
       "saved": 0,
       "shares": 0
@@ -1644,7 +1644,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Empezá a armar tu propia vajilla de diseño con este primer fascículo. ☕ El tazón de porcelana de 450cc ya está disponible para que lo sumes a tus desayunos. Pasá a retirarlo por Agencia Albor, en Carlos Casares. \n\n#tazasvolf #porcelana #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 27,
+      "reach": 28,
       "views": 48,
       "saved": 0,
       "shares": 0
@@ -1670,7 +1670,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Volver a conectar con uno mismo y sanar los vínculos requiere herramientas claras y mucha lectura consciente. 📖 Encontrá este ejemplar de Alaleh Nejafian pasando por Agencia Albor, Carlos Casares. \n\nMandanos un mensaje con la palabra VINCULO y te lo separamos.\n\n#elamorcontratodo #alalehnejafian #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 47,
+      "reach": 48,
       "views": 109,
       "saved": 0,
       "shares": 0
@@ -1722,8 +1722,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "¿Te acordás de esa noche inolvidable donde Boca hizo historia y levantó la copa? 🏆 Toda la emoción de los festejos, el color y los protagonistas quedó plasmada en esta revista premium de edición limitada para hojear mil veces. Te esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#bocajuniors #ole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 38,
-      "views": 41,
+      "reach": 40,
+      "views": 44,
       "saved": 1,
       "shares": 0
     },
@@ -3015,7 +3015,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T03:01:38.694Z",
+  "actualizado": "2026-12-03T04:01:40.252Z",
   "aud": {
     "edad": [
       {
@@ -3135,7 +3135,7 @@
           "25-34",
           "U"
         ],
-        "v": 44
+        "v": 45
       },
       {
         "d": [
@@ -3169,12 +3169,6 @@
     "ciudades": [
       {
         "d": [
-          "Santiago de Cali, Valle del Cauca"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Merlo, Buenos Aires"
         ],
         "v": 2
@@ -3201,24 +3195,6 @@
         "d": [
           "San Luis, San Luis"
         ],
-        "v": 3
-      },
-      {
-        "d": [
-          "Junín, Mendoza"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Berazategui, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Eva Perón, Buenos Aires"
-        ],
         "v": 2
       },
       {
@@ -3237,13 +3213,19 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 49
+        "v": 45
       },
       {
         "d": [
           "General Villegas, Buenos Aires"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Akure, Ondo State"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3256,6 +3238,12 @@
           "Boulogne Sur Mer, Buenos Aires"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Frei Lagonegro, Minas Gerais"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3319,7 +3307,19 @@
       },
       {
         "d": [
-          "Badalona, Cataluña"
+          "Villa de la Quebrada, San Luis"
+        ],
+        "v": 2
+      },
+      {
+        "d": [
+          "Alta Floresta, Mato Grosso"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Remedios de Escalada de San Martín, Buenos Aires"
         ],
         "v": 1
       },
@@ -3331,27 +3331,21 @@
       },
       {
         "d": [
-          "Timon, Maranhão"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Manuel Ocampo, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Coronel Martínez de Hoz, Buenos Aires"
         ],
         "v": 9
       },
       {
         "d": [
+          "Colonia Seré, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1057
+        "v": 1063
       },
       {
         "d": [
@@ -3363,7 +3357,7 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 15
+        "v": 16
       },
       {
         "d": [
@@ -3373,7 +3367,7 @@
       },
       {
         "d": [
-          "El Palomar, Buenos Aires"
+          "Salliqueló, Buenos Aires"
         ],
         "v": 1
       },
@@ -3385,21 +3379,27 @@
       },
       {
         "d": [
-          "Bellocq, Buenos Aires"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
           "San Carlos de Bolívar, Buenos Aires"
         ],
         "v": 9
       },
       {
         "d": [
+          "Ayacucho, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Venado Tuerto, Santa Fe"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Santo Tomé, Santa Fe"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3509,7 +3509,7 @@
         "d": [
           "AR"
         ],
-        "v": 1345
+        "v": 1346
       },
       {
         "d": [
@@ -3536,7 +3536,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-02T08:01:31.237Z"
+    "el": "2026-12-03T04:01:37.941Z"
   },
   "dias": {
     "2026-10-11": {
