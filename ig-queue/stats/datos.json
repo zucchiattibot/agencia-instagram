@@ -1509,14 +1509,14 @@
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 100,
-      "v": 109
+      "a": 106,
+      "v": 117
     },
     "18119782553027883": {
       "t": "2026-12-03T20:01:33+0000",
       "tipo": "IMAGE",
-      "a": 10,
-      "v": 18
+      "a": 25,
+      "v": 36
     }
   },
   "seguidores": {
@@ -1581,11 +1581,11 @@
     "follows_count": 668,
     "media_count": 695,
     "id": "28888466970748824",
-    "el": "2026-12-03T21:01:38.289Z"
+    "el": "2026-12-03T22:01:30.504Z"
   },
   "res30": {
     "reach": 2249,
-    "views": 19034,
+    "views": 19059,
     "profile_views": 83,
     "accounts_engaged": 67
   },
@@ -1598,8 +1598,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 9,
-      "views": 11,
+      "reach": 10,
+      "views": 12,
       "saved": 0,
       "shares": 0
     },
@@ -1611,8 +1611,8 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 77,
-      "views": 91,
+      "reach": 78,
+      "views": 92,
       "saved": 0,
       "shares": 0
     },
@@ -3047,7 +3047,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T21:01:44.401Z",
+  "actualizado": "2026-12-03T22:01:35.649Z",
   "aud": {
     "edad": [
       {

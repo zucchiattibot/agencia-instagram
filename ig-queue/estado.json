@@ -53,7 +53,7 @@
     "mx5d3ernoha",
     "mx5d316febu"
   ],
-  "statsEl": "2026-12-03T21:01:44.401Z",
+  "statsEl": "2026-12-03T22:01:35.649Z",
   "stUltima": {
     "cuando": "2026-12-03T20:01:41.919Z",
     "franja": "16:30",
@@ -61,7 +61,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-03T21:01:31.638Z",
+    "cuando": "2026-12-03T22:01:29.818Z",
     "cola": 50,
     "enRepo": 50,
     "pendientes": []
@@ -196,7 +196,8 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
     "franjas": {
@@ -314,7 +315,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-03",
