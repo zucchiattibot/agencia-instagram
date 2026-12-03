@@ -1497,20 +1497,20 @@
     "18113065430576851": {
       "t": "2026-12-02T13:01:41+0000",
       "tipo": "IMAGE",
-      "a": 113,
-      "v": 129
+      "a": 117,
+      "v": 132
     },
     "18050454176635322": {
       "t": "2026-12-02T20:01:53+0000",
       "tipo": "VIDEO",
-      "a": 95,
-      "v": 108
+      "a": 99,
+      "v": 111
     },
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 64,
-      "v": 72
+      "a": 72,
+      "v": 77
     }
   },
   "seguidores": {
@@ -1573,17 +1573,30 @@
     "username": "agenciaalbor",
     "followers_count": 1403,
     "follows_count": 668,
-    "media_count": 693,
+    "media_count": 694,
     "id": "28888466970748824",
-    "el": "2026-12-03T11:01:42.750Z"
+    "el": "2026-12-03T12:02:18.881Z"
   },
   "res30": {
     "reach": 2167,
-    "views": 18820,
+    "views": 18841,
     "profile_views": 79,
     "accounts_engaged": 65
   },
   "posts": [
+    {
+      "id": "18513468544096282",
+      "timestamp": "2026-12-03T12:02:03+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgfFP_9SHtU/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18174794932465767",
       "timestamp": "2026-12-03T01:01:54+0000",
@@ -1618,7 +1631,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 16,
+      "reach": 17,
       "views": 48,
       "saved": 0,
       "shares": 0
@@ -1631,7 +1644,7 @@
       "like_count": 3,
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 118,
+      "reach": 119,
       "views": 141,
       "saved": 0,
       "shares": 0
@@ -1644,7 +1657,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Empezá a armar tu propia vajilla de diseño con este primer fascículo. ☕ El tazón de porcelana de 450cc ya está disponible para que lo sumes a tus desayunos. Pasá a retirarlo por Agencia Albor, en Carlos Casares. \n\n#tazasvolf #porcelana #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 28,
+      "reach": 29,
       "views": 49,
       "saved": 0,
       "shares": 0
@@ -1736,7 +1749,7 @@
       "comments_count": 0,
       "caption": "¿Querés llevar tu música al parque, a una juntada con amigos o simplemente escucharla fuerte mientras cocinas en casa? Con sonido potente, luces LED de colores y batería recargable, este parlante portátil es todo lo que necesitás para musicalizar cualquier momento sin depender de cables 🎶🔋\n\nPasá a buscarlo por Maipú 175, Agencia Albor. Mandanos un mensaje con la palabra RITMO y te guardamos el tuyo 🎸\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#parlanteportatil #sonidopotente #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 20,
-      "views": 49,
+      "views": 50,
       "saved": 0,
       "shares": 0
     },
@@ -3015,7 +3028,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T11:01:47.821Z",
+  "actualizado": "2026-12-03T12:02:25.568Z",
   "aud": {
     "edad": [
       {
