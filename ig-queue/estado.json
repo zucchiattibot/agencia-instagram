@@ -3,7 +3,8 @@
   "latido": "2026-11-21T03:01:27.235Z",
   "stFranjas": {
     "2026-12-02 09:15": "ok",
-    "2026-12-02 17:00": "ok"
+    "2026-12-02 17:00": "ok",
+    "2026-12-02 20:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -50,20 +51,23 @@
     "mwzjisitde6",
     "mwzji493wb7",
     "mx0k3s7ppe6",
-    "mx59jelxnca"
+    "mx59jelxnca",
+    "mx5d3ernoha"
   ],
-  "statsEl": "2026-12-02T23:01:42.509Z",
+  "statsEl": "2026-12-03T00:00:03.076Z",
   "stUltima": {
-    "cuando": "2026-12-02T20:02:22.077Z",
-    "franja": "17:00",
+    "cuando": "2026-12-02T23:59:24.550Z",
+    "franja": "20:15",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-02T23:01:32.698Z",
-    "cola": 49,
-    "enRepo": 49,
-    "pendientes": []
+    "cuando": "2026-12-02T23:59:10.729Z",
+    "cola": 50,
+    "enRepo": 50,
+    "pendientes": [
+      "20:15"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -162,7 +166,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-02",
@@ -190,7 +194,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-02 20:00": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -237,11 +243,12 @@
       "mrcmvfvlsvkwcj6fc-fb",
       "mrcmx0hrgmrkcowxs-fb",
       "cmx4rxcrd-fb",
-      "mrcmx4wlm6gh5h7xz-fb"
+      "mrcmx4wlm6gh5h7xz-fb",
+      "mrcmx6s82fj913y4g-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-01T21:01:42.003Z",
-      "franja": "18:00",
+      "cuando": "2026-12-02T23:59:55.971Z",
+      "franja": "20:00",
       "ok": 1,
       "fallos": 0
     },
@@ -284,9 +291,12 @@
       "mrcmvfvlsvkwcj6fc-fb": "2026-11-29T11:02:01.830Z",
       "mrcmx0hrgmrkcowxs-fb": "2026-11-29T20:01:50.968Z",
       "cmx4rxcrd-fb": "2026-12-01T15:01:41.782Z",
-      "mrcmx4wlm6gh5h7xz-fb": "2026-12-01T21:01:42.002Z"
+      "mrcmx4wlm6gh5h7xz-fb": "2026-12-01T21:01:42.002Z",
+      "mrcmx6s82fj913y4g-fb": "2026-12-02T23:59:55.970Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmx6s82fj913y4g-fb": "2026-12-02"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-02",
@@ -294,7 +304,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 20:00 (noche temprana) en lugar de 12:00.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 20:00 (noche temprana) en lugar de 12:00.",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-02",
@@ -302,7 +312,12 @@
       "de": "12:00",
       "tramo": "noche temprana"
     },
-    "pruebaRec": [],
+    "pruebaRec": [
+      {
+        "t": "2026-12-02T23:59:55.971Z",
+        "tramo": "noche temprana"
+      }
+    ],
     "pruebaUlt": "2026-12-02",
     "menos": {
       "dia": "2026-12-01",
@@ -316,11 +331,10 @@
       "2026-11-17",
       "2026-11-21",
       "2026-12-01"
-    ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwf0qmmpll8",
+  "stUltimaId": "mx5d3ernoha",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -366,11 +380,13 @@
     "mwzjisitde6": "2026-11-29T22:55:45.677Z",
     "mwzji493wb7": "2026-11-29T23:01:54.003Z",
     "mx0k3s7ppe6": "2026-12-01T11:02:42.862Z",
-    "mx59jelxnca": "2026-12-02T00:02:29.818Z"
+    "mx59jelxnca": "2026-12-02T00:02:29.818Z",
+    "mx5d3ernoha": "2026-12-02T23:59:24.550Z"
   },
   "stUsadosDia": {
     "mwdmob3sgr9": "2026-12-02",
-    "mwf0qmmpll8": "2026-12-02"
+    "mwf0qmmpll8": "2026-12-02",
+    "mx5d3ernoha": "2026-12-02"
   },
   "autoBase": {
     "feed-ig/config.json": {
