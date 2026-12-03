@@ -1,11 +1,7 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-11-21T03:01:27.235Z",
-  "stFranjas": {
-    "2026-12-02 09:15": "ok",
-    "2026-12-02 17:00": "ok",
-    "2026-12-02 20:15": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvjo0vz4xbo",
@@ -54,7 +50,7 @@
     "mx59jelxnca",
     "mx5d3ernoha"
   ],
-  "statsEl": "2026-12-03T02:01:38.036Z",
+  "statsEl": "2026-12-03T03:01:38.694Z",
   "stUltima": {
     "cuando": "2026-12-02T23:59:24.550Z",
     "franja": "20:15",
@@ -62,16 +58,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-03T02:01:25.852Z",
+    "cuando": "2026-12-03T03:01:29.914Z",
     "cola": 50,
     "enRepo": 50,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-02 12:30": "omitida",
-      "2026-12-02 22:00": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -157,22 +150,20 @@
       "mrcmx4wlm6gh5h7xz-ig": "2026-12-02T01:01:42.517Z",
       "mrcmx6s82fj913y4g-ig": "2026-12-03T01:02:00.392Z"
     },
-    "usadosDia": {
-      "mrcmx6s82fj913y4g-ig": "2026-12-02"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-02",
+      "dia": "2026-12-03",
       "extras": [
-        "22:00"
+        "09:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-02",
+      "dia": "2026-12-03",
       "h": "",
       "de": "",
       "tramo": ""
@@ -196,9 +187,7 @@
     ]
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-02 20:00": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -296,23 +285,21 @@
       "mrcmx4wlm6gh5h7xz-fb": "2026-12-01T21:01:42.002Z",
       "mrcmx6s82fj913y4g-fb": "2026-12-02T23:59:55.970Z"
     },
-    "usadosDia": {
-      "mrcmx6s82fj913y4g-fb": "2026-12-02"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-02",
+      "dia": "2026-12-03",
       "extras": [],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 20:00 (noche temprana) en lugar de 12:00.",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-02",
-      "h": "20:00",
-      "de": "12:00",
-      "tramo": "noche temprana"
+      "dia": "2026-12-03",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [
       {
@@ -385,11 +372,7 @@
     "mx59jelxnca": "2026-12-02T00:02:29.818Z",
     "mx5d3ernoha": "2026-12-02T23:59:24.550Z"
   },
-  "stUsadosDia": {
-    "mwdmob3sgr9": "2026-12-02",
-    "mwf0qmmpll8": "2026-12-02",
-    "mx5d3ernoha": "2026-12-02"
-  },
+  "stUsadosDia": {},
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-11-25T19:01:54.718Z",
@@ -556,7 +539,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-02T20:02:31.154Z",
   "stPrueba": {
-    "dia": "2026-12-02",
+    "dia": "2026-12-03",
     "h": "",
     "de": "",
     "tramo": ""
@@ -601,6 +584,5 @@
     "fuente": "csv",
     "n": 104,
     "revisado": "2026-12-02T20:02:31.154Z"
-  },
-  "stInfoPrueba": "Prueba de cantidad hoy: una tanda menos (07:15) para comparar el alcance."
+  }
 }
