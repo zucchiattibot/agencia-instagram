@@ -1503,14 +1503,14 @@
     "18050454176635322": {
       "t": "2026-12-02T20:01:53+0000",
       "tipo": "VIDEO",
-      "a": 103,
-      "v": 116
+      "a": 105,
+      "v": 118
     },
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 78,
-      "v": 84
+      "a": 83,
+      "v": 90
     }
   },
   "seguidores": {
@@ -1575,12 +1575,12 @@
     "follows_count": 668,
     "media_count": 694,
     "id": "28888466970748824",
-    "el": "2026-12-03T14:01:37.338Z"
+    "el": "2026-12-03T15:01:37.679Z"
   },
   "res30": {
-    "reach": 2222,
-    "views": 18920,
-    "profile_views": 79,
+    "reach": 2234,
+    "views": 18947,
+    "profile_views": 80,
     "accounts_engaged": 67
   },
   "posts": [
@@ -1592,8 +1592,8 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 51,
-      "views": 67,
+      "reach": 68,
+      "views": 78,
       "saved": 0,
       "shares": 0
     },
@@ -1735,7 +1735,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "¿Te acordás de esa noche inolvidable donde Boca hizo historia y levantó la copa? 🏆 Toda la emoción de los festejos, el color y los protagonistas quedó plasmada en esta revista premium de edición limitada para hojear mil veces. Te esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#bocajuniors #ole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 40,
+      "reach": 41,
       "views": 44,
       "saved": 1,
       "shares": 0
@@ -3028,7 +3028,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T14:01:42.757Z",
+  "actualizado": "2026-12-03T15:01:43.421Z",
   "aud": {
     "edad": [
       {
