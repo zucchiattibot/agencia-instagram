@@ -54,7 +54,7 @@
     "mx59jelxnca",
     "mx5d3ernoha"
   ],
-  "statsEl": "2026-12-03T00:00:03.076Z",
+  "statsEl": "2026-12-03T01:02:08.483Z",
   "stUltima": {
     "cuando": "2026-12-02T23:59:24.550Z",
     "franja": "20:15",
@@ -62,16 +62,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-02T23:59:10.729Z",
+    "cuando": "2026-12-03T01:01:27.179Z",
     "cola": 50,
     "enRepo": 50,
-    "pendientes": [
-      "20:15"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
-      "2026-12-02 12:30": "omitida"
+      "2026-12-02 12:30": "omitida",
+      "2026-12-02 22:00": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -113,11 +112,12 @@
       "mrcmvi6y6jv2e815k-ig",
       "mrcmx0hrgmrkcowxs-ig",
       "cmx4rxcrd-ig",
-      "mrcmx4wlm6gh5h7xz-ig"
+      "mrcmx4wlm6gh5h7xz-ig",
+      "mrcmx6s82fj913y4g-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-02T01:01:42.518Z",
-      "franja": "21:45",
+      "cuando": "2026-12-03T01:02:00.393Z",
+      "franja": "22:00",
       "ok": 1,
       "fallos": 0
     },
@@ -154,9 +154,12 @@
       "mrcmvi6y6jv2e815k-ig": "2026-11-30T12:03:11.683Z",
       "mrcmx0hrgmrkcowxs-ig": "2026-11-30T21:02:15.127Z",
       "cmx4rxcrd-ig": "2026-12-01T23:02:01.129Z",
-      "mrcmx4wlm6gh5h7xz-ig": "2026-12-02T01:01:42.517Z"
+      "mrcmx4wlm6gh5h7xz-ig": "2026-12-02T01:01:42.517Z",
+      "mrcmx6s82fj913y4g-ig": "2026-12-03T01:02:00.392Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmx6s82fj913y4g-ig": "2026-12-02"
+    },
     "carga": {
       "nivel": 1,
       "dia": "2026-12-02",
@@ -190,8 +193,7 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    ]
   },
   "fdfb": {
     "franjas": {
@@ -304,7 +306,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 20:00 (noche temprana) en lugar de 12:00.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 20:00 (noche temprana) en lugar de 12:00.",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-02",

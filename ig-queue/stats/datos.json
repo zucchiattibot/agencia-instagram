@@ -1497,20 +1497,20 @@
     "18113065430576851": {
       "t": "2026-12-02T13:01:41+0000",
       "tipo": "IMAGE",
-      "a": 78,
-      "v": 91
+      "a": 83,
+      "v": 95
     },
     "18050454176635322": {
       "t": "2026-12-02T20:01:53+0000",
       "tipo": "VIDEO",
-      "a": 47,
-      "v": 58
+      "a": 54,
+      "v": 68
     },
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 14,
+      "v": 20
     }
   },
   "seguidores": {
@@ -1572,17 +1572,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 669,
-    "media_count": 692,
+    "media_count": 693,
     "id": "28888466970748824",
-    "el": "2026-12-02T23:59:57.192Z"
+    "el": "2026-12-03T01:02:01.513Z"
   },
   "res30": {
-    "reach": 2127,
-    "views": 19174,
+    "reach": 2130,
+    "views": 19208,
     "profile_views": 80,
     "accounts_engaged": 59
   },
   "posts": [
+    {
+      "id": "18174794932465767",
+      "timestamp": "2026-12-03T01:01:54+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgd5tFOReFr/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "¿Ya sabés en qué repisa vas a ubicar a Hello Kitty con este tierno disfraz de oso de la colección Hello Kitty and Friends? 🧸✨ Pasá a buscarla por Maipú 175, Agencia Albor.\n#sanrio #carloscasares #figuras\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18649322143020919",
       "timestamp": "2026-12-02T01:01:39+0000",
@@ -1617,8 +1630,8 @@
       "like_count": 3,
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 115,
-      "views": 137,
+      "reach": 116,
+      "views": 139,
       "saved": 0,
       "shares": 0
     },
@@ -3001,7 +3014,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T00:00:03.076Z",
+  "actualizado": "2026-12-03T01:02:08.483Z",
   "aud": {
     "edad": [
       {
