@@ -50,7 +50,7 @@
     "mx59jelxnca",
     "mx5d3ernoha"
   ],
-  "statsEl": "2026-12-03T15:01:43.421Z",
+  "statsEl": "2026-12-03T16:02:08.599Z",
   "stUltima": {
     "cuando": "2026-12-02T23:59:24.550Z",
     "franja": "20:15",
@@ -58,7 +58,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-03T15:01:37.095Z",
+    "cuando": "2026-12-03T16:01:36.572Z",
     "cola": 50,
     "enRepo": 50,
     "pendientes": []
@@ -118,7 +118,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmw0m77zomyubui-ig": "2026-11-03T15:56:10.629Z",
       "mrcmvfvlsvkwcj6fc-ig": "2026-11-04T01:03:26.162Z",
       "mrcmw0067ism3yzn9-ig": "2026-11-06T02:01:59.080Z",
       "mrcmvzjh8k3r238ie-ig": "2026-11-06T11:02:09.916Z",
@@ -193,7 +192,9 @@
     ]
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-03 12:30": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -241,16 +242,16 @@
       "mrcmx0hrgmrkcowxs-fb",
       "cmx4rxcrd-fb",
       "mrcmx4wlm6gh5h7xz-fb",
-      "mrcmx6s82fj913y4g-fb"
+      "mrcmx6s82fj913y4g-fb",
+      "mrcmx59d9t703zbd4-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-02T23:59:55.971Z",
-      "franja": "20:00",
+      "cuando": "2026-12-03T16:02:01.840Z",
+      "franja": "12:30",
       "ok": 1,
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmw0m77zomyubui-fb": "2026-11-03T15:56:15.428Z",
       "mrcmw2fesseg7i1d1-fb": "2026-11-05T15:01:45.470Z",
       "mrcmvi6y6jv2e815k-fb": "2026-11-05T21:01:38.238Z",
       "mrcmvl9ewp8zu938d-fb": "2026-11-07T00:01:57.928Z",
@@ -289,9 +290,12 @@
       "mrcmx0hrgmrkcowxs-fb": "2026-11-29T20:01:50.968Z",
       "cmx4rxcrd-fb": "2026-12-01T15:01:41.782Z",
       "mrcmx4wlm6gh5h7xz-fb": "2026-12-01T21:01:42.002Z",
-      "mrcmx6s82fj913y4g-fb": "2026-12-02T23:59:55.970Z"
+      "mrcmx6s82fj913y4g-fb": "2026-12-02T23:59:55.970Z",
+      "mrcmx59d9t703zbd4-fb": "2026-12-03T16:02:01.838Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmx59d9t703zbd4-fb": "2026-12-03"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-03",
@@ -559,7 +563,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-02T22:01:27.981Z",
+    "cuando": "2026-12-03T16:01:36.338Z",
     "n": 1
   },
   "stM": {

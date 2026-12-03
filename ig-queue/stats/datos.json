@@ -1503,14 +1503,14 @@
     "18050454176635322": {
       "t": "2026-12-02T20:01:53+0000",
       "tipo": "VIDEO",
-      "a": 105,
-      "v": 118
+      "a": 108,
+      "v": 121
     },
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 83,
-      "v": 90
+      "a": 87,
+      "v": 93
     }
   },
   "seguidores": {
@@ -1575,12 +1575,12 @@
     "follows_count": 668,
     "media_count": 694,
     "id": "28888466970748824",
-    "el": "2026-12-03T15:01:37.679Z"
+    "el": "2026-12-03T16:02:02.773Z"
   },
   "res30": {
-    "reach": 2234,
-    "views": 18947,
-    "profile_views": 80,
+    "reach": 2240,
+    "views": 18962,
+    "profile_views": 81,
     "accounts_engaged": 67
   },
   "posts": [
@@ -1592,8 +1592,8 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 68,
-      "views": 78,
+      "reach": 71,
+      "views": 83,
       "saved": 0,
       "shares": 0
     },
@@ -1657,8 +1657,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Empezá a armar tu propia vajilla de diseño con este primer fascículo. ☕ El tazón de porcelana de 450cc ya está disponible para que lo sumes a tus desayunos. Pasá a retirarlo por Agencia Albor, en Carlos Casares. \n\n#tazasvolf #porcelana #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 29,
-      "views": 49,
+      "reach": 31,
+      "views": 51,
       "saved": 0,
       "shares": 0
     },
@@ -3028,7 +3028,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T15:01:43.421Z",
+  "actualizado": "2026-12-03T16:02:08.599Z",
   "aud": {
     "edad": [
       {
