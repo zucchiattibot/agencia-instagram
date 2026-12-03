@@ -1503,14 +1503,14 @@
     "18050454176635322": {
       "t": "2026-12-02T20:01:53+0000",
       "tipo": "VIDEO",
-      "a": 100,
-      "v": 115
+      "a": 103,
+      "v": 116
     },
     "18378329563212542": {
       "t": "2026-12-02T23:59:17+0000",
       "tipo": "IMAGE",
-      "a": 73,
-      "v": 81
+      "a": 78,
+      "v": 84
     }
   },
   "seguidores": {
@@ -1575,13 +1575,13 @@
     "follows_count": 668,
     "media_count": 694,
     "id": "28888466970748824",
-    "el": "2026-12-03T13:01:37.215Z"
+    "el": "2026-12-03T14:01:37.338Z"
   },
   "res30": {
-    "reach": 2196,
-    "views": 18873,
+    "reach": 2222,
+    "views": 18920,
     "profile_views": 79,
-    "accounts_engaged": 65
+    "accounts_engaged": 67
   },
   "posts": [
     {
@@ -1589,11 +1589,11 @@
       "timestamp": "2026-12-03T12:02:03+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgfFP_9SHtU/",
-      "like_count": 0,
+      "like_count": 2,
       "comments_count": 0,
       "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 27,
-      "views": 40,
+      "reach": 51,
+      "views": 67,
       "saved": 0,
       "shares": 0
     },
@@ -1605,8 +1605,8 @@
       "like_count": 6,
       "comments_count": 0,
       "caption": "¿Ya sabés en qué repisa vas a ubicar a Hello Kitty con este tierno disfraz de oso de la colección Hello Kitty and Friends? 🧸✨ Pasá a buscarla por Maipú 175, Agencia Albor.\n#sanrio #carloscasares #figuras\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 109,
-      "views": 120,
+      "reach": 111,
+      "views": 123,
       "saved": 0,
       "shares": 1
     },
@@ -1631,8 +1631,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 17,
-      "views": 51,
+      "reach": 18,
+      "views": 53,
       "saved": 0,
       "shares": 0
     },
@@ -3028,7 +3028,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-03T13:01:44.748Z",
+  "actualizado": "2026-12-03T14:01:42.757Z",
   "aud": {
     "edad": [
       {
