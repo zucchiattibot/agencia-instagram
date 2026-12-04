@@ -58,7 +58,7 @@
     "mx5d35m0cjo",
     "mx6s8strz87"
   ],
-  "statsEl": "2026-12-04T21:03:35.588Z",
+  "statsEl": "2026-12-04T22:01:48.363Z",
   "stUltima": {
     "cuando": "2026-12-04T21:03:26.255Z",
     "franja": "17:45",
@@ -66,7 +66,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-04T21:36:24.072Z",
+    "cuando": "2026-12-04T22:01:30.811Z",
     "cola": 53,
     "enRepo": 52,
     "pendientes": []
@@ -74,7 +74,8 @@
   "fdig": {
     "franjas": {
       "2026-12-04 13:15": "ok",
-      "2026-12-04 16:00": "ok"
+      "2026-12-04 16:00": "ok",
+      "2026-12-04 18:45": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -121,11 +122,12 @@
       "mrcmx59d9t703zbd4-ig",
       "mrcmx7s7fvh311778-ig",
       "mrcmx96gkh1g5ui5e-ig",
-      "mrcmx9alnlhug4roj-ig"
+      "mrcmx9alnlhug4roj-ig",
+      "mrcmx9f0yuuxbk99j-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-04T19:02:10.619Z",
-      "franja": "16:00",
+      "cuando": "2026-12-04T22:01:40.321Z",
+      "franja": "18:45",
       "ok": 1,
       "fallos": 0
     },
@@ -165,11 +167,13 @@
       "mrcmx59d9t703zbd4-ig": "2026-12-03T12:02:17.599Z",
       "mrcmx7s7fvh311778-ig": "2026-12-03T17:01:45.067Z",
       "mrcmx96gkh1g5ui5e-ig": "2026-12-04T17:02:19.453Z",
-      "mrcmx9alnlhug4roj-ig": "2026-12-04T19:02:10.618Z"
+      "mrcmx9alnlhug4roj-ig": "2026-12-04T19:02:10.618Z",
+      "mrcmx9f0yuuxbk99j-ig": "2026-12-04T22:01:40.320Z"
     },
     "usadosDia": {
       "mrcmx96gkh1g5ui5e-ig": "2026-12-04",
-      "mrcmx9alnlhug4roj-ig": "2026-12-04"
+      "mrcmx9alnlhug4roj-ig": "2026-12-04",
+      "mrcmx9f0yuuxbk99j-ig": "2026-12-04"
     },
     "carga": {
       "nivel": 1,
@@ -181,7 +185,7 @@
       "cambio": "2026-11-29"
     },
     "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
-    "ultimaProv": "La Nacion",
+    "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-04",
       "h": "",
