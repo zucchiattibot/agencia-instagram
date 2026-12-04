@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-04 07:30": "ok",
     "2026-12-04 09:00": "ok",
-    "2026-12-04 17:45": "ok"
+    "2026-12-04 17:45": "ok",
+    "2026-12-04 19:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -56,20 +57,23 @@
     "mx5d316febu",
     "mx5d3b6knmp",
     "mx5d35m0cjo",
-    "mx6s8strz87"
+    "mx6s8strz87",
+    "mx884h9usby"
   ],
-  "statsEl": "2026-12-04T22:01:48.363Z",
+  "statsEl": "2026-12-04T23:01:57.075Z",
   "stUltima": {
-    "cuando": "2026-12-04T21:03:26.255Z",
-    "franja": "17:45",
+    "cuando": "2026-12-04T23:01:49.275Z",
+    "franja": "19:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-04T22:01:30.811Z",
+    "cuando": "2026-12-04T23:01:35.547Z",
     "cola": 53,
     "enRepo": 52,
-    "pendientes": []
+    "pendientes": [
+      "19:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -184,7 +188,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
     "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-04",
@@ -351,7 +355,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwfq9hkkpel",
+  "stUltimaId": "mx884h9usby",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -402,12 +406,14 @@
     "mx5d316febu": "2026-12-03T20:01:41.919Z",
     "mx5d3b6knmp": "2026-12-03T23:01:47.654Z",
     "mx5d35m0cjo": "2026-12-04T11:01:45.531Z",
-    "mx6s8strz87": "2026-12-04T12:02:54.035Z"
+    "mx6s8strz87": "2026-12-04T12:02:54.035Z",
+    "mx884h9usby": "2026-12-04T23:01:49.275Z"
   },
   "stUsadosDia": {
     "mx5d35m0cjo": "2026-12-04",
     "mx6s8strz87": "2026-12-04",
-    "mwfq9hkkpel": "2026-12-04"
+    "mwfq9hkkpel": "2026-12-04",
+    "mx884h9usby": "2026-12-04"
   },
   "autoBase": {
     "feed-ig/config.json": {
