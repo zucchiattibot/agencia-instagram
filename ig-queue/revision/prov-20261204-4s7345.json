@@ -1,0 +1,17 @@
+{
+  "id": "prov-20261204-4s7345",
+  "prov": "coleccioneslanacion",
+  "nombre": "La Nacion",
+  "caption": "Se Consiguen en quioscos de diarios y revistas y también en la web de Colecciones La Nación\nhttp://colecciones.lanacion.com.ar/info-vinilos-david-bowie\n@coleccioneslanacion @soy.prensa",
+  "permalink": "https://www.instagram.com/p/Dgh3q_xhEfo",
+  "ts": "2026-12-04T14:04:19.000Z",
+  "tipo": "video",
+  "medias": [
+    {
+      "ruta": "ig-queue/media/prov-20261204-4s7345-1.mp4",
+      "video": true
+    }
+  ],
+  "creado": "2026-12-04T17:01:48.159Z",
+  "estado": "revisar"
+}

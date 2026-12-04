@@ -1515,26 +1515,26 @@
     "18119782553027883": {
       "t": "2026-12-03T20:01:33+0000",
       "tipo": "IMAGE",
-      "a": 114,
-      "v": 135
+      "a": 116,
+      "v": 138
     },
     "18180371701454914": {
       "t": "2026-12-03T23:01:39+0000",
       "tipo": "IMAGE",
-      "a": 94,
-      "v": 111
+      "a": 96,
+      "v": 115
     },
     "18122334032087288": {
       "t": "2026-12-04T11:01:38+0000",
       "tipo": "IMAGE",
-      "a": 50,
-      "v": 54
+      "a": 55,
+      "v": 63
     },
     "18444702856194711": {
       "t": "2026-12-04T12:02:16+0000",
       "tipo": "VIDEO",
-      "a": 38,
-      "v": 43
+      "a": 44,
+      "v": 53
     }
   },
   "seguidores": {
@@ -1598,17 +1598,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 668,
-    "media_count": 695,
+    "media_count": 696,
     "id": "28888466970748824",
-    "el": "2026-12-04T16:01:35.721Z"
+    "el": "2026-12-04T17:02:20.653Z"
   },
   "res30": {
-    "reach": 2255,
-    "views": 18824,
+    "reach": 2258,
+    "views": 18843,
     "profile_views": 78,
     "accounts_engaged": 67
   },
   "posts": [
+    {
+      "id": "18148349761580463",
+      "timestamp": "2026-12-04T17:02:13+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgiMZxhvoaw/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "¿Quién no se paró frente al espejo a imitar la mirada eléctrica y el estilo único del gran Duque del rock ⚡? Encontrá los mejores fascículos de la colección en Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#davidbowie #carloscasares #musica\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18350742421255668",
       "timestamp": "2026-12-03T17:01:41+0000",
@@ -1617,8 +1630,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 17,
-      "views": 20,
+      "reach": 18,
+      "views": 21,
       "saved": 0,
       "shares": 0
     },
@@ -3066,7 +3079,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-04T16:01:41.673Z",
+  "actualizado": "2026-12-04T17:02:26.360Z",
   "aud": {
     "edad": [
       {
