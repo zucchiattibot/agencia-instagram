@@ -1521,20 +1521,32 @@
     "18180371701454914": {
       "t": "2026-12-03T23:01:39+0000",
       "tipo": "IMAGE",
-      "a": 112,
-      "v": 129
+      "a": 115,
+      "v": 134
     },
     "18122334032087288": {
       "t": "2026-12-04T11:01:38+0000",
       "tipo": "IMAGE",
-      "a": 77,
-      "v": 85
+      "a": 81,
+      "v": 89
     },
     "18444702856194711": {
       "t": "2026-12-04T12:02:16+0000",
       "tipo": "VIDEO",
-      "a": 69,
-      "v": 79
+      "a": 72,
+      "v": 83
+    },
+    "18126147656004711": {
+      "t": "2026-12-04T21:02:55+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
+    },
+    "18114408107243961": {
+      "t": "2026-12-04T20:51:50+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 6
     }
   },
   "seguidores": {
@@ -1600,11 +1612,11 @@
     "follows_count": 668,
     "media_count": 697,
     "id": "28888466970748824",
-    "el": "2026-12-04T20:01:33.368Z"
+    "el": "2026-12-04T21:03:27.945Z"
   },
   "res30": {
     "reach": 2267,
-    "views": 18948,
+    "views": 18961,
     "profile_views": 79,
     "accounts_engaged": 67
   },
@@ -1617,8 +1629,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 4,
-      "views": 5,
+      "reach": 5,
+      "views": 6,
       "saved": 0,
       "shares": 0
     },
@@ -1773,8 +1785,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes de taller en casa tienen otra emoción cuando hay que ajustar cada tuerca y dar forma a este clásico de siempre. 🔧\n\nNo te quedes sin tu kit: reservalo mandándonos un mensaje directo y pasá a retirarlo por Maipú 175, Agencia Albor. \n\n#MeccanoMasters #armables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 17,
-      "views": 43,
+      "reach": 18,
+      "views": 44,
       "saved": 1,
       "shares": 0
     },
@@ -3092,7 +3104,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-04T20:01:41.195Z",
+  "actualizado": "2026-12-04T21:03:35.588Z",
   "aud": {
     "edad": [
       {
@@ -3252,6 +3264,12 @@
       },
       {
         "d": [
+          "Monteros, Tucuman"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -3273,6 +3291,12 @@
           "San Luis, San Luis"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Montevideo, Montevideo Department"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3300,15 +3324,15 @@
       },
       {
         "d": [
-          "Akure, Ondo State"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
+      },
+      {
+        "d": [
+          "San Isidro, Catamarca"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3348,6 +3372,12 @@
       },
       {
         "d": [
+          "Hinojo, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "General Belgrano, Buenos Aires"
         ],
         "v": 2
@@ -3362,7 +3392,7 @@
         "d": [
           "Moctezuma, Buenos Aires"
         ],
-        "v": 18
+        "v": 17
       },
       {
         "d": [
@@ -3390,18 +3420,6 @@
       },
       {
         "d": [
-          "Alta Floresta, Mato Grosso"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Remedios de Escalada de San Martín, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "San Miguel de Tucumán, Tucuman"
         ],
         "v": 2
@@ -3414,15 +3432,9 @@
       },
       {
         "d": [
-          "Colonia Seré, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1063
+        "v": 1062
       },
       {
         "d": [
@@ -3434,7 +3446,7 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 16
+        "v": 17
       },
       {
         "d": [
@@ -3444,13 +3456,13 @@
       },
       {
         "d": [
-          "Salliqueló, Buenos Aires"
+          "Lanús, Buenos Aires"
         ],
-        "v": 1
+        "v": 2
       },
       {
         "d": [
-          "Lanús, Buenos Aires"
+          "Bellocq, Buenos Aires"
         ],
         "v": 2
       },
@@ -3474,9 +3486,9 @@
       },
       {
         "d": [
-          "Santo Tomé, Santa Fe"
+          "Bragado, Buenos Aires"
         ],
-        "v": 1
+        "v": 2
       },
       {
         "d": [
@@ -3486,15 +3498,15 @@
       },
       {
         "d": [
-          "Bragado, Buenos Aires"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
           "Rosario, Santa Fe"
         ],
         "v": 4
+      },
+      {
+        "d": [
+          "San Vicente, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3613,7 +3625,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-04T00:01:47.718Z"
+    "el": "2026-12-04T21:03:34.162Z"
   },
   "dias": {
     "2026-10-11": {

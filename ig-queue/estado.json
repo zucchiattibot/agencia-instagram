@@ -3,7 +3,8 @@
   "latido": "2026-11-21T03:01:27.235Z",
   "stFranjas": {
     "2026-12-04 07:30": "ok",
-    "2026-12-04 09:00": "ok"
+    "2026-12-04 09:00": "ok",
+    "2026-12-04 17:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -57,18 +58,20 @@
     "mx5d35m0cjo",
     "mx6s8strz87"
   ],
-  "statsEl": "2026-12-04T20:01:41.195Z",
+  "statsEl": "2026-12-04T21:03:35.588Z",
   "stUltima": {
-    "cuando": "2026-12-04T12:02:54.035Z",
-    "franja": "09:00",
+    "cuando": "2026-12-04T21:03:26.255Z",
+    "franja": "17:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-04T20:01:31.734Z",
+    "cuando": "2026-12-04T21:01:29.935Z",
     "cola": 53,
     "enRepo": 52,
-    "pendientes": []
+    "pendientes": [
+      "17:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -179,7 +182,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-04",
@@ -315,7 +318,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 19:45.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 19:45.",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-04",
@@ -346,7 +349,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mx6s8strz87",
+  "stUltimaId": "mwfq9hkkpel",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -359,7 +362,7 @@
     "mwbhvyjvxia": "2026-12-01T22:01:47.465Z",
     "mwdmob3sgr9": "2026-12-02T13:01:53.273Z",
     "mwf0qmmpll8": "2026-12-02T20:02:22.077Z",
-    "mwfq9hkkpel": "2026-11-15T21:02:23.525Z",
+    "mwfq9hkkpel": "2026-12-04T21:03:26.255Z",
     "mwhzbofe18y": "2026-11-16T17:01:42.965Z",
     "mweubd1si44": "2026-11-16T23:01:42.946Z",
     "mwcieh6nv8x": "2026-11-17T15:02:29.136Z",
@@ -401,7 +404,8 @@
   },
   "stUsadosDia": {
     "mx5d35m0cjo": "2026-12-04",
-    "mx6s8strz87": "2026-12-04"
+    "mx6s8strz87": "2026-12-04",
+    "mwfq9hkkpel": "2026-12-04"
   },
   "autoBase": {
     "feed-ig/config.json": {
