@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-11-21T03:01:27.235Z",
   "stFranjas": {
-    "2026-12-04 07:30": "ok"
+    "2026-12-04 07:30": "ok",
+    "2026-12-04 09:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -53,21 +54,22 @@
     "mx5d3ernoha",
     "mx5d316febu",
     "mx5d3b6knmp",
-    "mx5d35m0cjo"
+    "mx5d35m0cjo",
+    "mx6s8strz87"
   ],
-  "statsEl": "2026-12-04T11:01:54.620Z",
+  "statsEl": "2026-12-04T12:03:03.344Z",
   "stUltima": {
-    "cuando": "2026-12-04T11:01:45.531Z",
-    "franja": "07:30",
+    "cuando": "2026-12-04T12:02:54.035Z",
+    "franja": "09:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-04T11:01:31.848Z",
+    "cuando": "2026-12-04T12:01:32.407Z",
     "cola": 51,
     "enRepo": 51,
     "pendientes": [
-      "07:30"
+      "09:00"
     ]
   },
   "fdig": {
@@ -337,7 +339,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mx5d35m0cjo",
+  "stUltimaId": "mx6s8strz87",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -387,10 +389,12 @@
     "mx5d3ernoha": "2026-12-02T23:59:24.550Z",
     "mx5d316febu": "2026-12-03T20:01:41.919Z",
     "mx5d3b6knmp": "2026-12-03T23:01:47.654Z",
-    "mx5d35m0cjo": "2026-12-04T11:01:45.531Z"
+    "mx5d35m0cjo": "2026-12-04T11:01:45.531Z",
+    "mx6s8strz87": "2026-12-04T12:02:54.035Z"
   },
   "stUsadosDia": {
-    "mx5d35m0cjo": "2026-12-04"
+    "mx5d35m0cjo": "2026-12-04",
+    "mx6s8strz87": "2026-12-04"
   },
   "autoBase": {
     "feed-ig/config.json": {

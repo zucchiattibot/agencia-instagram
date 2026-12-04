@@ -1515,18 +1515,24 @@
     "18119782553027883": {
       "t": "2026-12-03T20:01:33+0000",
       "tipo": "IMAGE",
-      "a": 94,
-      "v": 115
+      "a": 99,
+      "v": 122
     },
     "18180371701454914": {
       "t": "2026-12-03T23:01:39+0000",
       "tipo": "IMAGE",
-      "a": 71,
-      "v": 85
+      "a": 75,
+      "v": 92
     },
     "18122334032087288": {
       "t": "2026-12-04T11:01:38+0000",
       "tipo": "IMAGE",
+      "a": 13,
+      "v": 16
+    },
+    "18444702856194711": {
+      "t": "2026-12-04T12:02:16+0000",
+      "tipo": "VIDEO",
       "a": 0,
       "v": 0
     }
@@ -1594,11 +1600,11 @@
     "follows_count": 668,
     "media_count": 695,
     "id": "28888466970748824",
-    "el": "2026-12-04T11:01:46.876Z"
+    "el": "2026-12-04T12:02:56.210Z"
   },
   "res30": {
-    "reach": 2246,
-    "views": 18669,
+    "reach": 2252,
+    "views": 18703,
     "profile_views": 78,
     "accounts_engaged": 67
   },
@@ -1624,8 +1630,8 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 94,
-      "views": 114,
+      "reach": 102,
+      "views": 121,
       "saved": 0,
       "shares": 0
     },
@@ -3060,7 +3066,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-04T11:01:54.620Z",
+  "actualizado": "2026-12-04T12:03:03.344Z",
   "aud": {
     "edad": [
       {
