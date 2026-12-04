@@ -1515,26 +1515,26 @@
     "18119782553027883": {
       "t": "2026-12-03T20:01:33+0000",
       "tipo": "IMAGE",
-      "a": 121,
-      "v": 141
+      "a": 126,
+      "v": 148
     },
     "18180371701454914": {
       "t": "2026-12-03T23:01:39+0000",
       "tipo": "IMAGE",
-      "a": 102,
-      "v": 120
+      "a": 110,
+      "v": 128
     },
     "18122334032087288": {
       "t": "2026-12-04T11:01:38+0000",
       "tipo": "IMAGE",
-      "a": 64,
-      "v": 70
+      "a": 73,
+      "v": 80
     },
     "18444702856194711": {
       "t": "2026-12-04T12:02:16+0000",
       "tipo": "VIDEO",
-      "a": 54,
-      "v": 61
+      "a": 63,
+      "v": 74
     }
   },
   "seguidores": {
@@ -1598,17 +1598,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 668,
-    "media_count": 696,
+    "media_count": 697,
     "id": "28888466970748824",
-    "el": "2026-12-04T18:01:35.139Z"
+    "el": "2026-12-04T19:02:11.850Z"
   },
   "res30": {
-    "reach": 2258,
-    "views": 18883,
-    "profile_views": 78,
+    "reach": 2264,
+    "views": 18925,
+    "profile_views": 79,
     "accounts_engaged": 67
   },
   "posts": [
+    {
+      "id": "17991135326886105",
+      "timestamp": "2026-12-04T19:02:04+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgiaHXbx6Dt/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18148349761580463",
       "timestamp": "2026-12-04T17:02:13+0000",
@@ -1617,8 +1630,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Quién no se paró frente al espejo a imitar la mirada eléctrica y el estilo único del gran Duque del rock ⚡? Encontrá los mejores fascículos de la colección en Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#davidbowie #carloscasares #musica\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 4,
-      "views": 5,
+      "reach": 6,
+      "views": 8,
       "saved": 0,
       "shares": 0
     },
@@ -1669,8 +1682,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Preparando la pastaflora o unas ricas tartas dulces para el finde? 🥧✨ Con la tartera anti adherente de silicona premium de la entrega N°5 de Super Repostería te asegurás que el fondo quede crocante y nada se pegue. \n\nPasá a buscar tu ejemplar por Maipú 175, Agencia Albor, Carlos Casares.\n\nMandanos un mensaje para reservar la tuya.\n\n#soklingen #carloscasares #superreposteria\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 12,
-      "views": 19,
+      "reach": 13,
+      "views": 20,
       "saved": 0,
       "shares": 0
     },
@@ -1682,8 +1695,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 20,
-      "views": 62,
+      "reach": 21,
+      "views": 63,
       "saved": 0,
       "shares": 0
     },
@@ -1695,7 +1708,7 @@
       "like_count": 3,
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 119,
+      "reach": 120,
       "views": 141,
       "saved": 0,
       "shares": 0
@@ -3079,7 +3092,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-04T18:01:41.193Z",
+  "actualizado": "2026-12-04T19:02:19.221Z",
   "aud": {
     "edad": [
       {
