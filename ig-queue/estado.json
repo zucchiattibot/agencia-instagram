@@ -52,7 +52,7 @@
     "mx5d316febu",
     "mx5d3b6knmp"
   ],
-  "statsEl": "2026-12-04T06:01:42.182Z",
+  "statsEl": "2026-12-04T07:01:32.336Z",
   "stUltima": {
     "cuando": "2026-12-03T23:01:47.655Z",
     "franja": "19:45",
@@ -60,7 +60,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-04T06:01:35.446Z",
+    "cuando": "2026-12-04T07:01:26.281Z",
     "cola": 51,
     "enRepo": 51,
     "pendientes": []
