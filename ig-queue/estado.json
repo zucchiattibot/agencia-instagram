@@ -57,7 +57,7 @@
     "mx5d35m0cjo",
     "mx6s8strz87"
   ],
-  "statsEl": "2026-12-04T12:03:03.344Z",
+  "statsEl": "2026-12-04T13:01:36.759Z",
   "stUltima": {
     "cuando": "2026-12-04T12:02:54.035Z",
     "franja": "09:00",
@@ -65,12 +65,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-04T12:01:32.407Z",
+    "cuando": "2026-12-04T13:01:28.955Z",
     "cola": 51,
     "enRepo": 51,
-    "pendientes": [
-      "09:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},
