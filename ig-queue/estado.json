@@ -1,10 +1,7 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-11-21T03:01:27.235Z",
-  "stFranjas": {
-    "2026-12-03 16:30": "ok",
-    "2026-12-03 19:45": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvjo0vz4xbo",
@@ -55,7 +52,7 @@
     "mx5d316febu",
     "mx5d3b6knmp"
   ],
-  "statsEl": "2026-12-04T02:01:37.249Z",
+  "statsEl": "2026-12-04T03:01:53.121Z",
   "stUltima": {
     "cuando": "2026-12-03T23:01:47.655Z",
     "franja": "19:45",
@@ -63,17 +60,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-04T02:01:30.845Z",
+    "cuando": "2026-12-04T03:01:46.458Z",
     "cola": 51,
     "enRepo": 51,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-03 09:00": "ok",
-      "2026-12-03 13:45": "ok",
-      "2026-12-03 19:00": "omitida"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -161,23 +154,20 @@
       "mrcmx59d9t703zbd4-ig": "2026-12-03T12:02:17.599Z",
       "mrcmx7s7fvh311778-ig": "2026-12-03T17:01:45.067Z"
     },
-    "usadosDia": {
-      "mrcmx59d9t703zbd4-ig": "2026-12-03",
-      "mrcmx7s7fvh311778-ig": "2026-12-03"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-03",
+      "dia": "2026-12-04",
       "extras": [
-        "09:00"
+        "16:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-03",
+      "dia": "2026-12-04",
       "h": "",
       "de": "",
       "tramo": ""
@@ -202,10 +192,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-03 12:30": "ok",
-      "2026-12-03 17:15": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -306,24 +293,21 @@
       "mrcmx59d9t703zbd4-fb": "2026-12-03T16:02:01.838Z",
       "mrcmx7s7fvh311778-fb": "2026-12-03T21:01:37.464Z"
     },
-    "usadosDia": {
-      "mrcmx59d9t703zbd4-fb": "2026-12-03",
-      "mrcmx7s7fvh311778-fb": "2026-12-03"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-03",
+      "dia": "2026-12-04",
       "extras": [],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 19:45.",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-03",
-      "h": "",
-      "de": "",
-      "tramo": ""
+      "dia": "2026-12-04",
+      "h": "21:30",
+      "de": "19:45",
+      "tramo": "noche"
     },
     "pruebaRec": [
       {
@@ -331,7 +315,7 @@
         "tramo": "noche temprana"
       }
     ],
-    "pruebaUlt": "2026-12-02",
+    "pruebaUlt": "2026-12-04",
     "menos": {
       "dia": "2026-12-01",
       "ult": "2026-12-01",
@@ -399,10 +383,7 @@
     "mx5d316febu": "2026-12-03T20:01:41.919Z",
     "mx5d3b6knmp": "2026-12-03T23:01:47.654Z"
   },
-  "stUsadosDia": {
-    "mx5d316febu": "2026-12-03",
-    "mx5d3b6knmp": "2026-12-03"
-  },
+  "stUsadosDia": {},
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-11-25T19:01:54.718Z",
@@ -569,7 +550,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-02T20:02:31.154Z",
   "stPrueba": {
-    "dia": "2026-12-03",
+    "dia": "2026-12-04",
     "h": "",
     "de": "",
     "tramo": ""
