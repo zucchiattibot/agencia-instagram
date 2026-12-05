@@ -1539,26 +1539,26 @@
     "18126147656004711": {
       "t": "2026-12-04T21:02:55+0000",
       "tipo": "VIDEO",
-      "a": 99,
-      "v": 113
+      "a": 103,
+      "v": 118
     },
     "18114408107243961": {
       "t": "2026-12-04T20:51:50+0000",
       "tipo": "IMAGE",
-      "a": 101,
-      "v": 116
+      "a": 105,
+      "v": 122
     },
     "17891192118624085": {
       "t": "2026-12-04T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 90,
-      "v": 103
+      "a": 94,
+      "v": 107
     },
     "18136261933773728": {
       "t": "2026-12-05T12:59:31+0000",
       "tipo": "IMAGE",
-      "a": 34,
-      "v": 39
+      "a": 43,
+      "v": 55
     }
   },
   "seguidores": {
@@ -1617,21 +1617,21 @@
     "2026-12-02": 1404,
     "2026-12-03": 1404,
     "2026-12-04": 1404,
-    "2026-12-05": 1405
+    "2026-12-05": 1406
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1405,
+    "followers_count": 1406,
     "follows_count": 668,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-05T16:01:29.946Z"
+    "el": "2026-12-05T17:01:31.435Z"
   },
   "res30": {
     "reach": 2225,
-    "views": 18729,
-    "profile_views": 81,
-    "accounts_engaged": 63
+    "views": 18764,
+    "profile_views": 82,
+    "accounts_engaged": 64
   },
   "posts": [
     {
@@ -1642,8 +1642,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 3,
-      "views": 6,
+      "reach": 6,
+      "views": 10,
       "saved": 0,
       "shares": 0
     },
@@ -1668,9 +1668,9 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 29,
-      "views": 36,
-      "saved": 0,
+      "reach": 30,
+      "views": 37,
+      "saved": 1,
       "shares": 0
     },
     {
@@ -1785,7 +1785,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Buscás una opción distinta para estimular la curiosidad de los chicos en casa? 🦒🔍\n\nDejá tu mensaje y te contamos cómo conseguirlo en Maipú 175, Agencia Albor.\n\n#juguetesinfantiles #carloscasares #Magnetix\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 31,
+      "reach": 32,
       "views": 46,
       "saved": 0,
       "shares": 0
@@ -1799,7 +1799,7 @@
       "comments_count": 0,
       "caption": "Volver a conectar con uno mismo y sanar los vínculos requiere herramientas claras y mucha lectura consciente. 📖 Encontrá este ejemplar de Alaleh Nejafian pasando por Agencia Albor, Carlos Casares. \n\nMandanos un mensaje con la palabra VINCULO y te lo separamos.\n\n#elamorcontratodo #alalehnejafian #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 49,
-      "views": 110,
+      "views": 111,
       "saved": 0,
       "shares": 0
     },
@@ -3143,7 +3143,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-05T16:01:36.701Z",
+  "actualizado": "2026-12-05T17:01:38.977Z",
   "aud": {
     "edad": [
       {
