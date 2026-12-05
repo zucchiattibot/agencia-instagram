@@ -1533,8 +1533,8 @@
     "18444702856194711": {
       "t": "2026-12-04T12:02:16+0000",
       "tipo": "VIDEO",
-      "a": 107,
-      "v": 123
+      "a": 108,
+      "v": 124
     },
     "18126147656004711": {
       "t": "2026-12-04T21:02:55+0000",
@@ -1552,7 +1552,7 @@
       "t": "2026-12-04T23:01:41+0000",
       "tipo": "IMAGE",
       "a": 65,
-      "v": 73
+      "v": 74
     }
   },
   "seguidores": {
@@ -1619,13 +1619,13 @@
     "follows_count": 668,
     "media_count": 698,
     "id": "28888466970748824",
-    "el": "2026-12-05T07:01:34.527Z"
+    "el": "2026-12-05T08:01:45.553Z"
   },
   "res30": {
-    "reach": 2282,
-    "views": 19388,
-    "profile_views": 79,
-    "accounts_engaged": 68
+    "reach": 2210,
+    "views": 18573,
+    "profile_views": 78,
+    "accounts_engaged": 63
   },
   "posts": [
     {
@@ -1649,8 +1649,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 20,
-      "views": 27,
+      "reach": 24,
+      "views": 30,
       "saved": 0,
       "shares": 0
     },
@@ -3124,7 +3124,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-05T07:01:40.841Z",
+  "actualizado": "2026-12-05T08:01:50.263Z",
   "aud": {
     "edad": [
       {
