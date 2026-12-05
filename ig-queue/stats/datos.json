@@ -1539,26 +1539,26 @@
     "18126147656004711": {
       "t": "2026-12-04T21:02:55+0000",
       "tipo": "VIDEO",
-      "a": 82,
-      "v": 91
+      "a": 90,
+      "v": 100
     },
     "18114408107243961": {
       "t": "2026-12-04T20:51:50+0000",
       "tipo": "IMAGE",
-      "a": 85,
-      "v": 100
+      "a": 95,
+      "v": 109
     },
     "17891192118624085": {
       "t": "2026-12-04T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 72,
-      "v": 83
+      "a": 82,
+      "v": 94
     },
     "18136261933773728": {
       "t": "2026-12-05T12:59:31+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 13,
+      "v": 14
     }
   },
   "seguidores": {
@@ -1625,11 +1625,11 @@
     "follows_count": 668,
     "media_count": 698,
     "id": "28888466970748824",
-    "el": "2026-12-05T12:59:41.642Z"
+    "el": "2026-12-05T14:01:34.835Z"
   },
   "res30": {
     "reach": 2219,
-    "views": 18617,
+    "views": 18664,
     "profile_views": 78,
     "accounts_engaged": 63
   },
@@ -1733,8 +1733,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 22,
-      "views": 64,
+      "reach": 23,
+      "views": 65,
       "saved": 0,
       "shares": 0
     },
@@ -3130,7 +3130,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-05T12:59:47.893Z",
+  "actualizado": "2026-12-05T14:01:43.788Z",
   "aud": {
     "edad": [
       {

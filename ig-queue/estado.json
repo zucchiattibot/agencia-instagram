@@ -57,7 +57,7 @@
     "mx6s8strz87",
     "mx884h9usby"
   ],
-  "statsEl": "2026-12-05T12:59:47.893Z",
+  "statsEl": "2026-12-05T14:01:43.788Z",
   "stUltima": {
     "cuando": "2026-12-05T12:59:40.589Z",
     "franja": "09:30",
@@ -65,12 +65,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T12:59:25.875Z",
+    "cuando": "2026-12-05T14:01:32.522Z",
     "cola": 54,
     "enRepo": 53,
-    "pendientes": [
-      "09:30"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},
@@ -589,7 +587,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-04T17:01:48.382Z",
+    "cuando": "2026-12-05T14:01:32.284Z",
     "n": 1
   },
   "stM": {
