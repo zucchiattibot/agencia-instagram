@@ -55,7 +55,7 @@
     "mx6s8strz87",
     "mx884h9usby"
   ],
-  "statsEl": "2026-12-05T04:01:39.511Z",
+  "statsEl": "2026-12-05T05:01:40.067Z",
   "stUltima": {
     "cuando": "2026-12-04T23:01:49.275Z",
     "franja": "19:45",
@@ -63,7 +63,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T04:01:31.204Z",
+    "cuando": "2026-12-05T05:01:31.985Z",
     "cola": 54,
     "enRepo": 53,
     "pendientes": []
