@@ -1539,32 +1539,32 @@
     "18126147656004711": {
       "t": "2026-12-04T21:02:55+0000",
       "tipo": "VIDEO",
-      "a": 114,
-      "v": 131
+      "a": 122,
+      "v": 143
     },
     "18114408107243961": {
       "t": "2026-12-04T20:51:50+0000",
       "tipo": "IMAGE",
-      "a": 120,
-      "v": 141
+      "a": 127,
+      "v": 149
     },
     "17891192118624085": {
       "t": "2026-12-04T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 106,
-      "v": 120
+      "a": 111,
+      "v": 129
     },
     "18136261933773728": {
       "t": "2026-12-05T12:59:31+0000",
       "tipo": "IMAGE",
-      "a": 66,
-      "v": 78
+      "a": 72,
+      "v": 86
     },
     "18036788000908242": {
       "t": "2026-12-05T18:01:53+0000",
       "tipo": "VIDEO",
-      "a": 21,
-      "v": 28
+      "a": 35,
+      "v": 45
     }
   },
   "seguidores": {
@@ -1631,12 +1631,12 @@
     "follows_count": 669,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-05T19:01:32.989Z"
+    "el": "2026-12-05T20:01:36.295Z"
   },
   "res30": {
-    "reach": 2225,
-    "views": 18868,
-    "profile_views": 82,
+    "reach": 2228,
+    "views": 18933,
+    "profile_views": 83,
     "accounts_engaged": 64
   },
   "posts": [
@@ -1648,8 +1648,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 9,
-      "views": 16,
+      "reach": 11,
+      "views": 23,
       "saved": 0,
       "shares": 0
     },
@@ -1662,7 +1662,7 @@
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 20,
-      "views": 38,
+      "views": 40,
       "saved": 0,
       "shares": 0
     },
@@ -1674,7 +1674,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 31,
+      "reach": 32,
       "views": 39,
       "saved": 1,
       "shares": 0
@@ -1688,7 +1688,7 @@
       "comments_count": 0,
       "caption": "¿Quién no se paró frente al espejo a imitar la mirada eléctrica y el estilo único del gran Duque del rock ⚡? Encontrá los mejores fascículos de la colección en Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#davidbowie #carloscasares #musica\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 15,
-      "views": 21,
+      "views": 22,
       "saved": 0,
       "shares": 0
     },
@@ -1700,8 +1700,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 23,
-      "views": 28,
+      "reach": 25,
+      "views": 32,
       "saved": 0,
       "shares": 0
     },
@@ -3149,7 +3149,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-05T19:01:38.157Z",
+  "actualizado": "2026-12-05T20:01:41.134Z",
   "aud": {
     "edad": [
       {

@@ -59,7 +59,7 @@
     "mx884h9usby",
     "mxak271po1y"
   ],
-  "statsEl": "2026-12-05T19:01:38.157Z",
+  "statsEl": "2026-12-05T20:01:41.134Z",
   "stUltima": {
     "cuando": "2026-12-05T18:02:24.472Z",
     "franja": "15:00",
@@ -67,7 +67,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T19:32:46.940Z",
+    "cuando": "2026-12-05T20:01:34.851Z",
     "cola": 59,
     "enRepo": 57,
     "pendientes": []
@@ -327,7 +327,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 4 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de cantidad hoy: una salida menos (19:15) para comparar el alcance por publicación.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de cantidad hoy: una salida menos (19:15) para comparar el alcance por publicación.",
     "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-05",
