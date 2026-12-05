@@ -67,7 +67,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T19:01:31.445Z",
+    "cuando": "2026-12-05T19:32:46.940Z",
     "cola": 59,
     "enRepo": 57,
     "pendientes": []
@@ -207,10 +207,13 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-05 16:15": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -261,11 +264,12 @@
       "mrcmx6s82fj913y4g-fb",
       "mrcmx59d9t703zbd4-fb",
       "mrcmx7s7fvh311778-fb",
-      "mrcmx9f0yuuxbk99j-fb"
+      "mrcmx9f0yuuxbk99j-fb",
+      "cmxaidk9z-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-05T01:01:39.041Z",
-      "franja": "21:30",
+      "cuando": "2026-12-05T19:33:01.209Z",
+      "franja": "16:15",
       "ok": 1,
       "fallos": 0
     },
@@ -310,9 +314,12 @@
       "mrcmx6s82fj913y4g-fb": "2026-12-02T23:59:55.970Z",
       "mrcmx59d9t703zbd4-fb": "2026-12-03T16:02:01.838Z",
       "mrcmx7s7fvh311778-fb": "2026-12-03T21:01:37.464Z",
-      "mrcmx9f0yuuxbk99j-fb": "2026-12-05T01:01:39.041Z"
+      "mrcmx9f0yuuxbk99j-fb": "2026-12-05T01:01:39.041Z",
+      "cmxaidk9z-fb": "2026-12-05T19:33:01.208Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "cmxaidk9z-fb": "2026-12-05"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-05",
