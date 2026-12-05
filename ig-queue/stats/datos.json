@@ -1539,8 +1539,8 @@
     "18126147656004711": {
       "t": "2026-12-04T21:02:55+0000",
       "tipo": "VIDEO",
-      "a": 122,
-      "v": 143
+      "a": 129,
+      "v": 149
     },
     "18114408107243961": {
       "t": "2026-12-04T20:51:50+0000",
@@ -1551,20 +1551,26 @@
     "17891192118624085": {
       "t": "2026-12-04T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 111,
-      "v": 129
+      "a": 116,
+      "v": 133
     },
     "18136261933773728": {
       "t": "2026-12-05T12:59:31+0000",
       "tipo": "IMAGE",
-      "a": 72,
-      "v": 86
+      "a": 80,
+      "v": 95
     },
     "18036788000908242": {
       "t": "2026-12-05T18:01:53+0000",
       "tipo": "VIDEO",
-      "a": 35,
-      "v": 45
+      "a": 52,
+      "v": 60
+    },
+    "18140452273660781": {
+      "t": "2026-12-05T21:01:53+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 1
     }
   },
   "seguidores": {
@@ -1631,11 +1637,11 @@
     "follows_count": 669,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-05T20:01:36.295Z"
+    "el": "2026-12-05T21:02:29.369Z"
   },
   "res30": {
     "reach": 2228,
-    "views": 18933,
+    "views": 18986,
     "profile_views": 83,
     "accounts_engaged": 64
   },
@@ -1648,8 +1654,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 11,
-      "views": 23,
+      "reach": 12,
+      "views": 25,
       "saved": 0,
       "shares": 0
     },
@@ -1661,7 +1667,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 20,
+      "reach": 21,
       "views": 40,
       "saved": 0,
       "shares": 0
@@ -1674,7 +1680,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 32,
+      "reach": 33,
       "views": 39,
       "saved": 1,
       "shares": 0
@@ -1687,7 +1693,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Quién no se paró frente al espejo a imitar la mirada eléctrica y el estilo único del gran Duque del rock ⚡? Encontrá los mejores fascículos de la colección en Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#davidbowie #carloscasares #musica\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 15,
+      "reach": 16,
       "views": 22,
       "saved": 0,
       "shares": 0
@@ -3149,7 +3155,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-05T20:01:41.134Z",
+  "actualizado": "2026-12-05T21:02:37.874Z",
   "aud": {
     "edad": [
       {

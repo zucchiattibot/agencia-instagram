@@ -3,7 +3,8 @@
   "latido": "2026-11-21T03:01:27.235Z",
   "stFranjas": {
     "2026-12-05 09:30": "ok",
-    "2026-12-05 15:00": "ok"
+    "2026-12-05 15:00": "ok",
+    "2026-12-05 18:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -57,20 +58,23 @@
     "mx5d35m0cjo",
     "mx6s8strz87",
     "mx884h9usby",
-    "mxak271po1y"
+    "mxak271po1y",
+    "mx9amflejyy"
   ],
-  "statsEl": "2026-12-05T20:01:41.134Z",
+  "statsEl": "2026-12-05T21:02:37.874Z",
   "stUltima": {
-    "cuando": "2026-12-05T18:02:24.472Z",
-    "franja": "15:00",
+    "cuando": "2026-12-05T21:02:27.085Z",
+    "franja": "18:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T20:01:34.851Z",
+    "cuando": "2026-12-05T21:01:25.490Z",
     "cola": 59,
     "enRepo": 57,
-    "pendientes": []
+    "pendientes": [
+      "18:00"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -274,7 +278,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmvi6y6jv2e815k-fb": "2026-11-05T21:01:38.238Z",
       "mrcmvl9ewp8zu938d-fb": "2026-11-07T00:01:57.928Z",
       "mrcmw9fkmriqoji2f-fb": "2026-11-09T20:02:01.809Z",
       "mrcmw5ayjilcqvfnd-fb": "2026-11-10T11:02:09.041Z",
@@ -363,7 +366,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (19:15) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxak271po1y",
+  "stUltimaId": "mx9amflejyy",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -416,11 +419,13 @@
     "mx5d35m0cjo": "2026-12-04T11:01:45.531Z",
     "mx6s8strz87": "2026-12-04T12:02:54.035Z",
     "mx884h9usby": "2026-12-04T23:01:49.275Z",
-    "mxak271po1y": "2026-12-05T18:02:24.472Z"
+    "mxak271po1y": "2026-12-05T18:02:24.472Z",
+    "mx9amflejyy": "2026-12-05T21:02:27.085Z"
   },
   "stUsadosDia": {
     "mwhzbofe18y": "2026-12-05",
-    "mxak271po1y": "2026-12-05"
+    "mxak271po1y": "2026-12-05",
+    "mx9amflejyy": "2026-12-05"
   },
   "autoBase": {
     "feed-ig/config.json": {
