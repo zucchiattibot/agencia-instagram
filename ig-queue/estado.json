@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-05 09:30": "ok",
     "2026-12-05 15:00": "ok",
-    "2026-12-05 18:00": "ok"
+    "2026-12-05 18:00": "ok",
+    "2026-12-05 19:30": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -61,22 +62,25 @@
     "mxak271po1y",
     "mx9amflejyy"
   ],
-  "statsEl": "2026-12-05T22:01:35.364Z",
+  "statsEl": "2026-12-05T22:58:50.186Z",
   "stUltima": {
-    "cuando": "2026-12-05T21:02:27.085Z",
-    "franja": "18:00",
+    "cuando": "2026-12-05T22:58:44.559Z",
+    "franja": "19:30",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T22:01:29.852Z",
+    "cuando": "2026-12-05T22:58:32.684Z",
     "cola": 59,
     "enRepo": 57,
-    "pendientes": []
+    "pendientes": [
+      "19:30"
+    ]
   },
   "fdig": {
     "franjas": {
-      "2026-12-05 11:15": "ok"
+      "2026-12-05 11:15": "ok",
+      "2026-12-05 16:30": "omitida"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -364,7 +368,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (19:15) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mx9amflejyy",
+  "stUltimaId": "mweubd1si44",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -379,7 +383,7 @@
     "mwf0qmmpll8": "2026-12-02T20:02:22.077Z",
     "mwfq9hkkpel": "2026-12-04T21:03:26.255Z",
     "mwhzbofe18y": "2026-12-05T12:59:40.589Z",
-    "mweubd1si44": "2026-11-16T23:01:42.946Z",
+    "mweubd1si44": "2026-12-05T22:58:44.559Z",
     "mwcieh6nv8x": "2026-11-17T15:02:29.136Z",
     "mvjo0vz4xbo": "2026-11-17T20:01:54.306Z",
     "mwl7awh0ddv": "2026-11-18T13:02:45.737Z",
@@ -423,7 +427,8 @@
   "stUsadosDia": {
     "mwhzbofe18y": "2026-12-05",
     "mxak271po1y": "2026-12-05",
-    "mx9amflejyy": "2026-12-05"
+    "mx9amflejyy": "2026-12-05",
+    "mweubd1si44": "2026-12-05"
   },
   "autoBase": {
     "feed-ig/config.json": {

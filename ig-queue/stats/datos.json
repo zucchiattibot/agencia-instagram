@@ -1551,26 +1551,32 @@
     "17891192118624085": {
       "t": "2026-12-04T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 122,
-      "v": 139
+      "a": 125,
+      "v": 143
     },
     "18136261933773728": {
       "t": "2026-12-05T12:59:31+0000",
       "tipo": "IMAGE",
-      "a": 89,
-      "v": 103
+      "a": 97,
+      "v": 112
     },
     "18036788000908242": {
       "t": "2026-12-05T18:01:53+0000",
       "tipo": "VIDEO",
-      "a": 65,
-      "v": 71
+      "a": 77,
+      "v": 85
     },
     "18140452273660781": {
       "t": "2026-12-05T21:01:53+0000",
       "tipo": "VIDEO",
-      "a": 19,
-      "v": 22
+      "a": 34,
+      "v": 46
+    },
+    "18108889685335167": {
+      "t": "2026-12-05T22:58:37+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1637,11 +1643,11 @@
     "follows_count": 669,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-05T22:01:31.061Z"
+    "el": "2026-12-05T22:58:45.958Z"
   },
   "res30": {
-    "reach": 2228,
-    "views": 19045,
+    "reach": 2231,
+    "views": 19101,
     "profile_views": 84,
     "accounts_engaged": 64
   },
@@ -1655,7 +1661,7 @@
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 14,
-      "views": 26,
+      "views": 29,
       "saved": 0,
       "shares": 0
     },
@@ -3155,7 +3161,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-05T22:01:35.364Z",
+  "actualizado": "2026-12-05T22:58:50.186Z",
   "aud": {
     "edad": [
       {
