@@ -1551,26 +1551,26 @@
     "17891192118624085": {
       "t": "2026-12-04T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 116,
-      "v": 133
+      "a": 122,
+      "v": 139
     },
     "18136261933773728": {
       "t": "2026-12-05T12:59:31+0000",
       "tipo": "IMAGE",
-      "a": 80,
-      "v": 95
+      "a": 89,
+      "v": 103
     },
     "18036788000908242": {
       "t": "2026-12-05T18:01:53+0000",
       "tipo": "VIDEO",
-      "a": 52,
-      "v": 60
+      "a": 65,
+      "v": 71
     },
     "18140452273660781": {
       "t": "2026-12-05T21:01:53+0000",
       "tipo": "VIDEO",
-      "a": 0,
-      "v": 1
+      "a": 19,
+      "v": 22
     }
   },
   "seguidores": {
@@ -1637,12 +1637,12 @@
     "follows_count": 669,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-05T21:02:29.369Z"
+    "el": "2026-12-05T22:01:31.061Z"
   },
   "res30": {
     "reach": 2228,
-    "views": 18986,
-    "profile_views": 83,
+    "views": 19045,
+    "profile_views": 84,
     "accounts_engaged": 64
   },
   "posts": [
@@ -1654,8 +1654,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 12,
-      "views": 25,
+      "reach": 14,
+      "views": 26,
       "saved": 0,
       "shares": 0
     },
@@ -1680,8 +1680,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 33,
-      "views": 39,
+      "reach": 34,
+      "views": 40,
       "saved": 1,
       "shares": 0
     },
@@ -1719,8 +1719,8 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 107,
-      "views": 125,
+      "reach": 108,
+      "views": 126,
       "saved": 0,
       "shares": 0
     },
@@ -1759,7 +1759,7 @@
       "comments_count": 0,
       "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 23,
-      "views": 65,
+      "views": 66,
       "saved": 0,
       "shares": 0
     },
@@ -3155,7 +3155,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-05T21:02:37.874Z",
+  "actualizado": "2026-12-05T22:01:35.364Z",
   "aud": {
     "edad": [
       {
