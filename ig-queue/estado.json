@@ -60,7 +60,7 @@
     "mx6s8strz87",
     "mx884h9usby"
   ],
-  "statsEl": "2026-12-05T00:01:39.036Z",
+  "statsEl": "2026-12-05T01:01:48.331Z",
   "stUltima": {
     "cuando": "2026-12-04T23:01:49.275Z",
     "franja": "19:45",
@@ -68,9 +68,9 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T00:01:29.710Z",
-    "cola": 53,
-    "enRepo": 52,
+    "cuando": "2026-12-05T01:01:32.535Z",
+    "cola": 54,
+    "enRepo": 53,
     "pendientes": []
   },
   "fdig": {
@@ -210,10 +210,13 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-04 21:30": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -263,11 +266,12 @@
       "mrcmx4wlm6gh5h7xz-fb",
       "mrcmx6s82fj913y4g-fb",
       "mrcmx59d9t703zbd4-fb",
-      "mrcmx7s7fvh311778-fb"
+      "mrcmx7s7fvh311778-fb",
+      "mrcmx9f0yuuxbk99j-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-03T21:01:37.465Z",
-      "franja": "17:15",
+      "cuando": "2026-12-05T01:01:39.041Z",
+      "franja": "21:30",
       "ok": 1,
       "fallos": 0
     },
@@ -312,9 +316,12 @@
       "mrcmx4wlm6gh5h7xz-fb": "2026-12-01T21:01:42.002Z",
       "mrcmx6s82fj913y4g-fb": "2026-12-02T23:59:55.970Z",
       "mrcmx59d9t703zbd4-fb": "2026-12-03T16:02:01.838Z",
-      "mrcmx7s7fvh311778-fb": "2026-12-03T21:01:37.464Z"
+      "mrcmx7s7fvh311778-fb": "2026-12-03T21:01:37.464Z",
+      "mrcmx9f0yuuxbk99j-fb": "2026-12-05T01:01:39.041Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmx9f0yuuxbk99j-fb": "2026-12-04"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-04",
@@ -323,7 +330,7 @@
       "cambio": "2026-11-27"
     },
     "infoCarga": "1 salida hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 19:45.",
-    "ultimaProv": "Clarin",
+    "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-04",
       "h": "21:30",
@@ -334,6 +341,10 @@
       {
         "t": "2026-12-02T23:59:55.971Z",
         "tramo": "noche temprana"
+      },
+      {
+        "t": "2026-12-05T01:01:39.041Z",
+        "tramo": "noche"
       }
     ],
     "pruebaUlt": "2026-12-04",
@@ -349,8 +360,7 @@
       "2026-11-17",
       "2026-11-21",
       "2026-12-01"
-    ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "mx884h9usby",
