@@ -60,7 +60,7 @@
     "mx6s8strz87",
     "mx884h9usby"
   ],
-  "statsEl": "2026-12-05T01:01:48.331Z",
+  "statsEl": "2026-12-05T02:01:38.578Z",
   "stUltima": {
     "cuando": "2026-12-04T23:01:49.275Z",
     "franja": "19:45",
@@ -68,7 +68,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T01:01:32.535Z",
+    "cuando": "2026-12-05T02:01:30.581Z",
     "cola": 54,
     "enRepo": 53,
     "pendientes": []
@@ -329,7 +329,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 19:45.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 19:45.",
     "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-04",
