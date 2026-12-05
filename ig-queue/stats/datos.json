@@ -1539,26 +1539,26 @@
     "18126147656004711": {
       "t": "2026-12-04T21:02:55+0000",
       "tipo": "VIDEO",
-      "a": 90,
-      "v": 100
+      "a": 94,
+      "v": 105
     },
     "18114408107243961": {
       "t": "2026-12-04T20:51:50+0000",
       "tipo": "IMAGE",
-      "a": 95,
-      "v": 109
+      "a": 98,
+      "v": 112
     },
     "17891192118624085": {
       "t": "2026-12-04T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 82,
-      "v": 94
+      "a": 87,
+      "v": 98
     },
     "18136261933773728": {
       "t": "2026-12-05T12:59:31+0000",
       "tipo": "IMAGE",
-      "a": 13,
-      "v": 14
+      "a": 21,
+      "v": 26
     }
   },
   "seguidores": {
@@ -1623,17 +1623,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 668,
-    "media_count": 698,
+    "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-05T14:01:34.835Z"
+    "el": "2026-12-05T15:02:11.344Z"
   },
   "res30": {
-    "reach": 2219,
-    "views": 18664,
+    "reach": 2222,
+    "views": 18695,
     "profile_views": 78,
     "accounts_engaged": 63
   },
   "posts": [
+    {
+      "id": "18153796372579738",
+      "timestamp": "2026-12-05T15:02:06+0000",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgkje7YlMIO/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18105110987410429",
       "timestamp": "2026-12-04T22:01:36+0000",
@@ -1655,8 +1668,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 28,
-      "views": 35,
+      "reach": 29,
+      "views": 36,
       "saved": 0,
       "shares": 0
     },
@@ -1747,7 +1760,7 @@
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 120,
-      "views": 141,
+      "views": 142,
       "saved": 0,
       "shares": 0
     },
@@ -3130,7 +3143,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-05T14:01:43.788Z",
+  "actualizado": "2026-12-05T15:02:19.144Z",
   "aud": {
     "edad": [
       {
