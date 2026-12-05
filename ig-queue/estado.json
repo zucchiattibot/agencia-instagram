@@ -5,7 +5,8 @@
     "2026-12-05 09:30": "ok",
     "2026-12-05 15:00": "ok",
     "2026-12-05 18:00": "ok",
-    "2026-12-05 19:30": "ok"
+    "2026-12-05 19:30": "ok",
+    "2026-12-05 20:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -64,17 +65,17 @@
   ],
   "statsEl": "2026-12-05T22:58:50.186Z",
   "stUltima": {
-    "cuando": "2026-12-05T22:58:44.559Z",
-    "franja": "19:30",
+    "cuando": "2026-12-05T23:02:38.245Z",
+    "franja": "20:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T22:58:32.684Z",
+    "cuando": "2026-12-05T23:01:34.013Z",
     "cola": 59,
     "enRepo": 57,
     "pendientes": [
-      "19:30"
+      "20:00"
     ]
   },
   "fdig": {
@@ -368,7 +369,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (19:15) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mweubd1si44",
+  "stUltimaId": "mwcieh6nv8x",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-11-23T20:02:39.743Z",
@@ -384,7 +385,7 @@
     "mwfq9hkkpel": "2026-12-04T21:03:26.255Z",
     "mwhzbofe18y": "2026-12-05T12:59:40.589Z",
     "mweubd1si44": "2026-12-05T22:58:44.559Z",
-    "mwcieh6nv8x": "2026-11-17T15:02:29.136Z",
+    "mwcieh6nv8x": "2026-12-05T23:02:38.245Z",
     "mvjo0vz4xbo": "2026-11-17T20:01:54.306Z",
     "mwl7awh0ddv": "2026-11-18T13:02:45.737Z",
     "mwl7b5s6o4e": "2026-11-18T21:00:07.889Z",
@@ -428,7 +429,8 @@
     "mwhzbofe18y": "2026-12-05",
     "mxak271po1y": "2026-12-05",
     "mx9amflejyy": "2026-12-05",
-    "mweubd1si44": "2026-12-05"
+    "mweubd1si44": "2026-12-05",
+    "mwcieh6nv8x": "2026-12-05"
   },
   "autoBase": {
     "feed-ig/config.json": {
