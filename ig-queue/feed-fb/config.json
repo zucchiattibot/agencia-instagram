@@ -907,45 +907,27 @@
       ]
     },
     {
-      "id": "mrcmxai9vw22sqka2-fb",
+      "id": "cmxaidk9z-fb",
       "matId": "rcmxai9vw22sqka2",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
-      "caption": "¿Te imaginás tener toda la magia, la estética única y los mejores temas del Duque Blanco en una edición de colección que no puede faltar en tu discoteca? ⚡\n\nSi creciste escuchando sus discos y todavía sentís esa piel de gallina cuando arranca \"Heroes\", esta es tu oportunidad de sumar una pieza única a tus\n\nPasá a buscarla por Maipú 175, Agencia Albor. Escribinos un mensaje privado para encargarla o consultarnos lo que necesites.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1796480832212,
-      "prov": "La Nacion",
-      "shas": [
-        "58f06ee3661c5a1507f484e8341a6cc58f1bb1bb"
-      ]
-    },
-    {
-      "id": "mrcmxaianaar0dbmf-fb",
-      "matId": "rcmxaianaar0dbmf",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxaianaar0dbmf.jpg",
-      "caption": "¿Quién no tiene guardado en la cabeza el arte de tapa y los acordes eternos de los discos que marcaron una época? ⚡💿\n\nMirá el carrusel completo para descubrir los detalles de esta colección de lujo dedicada a una leyenda indiscutida del rock.\n\nMandanos un WhatsApp para asegurarte tu ejemplar o te esperamos en Maipú 175, Agencia Albor.\n\n#aladdinsane #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1796480932280,
-      "prov": "La Nacion",
-      "medias": [
-        "ig-queue/feed/media/rcmxaianaar0dbmf.jpg",
-        "ig-queue/feed/media/rcmxaias08c5hoqo.jpg",
-        "ig-queue/feed/media/rcmxaiavuleygu2y.jpg",
-        "ig-queue/feed/media/rcmxaib0400zjhjy.jpg"
-      ],
       "matIds": [
+        "rcmxai9vw22sqka2",
         "rcmxaianaar0dbmf",
         "rcmxaias08c5hoqo",
         "rcmxaiavuleygu2y",
         "rcmxaib0400zjhjy"
       ],
-      "shas": [
-        "bda8f7e71b6a2ce1615219b2785eda5aaf39334c",
-        "b759797d281fa259816d6d773ae15668435e0f85",
-        "287cb8f2e9e770cb42607cb75c170062dd7c9f47",
-        "d3e3d916921a67e93d653aae9b4a2851982bd718"
-      ]
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
+      "medias": [
+        "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
+        "ig-queue/feed/media/rcmxaianaar0dbmf.jpg",
+        "ig-queue/feed/media/rcmxaias08c5hoqo.jpg",
+        "ig-queue/feed/media/rcmxaiavuleygu2y.jpg",
+        "ig-queue/feed/media/rcmxaib0400zjhjy.jpg"
+      ],
+      "caption": "¿Te imaginás tener toda la magia, la estética única y los mejores temas del Duque Blanco en una edición de colección que no puede faltar en tu discoteca? ⚡\n\nSi creciste escuchando sus discos y todavía sentís esa piel de gallina cuando arranca \"Heroes\", esta es tu oportunidad de sumar una pieza única a tus\n\nPasá a buscarla por Maipú 175, Agencia Albor. Escribinos un mensaje privado para encargarla o consultarnos lo que necesites.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1796480932280
     }
   ],
   "publicadas": [
