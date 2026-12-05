@@ -810,45 +810,27 @@
       ]
     },
     {
-      "id": "mrcmxai9vw22sqka2-ig",
+      "id": "cmxaidk9z-ig",
       "matId": "rcmxai9vw22sqka2",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
-      "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1796480823138,
-      "prov": "La Nacion",
-      "shas": [
-        "58f06ee3661c5a1507f484e8341a6cc58f1bb1bb"
-      ]
-    },
-    {
-      "id": "mrcmxaianaar0dbmf-ig",
-      "matId": "rcmxaianaar0dbmf",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxaianaar0dbmf.jpg",
-      "caption": "El astronauta, la bola de espejos y la música de un verdadero fuera de serie 🚀🎶\nPasá las imágenes para recorrer cada rincón de esta propuesta imperdible para nostálgicos.\nPasá por Maipú 175, Agencia Albor, consultanos por disponibilidad y asegurá tu entrega 💫\n\n#ziggystardust #musica #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1796480922166,
-      "prov": "La Nacion",
-      "medias": [
-        "ig-queue/feed/media/rcmxaianaar0dbmf.jpg",
-        "ig-queue/feed/media/rcmxaias08c5hoqo.jpg",
-        "ig-queue/feed/media/rcmxaiavuleygu2y.jpg",
-        "ig-queue/feed/media/rcmxaib0400zjhjy.jpg"
-      ],
       "matIds": [
+        "rcmxai9vw22sqka2",
         "rcmxaianaar0dbmf",
         "rcmxaias08c5hoqo",
         "rcmxaiavuleygu2y",
         "rcmxaib0400zjhjy"
       ],
-      "shas": [
-        "bda8f7e71b6a2ce1615219b2785eda5aaf39334c",
-        "b759797d281fa259816d6d773ae15668435e0f85",
-        "287cb8f2e9e770cb42607cb75c170062dd7c9f47",
-        "d3e3d916921a67e93d653aae9b4a2851982bd718"
-      ]
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
+      "medias": [
+        "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
+        "ig-queue/feed/media/rcmxaianaar0dbmf.jpg",
+        "ig-queue/feed/media/rcmxaias08c5hoqo.jpg",
+        "ig-queue/feed/media/rcmxaiavuleygu2y.jpg",
+        "ig-queue/feed/media/rcmxaib0400zjhjy.jpg"
+      ],
+      "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1796480922166
     }
   ],
   "publicadas": [
