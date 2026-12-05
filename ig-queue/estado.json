@@ -57,7 +57,7 @@
     "mx6s8strz87",
     "mx884h9usby"
   ],
-  "statsEl": "2026-12-05T15:02:19.144Z",
+  "statsEl": "2026-12-05T16:01:36.701Z",
   "stUltima": {
     "cuando": "2026-12-05T12:59:40.589Z",
     "franja": "09:30",
@@ -65,9 +65,9 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-05T15:01:37.627Z",
-    "cola": 54,
-    "enRepo": 53,
+    "cuando": "2026-12-05T16:01:28.604Z",
+    "cola": 59,
+    "enRepo": 57,
     "pendientes": []
   },
   "fdig": {
@@ -318,7 +318,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de cantidad hoy: una salida menos (19:15) para comparar el alcance por publicación.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 4 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de cantidad hoy: una salida menos (19:15) para comparar el alcance por publicación.",
     "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-05",

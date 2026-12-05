@@ -1539,26 +1539,26 @@
     "18126147656004711": {
       "t": "2026-12-04T21:02:55+0000",
       "tipo": "VIDEO",
-      "a": 94,
-      "v": 105
+      "a": 99,
+      "v": 113
     },
     "18114408107243961": {
       "t": "2026-12-04T20:51:50+0000",
       "tipo": "IMAGE",
-      "a": 98,
-      "v": 112
+      "a": 101,
+      "v": 116
     },
     "17891192118624085": {
       "t": "2026-12-04T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 87,
-      "v": 98
+      "a": 90,
+      "v": 103
     },
     "18136261933773728": {
       "t": "2026-12-05T12:59:31+0000",
       "tipo": "IMAGE",
-      "a": 21,
-      "v": 26
+      "a": 34,
+      "v": 39
     }
   },
   "seguidores": {
@@ -1617,20 +1617,20 @@
     "2026-12-02": 1404,
     "2026-12-03": 1404,
     "2026-12-04": 1404,
-    "2026-12-05": 1404
+    "2026-12-05": 1405
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1404,
+    "followers_count": 1405,
     "follows_count": 668,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-05T15:02:11.344Z"
+    "el": "2026-12-05T16:01:29.946Z"
   },
   "res30": {
-    "reach": 2222,
-    "views": 18695,
-    "profile_views": 78,
+    "reach": 2225,
+    "views": 18729,
+    "profile_views": 81,
     "accounts_engaged": 63
   },
   "posts": [
@@ -1642,8 +1642,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 3,
+      "views": 6,
       "saved": 0,
       "shares": 0
     },
@@ -1656,7 +1656,7 @@
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 19,
-      "views": 32,
+      "views": 33,
       "saved": 0,
       "shares": 0
     },
@@ -1798,8 +1798,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Volver a conectar con uno mismo y sanar los vínculos requiere herramientas claras y mucha lectura consciente. 📖 Encontrá este ejemplar de Alaleh Nejafian pasando por Agencia Albor, Carlos Casares. \n\nMandanos un mensaje con la palabra VINCULO y te lo separamos.\n\n#elamorcontratodo #alalehnejafian #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 48,
-      "views": 109,
+      "reach": 49,
+      "views": 110,
       "saved": 0,
       "shares": 0
     },
@@ -3143,7 +3143,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-05T15:02:19.144Z",
+  "actualizado": "2026-12-05T16:01:36.701Z",
   "aud": {
     "edad": [
       {
