@@ -1575,26 +1575,26 @@
     "18108889685335167": {
       "t": "2026-12-05T22:58:37+0000",
       "tipo": "IMAGE",
-      "a": 164,
-      "v": 176
+      "a": 172,
+      "v": 185
     },
     "18121728566076448": {
       "t": "2026-12-05T23:02:00+0000",
       "tipo": "VIDEO",
-      "a": 155,
-      "v": 171
+      "a": 162,
+      "v": 180
     },
     "18085426094378508": {
       "t": "2026-12-06T18:01:34+0000",
       "tipo": "IMAGE",
-      "a": 74,
-      "v": 86
+      "a": 87,
+      "v": 110
     },
     "17993004843091829": {
       "t": "2026-12-06T21:01:40+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 25,
+      "v": 40
     }
   },
   "seguidores": {
@@ -1662,11 +1662,11 @@
     "follows_count": 669,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-06T21:01:50.315Z"
+    "el": "2026-12-06T22:01:33.216Z"
   },
   "res30": {
     "reach": 2155,
-    "views": 19178,
+    "views": 19254,
     "profile_views": 82,
     "accounts_engaged": 57
   },
@@ -1693,7 +1693,7 @@
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 30,
-      "views": 53,
+      "views": 54,
       "saved": 0,
       "shares": 0
     },
@@ -1706,7 +1706,7 @@
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 39,
-      "views": 47,
+      "views": 49,
       "saved": 1,
       "shares": 0
     },
@@ -1797,7 +1797,7 @@
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 120,
-      "views": 142,
+      "views": 143,
       "saved": 0,
       "shares": 0
     },
@@ -3180,7 +3180,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-06T21:01:56.159Z",
+  "actualizado": "2026-12-06T22:01:40.067Z",
   "aud": {
     "edad": [
       {

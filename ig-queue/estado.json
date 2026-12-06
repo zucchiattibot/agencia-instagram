@@ -62,7 +62,7 @@
     "mx9ng31s3as",
     "mxajte53p0k"
   ],
-  "statsEl": "2026-12-06T21:01:56.159Z",
+  "statsEl": "2026-12-06T22:01:40.067Z",
   "stUltima": {
     "cuando": "2026-12-06T21:01:48.104Z",
     "franja": "17:30",
@@ -70,12 +70,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-06T21:01:33.956Z",
+    "cuando": "2026-12-06T22:01:32.097Z",
     "cola": 60,
     "enRepo": 58,
-    "pendientes": [
-      "17:30"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},
