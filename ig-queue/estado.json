@@ -72,12 +72,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-06T23:01:33.984Z",
+    "cuando": "2026-12-06T23:36:45.645Z",
     "cola": 60,
     "enRepo": 58,
-    "pendientes": [
-      "19:30"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},
@@ -332,7 +330,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 20:00 (noche temprana) en lugar de 12:45.",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 20:00 (noche temprana) en lugar de 12:45.",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-06",
