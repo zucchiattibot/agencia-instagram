@@ -60,7 +60,7 @@
     "mx9amflejyy",
     "mx9ng31s3as"
   ],
-  "statsEl": "2026-12-06T19:01:41.051Z",
+  "statsEl": "2026-12-06T20:01:54.970Z",
   "stUltima": {
     "cuando": "2026-12-06T18:01:41.854Z",
     "franja": "15:00",
@@ -68,7 +68,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-06T19:01:35.476Z",
+    "cuando": "2026-12-06T20:01:28.019Z",
     "cola": 60,
     "enRepo": 58,
     "pendientes": []
@@ -205,7 +205,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-06 16:30": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -257,11 +259,12 @@
       "mrcmx59d9t703zbd4-fb",
       "mrcmx7s7fvh311778-fb",
       "mrcmx9f0yuuxbk99j-fb",
-      "cmxaidk9z-fb"
+      "cmxaidk9z-fb",
+      "mrcmxajt9pfm82sw8-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-05T19:33:01.209Z",
-      "franja": "16:15",
+      "cuando": "2026-12-06T20:01:48.430Z",
+      "franja": "16:30",
       "ok": 1,
       "fallos": 0
     },
@@ -306,9 +309,12 @@
       "mrcmx59d9t703zbd4-fb": "2026-12-03T16:02:01.838Z",
       "mrcmx7s7fvh311778-fb": "2026-12-03T21:01:37.464Z",
       "mrcmx9f0yuuxbk99j-fb": "2026-12-05T01:01:39.041Z",
-      "cmxaidk9z-fb": "2026-12-05T19:33:01.208Z"
+      "cmxaidk9z-fb": "2026-12-05T19:33:01.208Z",
+      "mrcmxajt9pfm82sw8-fb": "2026-12-06T20:01:48.430Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmxajt9pfm82sw8-fb": "2026-12-06"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-06",
@@ -317,7 +323,7 @@
       "cambio": "2026-11-27"
     },
     "infoCarga": "2 salidas hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 20:00 (noche temprana) en lugar de 12:45.",
-    "ultimaProv": "Silmar",
+    "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-06",
       "h": "20:00",
