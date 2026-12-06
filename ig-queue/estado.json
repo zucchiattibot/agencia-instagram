@@ -1,13 +1,7 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-11-21T03:01:27.235Z",
-  "stFranjas": {
-    "2026-12-05 09:30": "ok",
-    "2026-12-05 15:00": "ok",
-    "2026-12-05 18:00": "ok",
-    "2026-12-05 19:30": "ok",
-    "2026-12-05 20:00": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvjo0vz4xbo",
@@ -63,7 +57,7 @@
     "mxak271po1y",
     "mx9amflejyy"
   ],
-  "statsEl": "2026-12-06T02:01:38.879Z",
+  "statsEl": "2026-12-06T03:01:42.646Z",
   "stUltima": {
     "cuando": "2026-12-05T23:02:38.245Z",
     "franja": "20:00",
@@ -71,16 +65,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-06T02:01:31.529Z",
+    "cuando": "2026-12-06T03:01:33.443Z",
     "cola": 60,
     "enRepo": 58,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-05 11:15": "ok",
-      "2026-12-05 16:30": "omitida"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -137,7 +128,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmw0067ism3yzn9-ig": "2026-11-06T02:01:59.080Z",
       "mrcmvzjh8k3r238ie-ig": "2026-11-06T11:02:09.916Z",
       "mrcmvwlruqb8nsl0v-ig": "2026-11-06T16:02:47.302Z",
       "mrcmw5ayjilcqvfnd-ig": "2026-11-07T01:01:56.747Z",
@@ -176,22 +166,20 @@
       "mrcmx9f0yuuxbk99j-ig": "2026-12-04T22:01:40.320Z",
       "cmxaidk9z-ig": "2026-12-05T15:02:09.346Z"
     },
-    "usadosDia": {
-      "cmxaidk9z-ig": "2026-12-05"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-05",
+      "dia": "2026-12-06",
       "extras": [
-        "16:30"
+        "21:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "1 salida hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Silmar",
     "prueba": {
-      "dia": "2026-12-05",
+      "dia": "2026-12-06",
       "h": "",
       "de": "",
       "tramo": ""
@@ -216,9 +204,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-05 16:15": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -321,35 +307,29 @@
       "mrcmx9f0yuuxbk99j-fb": "2026-12-05T01:01:39.041Z",
       "cmxaidk9z-fb": "2026-12-05T19:33:01.208Z"
     },
-    "usadosDia": {
-      "cmxaidk9z-fb": "2026-12-05"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-05",
+      "dia": "2026-12-06",
       "extras": [],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de cantidad hoy: una salida menos (19:15) para comparar el alcance por publicación.",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 20:00 (noche temprana) en lugar de 12:45.",
     "ultimaProv": "Silmar",
     "prueba": {
-      "dia": "2026-12-05",
-      "h": "",
-      "de": "",
-      "tramo": ""
+      "dia": "2026-12-06",
+      "h": "20:00",
+      "de": "12:45",
+      "tramo": "noche temprana"
     },
     "pruebaRec": [
-      {
-        "t": "2026-12-02T23:59:55.971Z",
-        "tramo": "noche temprana"
-      },
       {
         "t": "2026-12-05T01:01:39.041Z",
         "tramo": "noche"
       }
     ],
-    "pruebaUlt": "2026-12-04",
+    "pruebaUlt": "2026-12-06",
     "menos": {
       "dia": "2026-12-05",
       "ult": "2026-12-05",
@@ -363,8 +343,7 @@
       "2026-11-21",
       "2026-12-01",
       "2026-12-05"
-    ],
-    "infoMenos": "Prueba de cantidad hoy: una salida menos (19:15) para comparar el alcance por publicación."
+    ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "mwcieh6nv8x",
@@ -423,13 +402,7 @@
     "mxak271po1y": "2026-12-05T18:02:24.472Z",
     "mx9amflejyy": "2026-12-05T21:02:27.085Z"
   },
-  "stUsadosDia": {
-    "mwhzbofe18y": "2026-12-05",
-    "mxak271po1y": "2026-12-05",
-    "mx9amflejyy": "2026-12-05",
-    "mweubd1si44": "2026-12-05",
-    "mwcieh6nv8x": "2026-12-05"
-  },
+  "stUsadosDia": {},
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-11-25T19:01:54.718Z",
@@ -596,7 +569,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-02T20:02:31.154Z",
   "stPrueba": {
-    "dia": "2026-12-05",
+    "dia": "2026-12-06",
     "h": "",
     "de": "",
     "tramo": ""
@@ -614,21 +587,22 @@
     "n": 1
   },
   "stM": {
-    "rot": 5,
+    "rot": 6,
     "dias": [
       "2026-11-16",
       "2026-11-20",
       "2026-11-24",
       "2026-11-28",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-06"
     ]
   },
   "stMenos": {
-    "dia": "2026-12-02",
-    "ult": "2026-12-02",
+    "dia": "2026-12-06",
+    "ult": "2026-12-06",
     "pos": 0,
-    "len": 4,
-    "h": "07:15"
+    "len": 5,
+    "h": "08:15"
   },
   "ritmoReels": {
     "feed-ig/config.json": {
@@ -641,5 +615,6 @@
     "fuente": "csv",
     "n": 104,
     "revisado": "2026-12-02T20:02:31.154Z"
-  }
+  },
+  "stInfoPrueba": "Prueba de cantidad hoy: una tanda menos (08:15) para comparar el alcance."
 }
