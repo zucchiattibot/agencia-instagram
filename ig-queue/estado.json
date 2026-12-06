@@ -57,7 +57,7 @@
     "mxak271po1y",
     "mx9amflejyy"
   ],
-  "statsEl": "2026-12-06T05:01:39.472Z",
+  "statsEl": "2026-12-06T06:01:42.508Z",
   "stUltima": {
     "cuando": "2026-12-05T23:02:38.245Z",
     "franja": "20:00",
@@ -65,7 +65,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-06T05:01:31.675Z",
+    "cuando": "2026-12-06T06:01:35.129Z",
     "cola": 60,
     "enRepo": 58,
     "pendientes": []
