@@ -57,7 +57,7 @@
     "mxak271po1y",
     "mx9amflejyy"
   ],
-  "statsEl": "2026-12-06T15:01:36.139Z",
+  "statsEl": "2026-12-06T16:01:44.091Z",
   "stUltima": {
     "cuando": "2026-12-05T23:02:38.245Z",
     "franja": "20:00",
@@ -65,7 +65,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-06T15:01:29.541Z",
+    "cuando": "2026-12-06T16:01:35.868Z",
     "cola": 60,
     "enRepo": 58,
     "pendientes": []
@@ -582,7 +582,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-05T15:01:37.505Z",
+    "cuando": "2026-12-06T16:01:35.587Z",
     "n": 1
   },
   "stM": {
