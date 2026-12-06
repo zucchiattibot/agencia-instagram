@@ -1587,14 +1587,20 @@
     "18085426094378508": {
       "t": "2026-12-06T18:01:34+0000",
       "tipo": "IMAGE",
-      "a": 87,
-      "v": 110
+      "a": 107,
+      "v": 132
     },
     "17993004843091829": {
       "t": "2026-12-06T21:01:40+0000",
       "tipo": "IMAGE",
-      "a": 25,
-      "v": 40
+      "a": 52,
+      "v": 74
+    },
+    "18124256522051116": {
+      "t": "2026-12-06T23:01:40+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1662,11 +1668,11 @@
     "follows_count": 669,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-06T22:01:33.216Z"
+    "el": "2026-12-06T23:02:19.279Z"
   },
   "res30": {
     "reach": 2155,
-    "views": 19254,
+    "views": 19336,
     "profile_views": 82,
     "accounts_engaged": 57
   },
@@ -1692,8 +1698,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 30,
-      "views": 54,
+      "reach": 31,
+      "views": 56,
       "saved": 0,
       "shares": 0
     },
@@ -1705,8 +1711,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 39,
-      "views": 49,
+      "reach": 40,
+      "views": 51,
       "saved": 1,
       "shares": 0
     },
@@ -1732,7 +1738,7 @@
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 28,
-      "views": 37,
+      "views": 38,
       "saved": 0,
       "shares": 0
     },
@@ -1796,7 +1802,7 @@
       "like_count": 3,
       "comments_count": 0,
       "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 120,
+      "reach": 121,
       "views": 143,
       "saved": 0,
       "shares": 0
@@ -3180,7 +3186,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-06T22:01:40.067Z",
+  "actualizado": "2026-12-06T23:02:24.135Z",
   "aud": {
     "edad": [
       {
