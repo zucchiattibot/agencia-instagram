@@ -1563,26 +1563,32 @@
     "18036788000908242": {
       "t": "2026-12-05T18:01:53+0000",
       "tipo": "VIDEO",
-      "a": 168,
-      "v": 181
+      "a": 173,
+      "v": 187
     },
     "18140452273660781": {
       "t": "2026-12-05T21:01:53+0000",
       "tipo": "VIDEO",
-      "a": 149,
-      "v": 162
+      "a": 154,
+      "v": 165
     },
     "18108889685335167": {
       "t": "2026-12-05T22:58:37+0000",
       "tipo": "IMAGE",
-      "a": 135,
-      "v": 146
+      "a": 141,
+      "v": 151
     },
     "18121728566076448": {
       "t": "2026-12-05T23:02:00+0000",
       "tipo": "VIDEO",
-      "a": 127,
-      "v": 141
+      "a": 133,
+      "v": 147
+    },
+    "18085426094378508": {
+      "t": "2026-12-06T18:01:34+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1650,11 +1656,11 @@
     "follows_count": 669,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-06T17:01:29.075Z"
+    "el": "2026-12-06T18:01:43.708Z"
   },
   "res30": {
-    "reach": 2147,
-    "views": 18960,
+    "reach": 2149,
+    "views": 18988,
     "profile_views": 79,
     "accounts_engaged": 57
   },
@@ -1680,8 +1686,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 25,
-      "views": 49,
+      "reach": 28,
+      "views": 53,
       "saved": 0,
       "shares": 0
     },
@@ -1719,8 +1725,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 26,
-      "views": 34,
+      "reach": 27,
+      "views": 36,
       "saved": 0,
       "shares": 0
     },
@@ -3168,7 +3174,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-06T17:01:36.114Z",
+  "actualizado": "2026-12-06T18:01:49.429Z",
   "aud": {
     "edad": [
       {
