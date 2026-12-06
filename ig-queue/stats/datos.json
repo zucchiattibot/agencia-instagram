@@ -1563,26 +1563,26 @@
     "18036788000908242": {
       "t": "2026-12-05T18:01:53+0000",
       "tipo": "VIDEO",
-      "a": 153,
-      "v": 164
+      "a": 157,
+      "v": 170
     },
     "18140452273660781": {
       "t": "2026-12-05T21:01:53+0000",
       "tipo": "VIDEO",
-      "a": 133,
-      "v": 145
+      "a": 136,
+      "v": 148
     },
     "18108889685335167": {
       "t": "2026-12-05T22:58:37+0000",
       "tipo": "IMAGE",
-      "a": 119,
-      "v": 132
+      "a": 124,
+      "v": 134
     },
     "18121728566076448": {
       "t": "2026-12-05T23:02:00+0000",
       "tipo": "VIDEO",
-      "a": 110,
-      "v": 126
+      "a": 116,
+      "v": 129
     }
   },
   "seguidores": {
@@ -1650,11 +1650,11 @@
     "follows_count": 669,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-06T14:01:34.166Z"
+    "el": "2026-12-06T15:01:30.841Z"
   },
   "res30": {
     "reach": 2141,
-    "views": 18886,
+    "views": 18906,
     "profile_views": 79,
     "accounts_engaged": 57
   },
@@ -3168,7 +3168,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-06T14:01:39.315Z",
+  "actualizado": "2026-12-06T15:01:36.139Z",
   "aud": {
     "edad": [
       {
@@ -3246,7 +3246,7 @@
           "35-44",
           "M"
         ],
-        "v": 152
+        "v": 151
       },
       {
         "d": [
@@ -3328,6 +3328,12 @@
       },
       {
         "d": [
+          "Dudignac, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -3352,6 +3358,12 @@
       },
       {
         "d": [
+          "Berazategui, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Bahía Blanca, Buenos Aires"
         ],
         "v": 2
@@ -3366,13 +3378,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 50
-      },
-      {
-        "d": [
-          "Lincoln, Buenos Aires"
-        ],
-        "v": 1
+        "v": 51
       },
       {
         "d": [
@@ -3385,6 +3391,12 @@
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
+      },
+      {
+        "d": [
+          "Río Cuarto, Córdoba"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3436,12 +3448,6 @@
       },
       {
         "d": [
-          "Ciudadela, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Quiroga, Buenos Aires"
         ],
         "v": 3
@@ -3486,7 +3492,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1057
+        "v": 1054
       },
       {
         "d": [
@@ -3498,7 +3504,7 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 17
+        "v": 16
       },
       {
         "d": [
@@ -3508,15 +3514,33 @@
       },
       {
         "d": [
+          "Tucuruí, Pará"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Salliqueló, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Lanús, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Bellocq, Buenos Aires"
+          "Patricios, Buenos Aires"
         ],
         "v": 1
+      },
+      {
+        "d": [
+          "Bellocq, Buenos Aires"
+        ],
+        "v": 3
       },
       {
         "d": [
@@ -3526,31 +3550,7 @@
       },
       {
         "d": [
-          "Ayacucho, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Santiago del Estero, Santiago del Estero"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Venado Tuerto, Santa Fe"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
-          "Santo Tomé, Santa Fe"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Bragado, Buenos Aires"
         ],
         "v": 2
       },
@@ -3562,15 +3562,15 @@
       },
       {
         "d": [
-          "Rosario, Santa Fe"
+          "Bragado, Buenos Aires"
         ],
-        "v": 4
+        "v": 2
       },
       {
         "d": [
-          "Sáenz Peña, Buenos Aires"
+          "Rosario, Santa Fe"
         ],
-        "v": 1
+        "v": 4
       },
       {
         "d": [
@@ -3650,7 +3650,7 @@
         "d": [
           "BR"
         ],
-        "v": 7
+        "v": 6
       },
       {
         "d": [
@@ -3689,7 +3689,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-05T18:02:32.079Z"
+    "el": "2026-12-06T15:01:34.821Z"
   },
   "dias": {
     "2026-10-11": {
