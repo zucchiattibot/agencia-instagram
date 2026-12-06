@@ -1569,26 +1569,32 @@
     "18140452273660781": {
       "t": "2026-12-05T21:01:53+0000",
       "tipo": "VIDEO",
-      "a": 170,
-      "v": 182
+      "a": 177,
+      "v": 190
     },
     "18108889685335167": {
       "t": "2026-12-05T22:58:37+0000",
       "tipo": "IMAGE",
-      "a": 158,
-      "v": 169
+      "a": 164,
+      "v": 176
     },
     "18121728566076448": {
       "t": "2026-12-05T23:02:00+0000",
       "tipo": "VIDEO",
-      "a": 148,
-      "v": 161
+      "a": 155,
+      "v": 171
     },
     "18085426094378508": {
       "t": "2026-12-06T18:01:34+0000",
       "tipo": "IMAGE",
-      "a": 52,
-      "v": 70
+      "a": 74,
+      "v": 86
+    },
+    "17993004843091829": {
+      "t": "2026-12-06T21:01:40+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1656,12 +1662,12 @@
     "follows_count": 669,
     "media_count": 699,
     "id": "28888466970748824",
-    "el": "2026-12-06T20:01:50.191Z"
+    "el": "2026-12-06T21:01:50.315Z"
   },
   "res30": {
-    "reach": 2152,
-    "views": 19112,
-    "profile_views": 79,
+    "reach": 2155,
+    "views": 19178,
+    "profile_views": 82,
     "accounts_engaged": 57
   },
   "posts": [
@@ -1699,7 +1705,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 38,
+      "reach": 39,
       "views": 47,
       "saved": 1,
       "shares": 0
@@ -1778,7 +1784,7 @@
       "comments_count": 0,
       "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 25,
-      "views": 71,
+      "views": 72,
       "saved": 0,
       "shares": 0
     },
@@ -3174,7 +3180,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-06T20:01:54.970Z",
+  "actualizado": "2026-12-06T21:01:56.159Z",
   "aud": {
     "edad": [
       {
