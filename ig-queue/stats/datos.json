@@ -1593,38 +1593,38 @@
     "17993004843091829": {
       "t": "2026-12-06T21:01:40+0000",
       "tipo": "IMAGE",
-      "a": 187,
-      "v": 225
+      "a": 194,
+      "v": 232
     },
     "18124256522051116": {
       "t": "2026-12-06T23:01:40+0000",
       "tipo": "IMAGE",
-      "a": 171,
-      "v": 195
+      "a": 175,
+      "v": 199
     },
     "18088041065359748": {
       "t": "2026-12-07T00:01:40+0000",
       "tipo": "IMAGE",
-      "a": 163,
-      "v": 183
+      "a": 166,
+      "v": 184
     },
     "18131940646891852": {
       "t": "2026-12-07T11:01:48+0000",
       "tipo": "IMAGE",
-      "a": 109,
-      "v": 128
+      "a": 118,
+      "v": 135
     },
     "18646108498040430": {
       "t": "2026-12-07T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 98,
-      "v": 118
+      "a": 108,
+      "v": 125
     },
     "18128793461514015": {
       "t": "2026-12-07T20:02:06+0000",
       "tipo": "VIDEO",
-      "a": 0,
-      "v": 0
+      "a": 20,
+      "v": 25
     }
   },
   "seguidores": {
@@ -1693,12 +1693,12 @@
     "follows_count": 669,
     "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-07T20:02:45.933Z"
+    "el": "2026-12-07T21:01:36.471Z"
   },
   "res30": {
     "reach": 1993,
-    "views": 19579,
-    "profile_views": 84,
+    "views": 19638,
+    "profile_views": 86,
     "accounts_engaged": 56
   },
   "posts": [
@@ -1710,8 +1710,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cada etapa de la vida tiene su propia banda de sonido, sus recuerdos y esas historias que vale la pena revivir una y otra vez. Te esperamos en Maipú 175, Agencia Albor, para elegir juntos el próximo título que se va a sumar a tu biblioteca. 📚☕\n¿Qué temática no puede faltar en tus estantes?\n#libros #nostalgia #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 15,
-      "views": 20,
+      "reach": 16,
+      "views": 22,
       "saved": 0,
       "shares": 0
     },
@@ -3224,7 +3224,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-07T20:02:53.004Z",
+  "actualizado": "2026-12-07T21:01:41.735Z",
   "aud": {
     "edad": [
       {

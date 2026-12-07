@@ -66,7 +66,7 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-07T20:02:53.004Z",
+  "statsEl": "2026-12-07T21:01:41.735Z",
   "stUltima": {
     "cuando": "2026-12-07T20:02:43.163Z",
     "franja": "16:15",
@@ -74,15 +74,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-07T20:01:39.281Z",
+    "cuando": "2026-12-07T21:01:34.187Z",
     "cola": 60,
     "enRepo": 58,
-    "pendientes": [
-      "16:15"
-    ]
+    "pendientes": []
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-07 15:00": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -365,7 +365,8 @@
       "2026-11-21",
       "2026-12-01",
       "2026-12-05"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "mwl7awh0ddv",
@@ -614,7 +615,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-07T19:01:34.671Z",
+    "cuando": "2026-12-07T21:01:34.020Z",
     "n": 1
   },
   "stM": {
