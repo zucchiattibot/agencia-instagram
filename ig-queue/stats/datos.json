@@ -1587,17 +1587,23 @@
     "18085426094378508": {
       "t": "2026-12-06T18:01:34+0000",
       "tipo": "IMAGE",
-      "a": 107,
-      "v": 132
+      "a": 126,
+      "v": 151
     },
     "17993004843091829": {
       "t": "2026-12-06T21:01:40+0000",
       "tipo": "IMAGE",
-      "a": 52,
-      "v": 74
+      "a": 74,
+      "v": 102
     },
     "18124256522051116": {
       "t": "2026-12-06T23:01:40+0000",
+      "tipo": "IMAGE",
+      "a": 33,
+      "v": 52
+    },
+    "18088041065359748": {
+      "t": "2026-12-07T00:01:40+0000",
       "tipo": "IMAGE",
       "a": 0,
       "v": 0
@@ -1666,17 +1672,30 @@
     "username": "agenciaalbor",
     "followers_count": 1406,
     "follows_count": 669,
-    "media_count": 699,
+    "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-06T23:02:19.279Z"
+    "el": "2026-12-07T00:02:23.466Z"
   },
   "res30": {
-    "reach": 2155,
-    "views": 19336,
+    "reach": 2158,
+    "views": 19439,
     "profile_views": 82,
     "accounts_engaged": 57
   },
   "posts": [
+    {
+      "id": "17925923934453701",
+      "timestamp": "2026-12-07T00:02:14+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgoGDtiht53/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Cada etapa de la vida tiene su propia banda de sonido, sus recuerdos y esas historias que vale la pena revivir una y otra vez. Te esperamos en Maipú 175, Agencia Albor, para elegir juntos el próximo título que se va a sumar a tu biblioteca. 📚☕\n¿Qué temática no puede faltar en tus estantes?\n#libros #nostalgia #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18153796372579738",
       "timestamp": "2026-12-05T15:02:06+0000",
@@ -1685,8 +1704,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 18,
-      "views": 40,
+      "reach": 19,
+      "views": 41,
       "saved": 0,
       "shares": 0
     },
@@ -1698,7 +1717,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 31,
+      "reach": 32,
       "views": 56,
       "saved": 0,
       "shares": 0
@@ -1737,8 +1756,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 28,
-      "views": 38,
+      "reach": 29,
+      "views": 40,
       "saved": 0,
       "shares": 0
     },
@@ -3186,7 +3205,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-06T23:02:24.135Z",
+  "actualizado": "2026-12-07T00:02:31.324Z",
   "aud": {
     "edad": [
       {
