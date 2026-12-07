@@ -1606,25 +1606,31 @@
       "t": "2026-12-07T00:01:40+0000",
       "tipo": "IMAGE",
       "a": 169,
-      "v": 187
+      "v": 188
     },
     "18131940646891852": {
       "t": "2026-12-07T11:01:48+0000",
       "tipo": "IMAGE",
-      "a": 124,
-      "v": 142
+      "a": 129,
+      "v": 151
     },
     "18646108498040430": {
       "t": "2026-12-07T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 114,
-      "v": 130
+      "a": 117,
+      "v": 139
     },
     "18128793461514015": {
       "t": "2026-12-07T20:02:06+0000",
       "tipo": "VIDEO",
-      "a": 35,
-      "v": 40
+      "a": 49,
+      "v": 59
+    },
+    "18136330555752873": {
+      "t": "2026-12-07T23:02:03+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1685,20 +1691,20 @@
     "2026-12-04": 1404,
     "2026-12-05": 1406,
     "2026-12-06": 1406,
-    "2026-12-07": 1405
+    "2026-12-07": 1404
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1405,
+    "followers_count": 1404,
     "follows_count": 669,
     "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-07T22:01:34.026Z"
+    "el": "2026-12-07T23:02:29.201Z"
   },
   "res30": {
     "reach": 1995,
-    "views": 19680,
-    "profile_views": 86,
+    "views": 19709,
+    "profile_views": 87,
     "accounts_engaged": 56
   },
   "posts": [
@@ -1775,8 +1781,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 35,
-      "views": 45,
+      "reach": 36,
+      "views": 46,
       "saved": 0,
       "shares": 0
     },
@@ -3224,7 +3230,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-07T22:01:38.393Z",
+  "actualizado": "2026-12-07T23:02:36.072Z",
   "aud": {
     "edad": [
       {
