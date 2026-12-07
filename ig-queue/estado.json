@@ -69,7 +69,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-07T04:01:26.274Z",
+    "cuando": "2026-12-07T04:35:00.026Z",
     "cola": 60,
     "enRepo": 58,
     "pendientes": []
