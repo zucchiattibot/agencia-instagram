@@ -1587,26 +1587,32 @@
     "18085426094378508": {
       "t": "2026-12-06T18:01:34+0000",
       "tipo": "IMAGE",
-      "a": 180,
-      "v": 208
+      "a": 185,
+      "v": 214
     },
     "17993004843091829": {
       "t": "2026-12-06T21:01:40+0000",
       "tipo": "IMAGE",
-      "a": 150,
-      "v": 178
+      "a": 156,
+      "v": 181
     },
     "18124256522051116": {
       "t": "2026-12-06T23:01:40+0000",
       "tipo": "IMAGE",
-      "a": 131,
-      "v": 146
+      "a": 138,
+      "v": 151
     },
     "18088041065359748": {
       "t": "2026-12-07T00:01:40+0000",
       "tipo": "IMAGE",
-      "a": 116,
-      "v": 126
+      "a": 125,
+      "v": 133
+    },
+    "18131940646891852": {
+      "t": "2026-12-07T11:01:48+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1675,11 +1681,11 @@
     "follows_count": 669,
     "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-07T10:01:35.650Z"
+    "el": "2026-12-07T11:01:56.839Z"
   },
   "res30": {
-    "reach": 1980,
-    "views": 19086,
+    "reach": 1985,
+    "views": 19115,
     "profile_views": 81,
     "accounts_engaged": 54
   },
@@ -1757,8 +1763,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 32,
-      "views": 42,
+      "reach": 33,
+      "views": 43,
       "saved": 0,
       "shares": 0
     },
@@ -3206,7 +3212,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-07T10:01:42.453Z",
+  "actualizado": "2026-12-07T11:02:05.251Z",
   "aud": {
     "edad": [
       {
@@ -3235,7 +3241,7 @@
           "35-44",
           "F"
         ],
-        "v": 262
+        "v": 263
       },
       {
         "d": [
@@ -3284,7 +3290,7 @@
           "35-44",
           "M"
         ],
-        "v": 151
+        "v": 152
       },
       {
         "d": [
@@ -3366,12 +3372,6 @@
       },
       {
         "d": [
-          "Dudignac, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -3396,19 +3396,13 @@
       },
       {
         "d": [
-          "Berazategui, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Bahía Blanca, Buenos Aires"
+          "Junín, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Junín, Buenos Aires"
+          "Bahía Blanca, Buenos Aires"
         ],
         "v": 2
       },
@@ -3432,7 +3426,7 @@
       },
       {
         "d": [
-          "Río Cuarto, Córdoba"
+          "Ingeniero Budge, Buenos Aires"
         ],
         "v": 1
       },
@@ -3441,6 +3435,12 @@
           "Boulogne Sur Mer, Buenos Aires"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Colonia San Bartolomé, Córdoba"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3468,6 +3468,12 @@
       },
       {
         "d": [
+          "Paraná, Entre Rios"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "General Belgrano, Buenos Aires"
         ],
         "v": 2
@@ -3486,19 +3492,25 @@
       },
       {
         "d": [
+          "Pergamino, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Quiroga, Buenos Aires"
         ],
         "v": 3
       },
       {
         "d": [
-          "González Catán, Buenos Aires"
+          "Panama City, Panamá Province"
         ],
         "v": 2
       },
       {
         "d": [
-          "Panama City, Panamá Province"
+          "González Catán, Buenos Aires"
         ],
         "v": 2
       },
@@ -3516,6 +3528,12 @@
       },
       {
         "d": [
+          "Remedios de Escalada de San Martín, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "San Miguel de Tucumán, Tucuman"
         ],
         "v": 2
@@ -3530,7 +3548,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1054
+        "v": 1055
       },
       {
         "d": [
@@ -3546,33 +3564,21 @@
       },
       {
         "d": [
+          "Arroyo Seco, Santa Fe"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
         "v": 3
       },
       {
         "d": [
-          "Tucuruí, Pará"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Salliqueló, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Lanús, Buenos Aires"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Patricios, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -3700,7 +3706,7 @@
         "d": [
           "AR"
         ],
-        "v": 1346
+        "v": 1348
       },
       {
         "d": [
@@ -3727,7 +3733,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-06T15:01:34.821Z"
+    "el": "2026-12-07T11:02:03.850Z"
   },
   "dias": {
     "2026-10-11": {
