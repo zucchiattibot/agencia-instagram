@@ -66,7 +66,7 @@
     "mxb2woxyktm",
     "mxajsupbmxt"
   ],
-  "statsEl": "2026-12-07T00:02:31.324Z",
+  "statsEl": "2026-12-07T01:01:42.345Z",
   "stUltima": {
     "cuando": "2026-12-07T00:01:48.646Z",
     "franja": "20:45",
@@ -74,12 +74,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-07T00:01:33.747Z",
+    "cuando": "2026-12-07T01:01:36.191Z",
     "cola": 60,
     "enRepo": 58,
-    "pendientes": [
-      "20:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -191,7 +189,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "1 salida hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "1 salida hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-06",
