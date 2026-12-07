@@ -65,7 +65,7 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-07T16:02:08.872Z",
+  "statsEl": "2026-12-07T17:01:48.191Z",
   "stUltima": {
     "cuando": "2026-12-07T12:01:51.375Z",
     "franja": "09:00",
@@ -73,7 +73,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-07T16:01:37.050Z",
+    "cuando": "2026-12-07T17:01:39.829Z",
     "cola": 60,
     "enRepo": 58,
     "pendientes": []
@@ -329,7 +329,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-07",

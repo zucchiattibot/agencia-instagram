@@ -1587,38 +1587,38 @@
     "18085426094378508": {
       "t": "2026-12-06T18:01:34+0000",
       "tipo": "IMAGE",
-      "a": 208,
-      "v": 241
+      "a": 209,
+      "v": 243
     },
     "17993004843091829": {
       "t": "2026-12-06T21:01:40+0000",
       "tipo": "IMAGE",
-      "a": 172,
-      "v": 205
+      "a": 175,
+      "v": 208
     },
     "18124256522051116": {
       "t": "2026-12-06T23:01:40+0000",
       "tipo": "IMAGE",
-      "a": 162,
+      "a": 163,
       "v": 183
     },
     "18088041065359748": {
       "t": "2026-12-07T00:01:40+0000",
       "tipo": "IMAGE",
-      "a": 153,
-      "v": 171
+      "a": 155,
+      "v": 174
     },
     "18131940646891852": {
       "t": "2026-12-07T11:01:48+0000",
       "tipo": "IMAGE",
-      "a": 84,
-      "v": 104
+      "a": 91,
+      "v": 109
     },
     "18646108498040430": {
       "t": "2026-12-07T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 75,
-      "v": 92
+      "a": 79,
+      "v": 96
     }
   },
   "seguidores": {
@@ -1687,11 +1687,11 @@
     "follows_count": 669,
     "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-07T16:02:00.457Z"
+    "el": "2026-12-07T17:01:41.739Z"
   },
   "res30": {
     "reach": 1990,
-    "views": 19478,
+    "views": 19501,
     "profile_views": 83,
     "accounts_engaged": 56
   },
@@ -1704,8 +1704,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cada etapa de la vida tiene su propia banda de sonido, sus recuerdos y esas historias que vale la pena revivir una y otra vez. Te esperamos en Maipú 175, Agencia Albor, para elegir juntos el próximo título que se va a sumar a tu biblioteca. 📚☕\n¿Qué temática no puede faltar en tus estantes?\n#libros #nostalgia #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 13,
-      "views": 18,
+      "reach": 14,
+      "views": 19,
       "saved": 0,
       "shares": 0
     },
@@ -1744,7 +1744,7 @@
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 43,
-      "views": 53,
+      "views": 54,
       "saved": 1,
       "shares": 0
     },
@@ -3218,7 +3218,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-07T16:02:08.872Z",
+  "actualizado": "2026-12-07T17:01:48.191Z",
   "aud": {
     "edad": [
       {
