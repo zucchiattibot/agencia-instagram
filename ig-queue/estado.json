@@ -75,16 +75,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-07T23:01:36.222Z",
+    "cuando": "2026-12-07T23:46:23.999Z",
     "cola": 60,
     "enRepo": 58,
-    "pendientes": [
-      "19:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
-      "2026-12-07 15:00": "omitida"
+      "2026-12-07 15:00": "omitida",
+      "2026-12-07 17:15": "omitida"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -217,7 +216,8 @@
   },
   "fdfb": {
     "franjas": {
-      "2026-12-07 12:15": "ok"
+      "2026-12-07 12:15": "ok",
+      "2026-12-07 17:45": "omitida"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
