@@ -1587,38 +1587,38 @@
     "18085426094378508": {
       "t": "2026-12-06T18:01:34+0000",
       "tipo": "IMAGE",
-      "a": 209,
-      "v": 243
+      "a": 211,
+      "v": 244
     },
     "17993004843091829": {
       "t": "2026-12-06T21:01:40+0000",
       "tipo": "IMAGE",
-      "a": 175,
-      "v": 208
+      "a": 178,
+      "v": 210
     },
     "18124256522051116": {
       "t": "2026-12-06T23:01:40+0000",
       "tipo": "IMAGE",
-      "a": 163,
-      "v": 183
+      "a": 164,
+      "v": 186
     },
     "18088041065359748": {
       "t": "2026-12-07T00:01:40+0000",
       "tipo": "IMAGE",
-      "a": 155,
-      "v": 174
+      "a": 157,
+      "v": 175
     },
     "18131940646891852": {
       "t": "2026-12-07T11:01:48+0000",
       "tipo": "IMAGE",
-      "a": 91,
-      "v": 109
+      "a": 98,
+      "v": 115
     },
     "18646108498040430": {
       "t": "2026-12-07T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 79,
-      "v": 96
+      "a": 86,
+      "v": 103
     }
   },
   "seguidores": {
@@ -1687,12 +1687,12 @@
     "follows_count": 669,
     "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-07T17:01:41.739Z"
+    "el": "2026-12-07T18:01:34.050Z"
   },
   "res30": {
     "reach": 1990,
-    "views": 19501,
-    "profile_views": 83,
+    "views": 19531,
+    "profile_views": 84,
     "accounts_engaged": 56
   },
   "posts": [
@@ -1730,8 +1730,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 39,
-      "views": 63,
+      "reach": 40,
+      "views": 66,
       "saved": 0,
       "shares": 0
     },
@@ -1743,7 +1743,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 43,
+      "reach": 44,
       "views": 54,
       "saved": 1,
       "shares": 0
@@ -1769,8 +1769,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 34,
-      "views": 44,
+      "reach": 35,
+      "views": 45,
       "saved": 0,
       "shares": 0
     },
@@ -3218,7 +3218,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-07T17:01:48.191Z",
+  "actualizado": "2026-12-07T18:01:39.087Z",
   "aud": {
     "edad": [
       {
