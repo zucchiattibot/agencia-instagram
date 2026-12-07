@@ -1593,32 +1593,38 @@
     "17993004843091829": {
       "t": "2026-12-06T21:01:40+0000",
       "tipo": "IMAGE",
-      "a": 181,
-      "v": 214
+      "a": 187,
+      "v": 225
     },
     "18124256522051116": {
       "t": "2026-12-06T23:01:40+0000",
       "tipo": "IMAGE",
-      "a": 167,
-      "v": 190
+      "a": 171,
+      "v": 195
     },
     "18088041065359748": {
       "t": "2026-12-07T00:01:40+0000",
       "tipo": "IMAGE",
-      "a": 159,
-      "v": 178
+      "a": 163,
+      "v": 183
     },
     "18131940646891852": {
       "t": "2026-12-07T11:01:48+0000",
       "tipo": "IMAGE",
-      "a": 102,
-      "v": 120
+      "a": 109,
+      "v": 128
     },
     "18646108498040430": {
       "t": "2026-12-07T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 91,
-      "v": 112
+      "a": 98,
+      "v": 118
+    },
+    "18128793461514015": {
+      "t": "2026-12-07T20:02:06+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1679,19 +1685,19 @@
     "2026-12-04": 1404,
     "2026-12-05": 1406,
     "2026-12-06": 1406,
-    "2026-12-07": 1406
+    "2026-12-07": 1405
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1406,
+    "followers_count": 1405,
     "follows_count": 669,
     "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-07T19:01:37.443Z"
+    "el": "2026-12-07T20:02:45.933Z"
   },
   "res30": {
     "reach": 1993,
-    "views": 19549,
+    "views": 19579,
     "profile_views": 84,
     "accounts_engaged": 56
   },
@@ -1704,8 +1710,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cada etapa de la vida tiene su propia banda de sonido, sus recuerdos y esas historias que vale la pena revivir una y otra vez. Te esperamos en Maipú 175, Agencia Albor, para elegir juntos el próximo título que se va a sumar a tu biblioteca. 📚☕\n¿Qué temática no puede faltar en tus estantes?\n#libros #nostalgia #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 14,
-      "views": 19,
+      "reach": 15,
+      "views": 20,
       "saved": 0,
       "shares": 0
     },
@@ -3218,7 +3224,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-07T19:01:43.323Z",
+  "actualizado": "2026-12-07T20:02:53.004Z",
   "aud": {
     "edad": [
       {
