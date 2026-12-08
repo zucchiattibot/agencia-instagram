@@ -1617,20 +1617,26 @@
     "18646108498040430": {
       "t": "2026-12-07T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 146,
-      "v": 168
+      "a": 150,
+      "v": 173
     },
     "18128793461514015": {
       "t": "2026-12-07T20:02:06+0000",
       "tipo": "VIDEO",
-      "a": 102,
-      "v": 112
+      "a": 106,
+      "v": 117
     },
     "18136330555752873": {
       "t": "2026-12-07T23:02:03+0000",
       "tipo": "VIDEO",
-      "a": 84,
-      "v": 92
+      "a": 90,
+      "v": 100
+    },
+    "18135623815764802": {
+      "t": "2026-12-08T11:02:00+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1700,11 +1706,11 @@
     "follows_count": 669,
     "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-08T10:01:41.202Z"
+    "el": "2026-12-08T11:02:30.545Z"
   },
   "res30": {
-    "reach": 1933,
-    "views": 19363,
+    "reach": 1935,
+    "views": 19385,
     "profile_views": 83,
     "accounts_engaged": 51
   },
@@ -1730,8 +1736,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 25,
-      "views": 58,
+      "reach": 26,
+      "views": 59,
       "saved": 0,
       "shares": 0
     },
@@ -1783,7 +1789,7 @@
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 36,
-      "views": 46,
+      "views": 47,
       "saved": 0,
       "shares": 0
     },
@@ -3231,7 +3237,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-08T10:01:47.897Z",
+  "actualizado": "2026-12-08T11:02:36.246Z",
   "aud": {
     "edad": [
       {
