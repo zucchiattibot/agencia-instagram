@@ -954,27 +954,6 @@
       "shas": [
         "20180ccdb075d5b3bfdf6cefbddff8db8dca9657"
       ]
-    },
-    {
-      "id": "cmxf4vshi-fb",
-      "matId": "rcmxf4r0vhkkp5q2",
-      "matIds": [
-        "rcmxf4r0vhkkp5q2",
-        "rcmxf4r6qcmaa1u4",
-        "rcmxf4rct9q53m2o",
-        "rcmxes01r9b84b58"
-      ],
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxf4r0vhkkp5q2.jpg",
-      "medias": [
-        "ig-queue/feed/media/rcmxf4r0vhkkp5q2.jpg",
-        "ig-queue/feed/media/rcmxf4r6qcmaa1u4.jpg",
-        "ig-queue/feed/media/rcmxf4rct9q53m2o.jpg",
-        "ig-queue/feed/media/rcmxes01r9b84b58.jpg"
-      ],
-      "caption": "Para hacer estas Fiestas inolvidables, nada mejor que elegir obsequios que se recuerden por siempre. Deslizá para ver las opciones más lindas de la temporada: desde tiernos muñecos de Sanrio y figuras de la Selección hasta propuestas para los más chicos. Pasá a buscarlos por Maipú 175, Agencia Albor.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1796760599428
     }
   ],
   "publicadas": [
@@ -1037,7 +1016,11 @@
     "rcmvqw5xq2695pzc",
     "rcmw4z6257c7gmcn",
     "rcmw0ngf5wgivdho",
-    "rcmvqqgjigs4t5n3"
+    "rcmvqqgjigs4t5n3",
+    "rcmxf4r0vhkkp5q2",
+    "rcmxf4r6qcmaa1u4",
+    "rcmxf4rct9q53m2o",
+    "rcmxes01r9b84b58"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
@@ -1061,6 +1044,10 @@
     "rcmvifyzwq66sikh",
     "rcmth3kicu62ycfq",
     "rcmth3kiba9y4v5d",
-    "rcmvl9fodfhb7wl7"
+    "rcmvl9fodfhb7wl7",
+    "rcmxf4r0vhkkp5q2",
+    "rcmxf4r6qcmaa1u4",
+    "rcmxf4rct9q53m2o",
+    "rcmxes01r9b84b58"
   ]
 }
