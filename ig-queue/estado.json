@@ -66,7 +66,7 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-08T20:02:57.565Z",
+  "statsEl": "2026-12-08T21:01:50.605Z",
   "stUltima": {
     "cuando": "2026-12-08T20:02:51.923Z",
     "franja": "16:30",
@@ -74,12 +74,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-08T20:01:29.483Z",
-    "cola": 58,
-    "enRepo": 58,
-    "pendientes": [
-      "16:30"
-    ]
+    "cuando": "2026-12-08T21:01:36.241Z",
+    "cola": 61,
+    "enRepo": 61,
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -218,7 +216,9 @@
     ]
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-08 18:00": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -273,11 +273,12 @@
       "cmxaidk9z-fb",
       "mrcmxajt9pfm82sw8-fb",
       "mrcmx9alnlhug4roj-fb",
-      "mrcmx96gkh1g5ui5e-fb"
+      "mrcmx96gkh1g5ui5e-fb",
+      "mrcmxew3nkvf6g9w2-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-07T16:01:58.191Z",
-      "franja": "12:15",
+      "cuando": "2026-12-08T21:01:41.792Z",
+      "franja": "18:00",
       "ok": 1,
       "fallos": 0
     },
@@ -324,9 +325,12 @@
       "cmxaidk9z-fb": "2026-12-05T19:33:01.208Z",
       "mrcmxajt9pfm82sw8-fb": "2026-12-06T20:01:48.430Z",
       "mrcmx9alnlhug4roj-fb": "2026-12-06T23:02:18.144Z",
-      "mrcmx96gkh1g5ui5e-fb": "2026-12-07T16:01:58.190Z"
+      "mrcmx96gkh1g5ui5e-fb": "2026-12-07T16:01:58.190Z",
+      "mrcmxew3nkvf6g9w2-fb": "2026-12-08T21:01:41.791Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmxew3nkvf6g9w2-fb": "2026-12-08"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-08",
@@ -334,8 +338,8 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 22:00 (noche) en lugar de 12:00.",
-    "ultimaProv": "La Nacion",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 22:00 (noche) en lugar de 12:00.",
+    "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-08",
       "h": "22:00",
@@ -362,8 +366,7 @@
       "2026-11-21",
       "2026-12-01",
       "2026-12-05"
-    ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "mx0hs9bkzh0",
@@ -612,7 +615,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-08T16:01:37.778Z",
+    "cuando": "2026-12-08T21:01:36.004Z",
     "n": 1
   },
   "stM": {
