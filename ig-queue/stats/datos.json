@@ -1635,20 +1635,20 @@
     "18135623815764802": {
       "t": "2026-12-08T11:02:00+0000",
       "tipo": "VIDEO",
-      "a": 104,
+      "a": 105,
       "v": 115
     },
     "17924358297244281": {
       "t": "2026-12-08T12:02:08+0000",
       "tipo": "VIDEO",
-      "a": 86,
-      "v": 93
+      "a": 87,
+      "v": 94
     },
     "18113355620349107": {
       "t": "2026-12-08T20:02:27+0000",
       "tipo": "VIDEO",
-      "a": 15,
-      "v": 25
+      "a": 28,
+      "v": 33
     }
   },
   "seguidores": {
@@ -1718,11 +1718,11 @@
     "follows_count": 669,
     "media_count": 701,
     "id": "28888466970748824",
-    "el": "2026-12-08T21:01:43.783Z"
+    "el": "2026-12-08T22:01:41.541Z"
   },
   "res30": {
-    "reach": 1938,
-    "views": 19839,
+    "reach": 1941,
+    "views": 19868,
     "profile_views": 84,
     "accounts_engaged": 53
   },
@@ -1735,8 +1735,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 7,
-      "views": 13,
+      "reach": 9,
+      "views": 22,
       "saved": 0,
       "shares": 0
     },
@@ -1788,7 +1788,7 @@
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 48,
-      "views": 58,
+      "views": 59,
       "saved": 1,
       "shares": 0
     },
@@ -3262,7 +3262,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-08T21:01:50.605Z",
+  "actualizado": "2026-12-08T22:01:45.844Z",
   "aud": {
     "edad": [
       {
