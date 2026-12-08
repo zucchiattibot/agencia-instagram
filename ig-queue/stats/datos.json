@@ -1611,26 +1611,26 @@
     "18131940646891852": {
       "t": "2026-12-07T11:01:48+0000",
       "tipo": "IMAGE",
-      "a": 140,
-      "v": 164
+      "a": 148,
+      "v": 170
     },
     "18646108498040430": {
       "t": "2026-12-07T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 130,
-      "v": 152
+      "a": 136,
+      "v": 158
     },
     "18128793461514015": {
       "t": "2026-12-07T20:02:06+0000",
       "tipo": "VIDEO",
-      "a": 80,
-      "v": 89
+      "a": 92,
+      "v": 101
     },
     "18136330555752873": {
       "t": "2026-12-07T23:02:03+0000",
       "tipo": "VIDEO",
-      "a": 54,
-      "v": 64
+      "a": 68,
+      "v": 75
     }
   },
   "seguidores": {
@@ -1691,7 +1691,8 @@
     "2026-12-04": 1404,
     "2026-12-05": 1406,
     "2026-12-06": 1406,
-    "2026-12-07": 1404
+    "2026-12-07": 1404,
+    "2026-12-08": 1404
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -1699,11 +1700,11 @@
     "follows_count": 669,
     "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-08T02:01:28.170Z"
+    "el": "2026-12-08T03:01:33.138Z"
   },
   "res30": {
-    "reach": 1998,
-    "views": 19864,
+    "reach": 2001,
+    "views": 19906,
     "profile_views": 88,
     "accounts_engaged": 56
   },
@@ -1859,7 +1860,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Empezá a armar tu propia vajilla de diseño con este primer fascículo. ☕ El tazón de porcelana de 450cc ya está disponible para que lo sumes a tus desayunos. Pasá a retirarlo por Agencia Albor, en Carlos Casares. \n\n#tazasvolf #porcelana #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 34,
+      "reach": 35,
       "views": 63,
       "saved": 0,
       "shares": 0
@@ -3230,7 +3231,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-08T02:01:33.971Z",
+  "actualizado": "2026-12-08T03:01:39.711Z",
   "aud": {
     "edad": [
       {
@@ -4097,6 +4098,10 @@
     "2026-12-06": {
       "a": 219,
       "v": 944
+    },
+    "2026-12-07": {
+      "a": 201,
+      "v": 840
     }
   }
 }
