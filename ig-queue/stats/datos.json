@@ -1635,20 +1635,26 @@
     "18135623815764802": {
       "t": "2026-12-08T11:02:00+0000",
       "tipo": "VIDEO",
-      "a": 105,
-      "v": 115
+      "a": 107,
+      "v": 120
     },
     "17924358297244281": {
       "t": "2026-12-08T12:02:08+0000",
       "tipo": "VIDEO",
-      "a": 87,
-      "v": 94
+      "a": 92,
+      "v": 100
     },
     "18113355620349107": {
       "t": "2026-12-08T20:02:27+0000",
       "tipo": "VIDEO",
-      "a": 28,
-      "v": 33
+      "a": 33,
+      "v": 44
+    },
+    "18039801842910760": {
+      "t": "2026-12-08T23:02:14+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1716,17 +1722,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 669,
-    "media_count": 701,
+    "media_count": 702,
     "id": "28888466970748824",
-    "el": "2026-12-08T22:01:41.541Z"
+    "el": "2026-12-08T23:03:21.363Z"
   },
   "res30": {
     "reach": 1941,
-    "views": 19868,
+    "views": 19890,
     "profile_views": 84,
     "accounts_engaged": 53
   },
   "posts": [
+    {
+      "id": "18126102107319886",
+      "timestamp": "2026-12-08T23:03:15+0000",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtI7otmleZ/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18110806685138216",
       "timestamp": "2026-12-08T18:01:38+0000",
@@ -1735,8 +1754,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 9,
-      "views": 22,
+      "reach": 12,
+      "views": 28,
       "saved": 0,
       "shares": 0
     },
@@ -1787,7 +1806,7 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 48,
+      "reach": 49,
       "views": 59,
       "saved": 1,
       "shares": 0
@@ -3262,7 +3281,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-08T22:01:45.844Z",
+  "actualizado": "2026-12-08T23:03:26.632Z",
   "aud": {
     "edad": [
       {
