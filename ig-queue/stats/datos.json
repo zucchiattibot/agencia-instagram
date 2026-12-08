@@ -1629,20 +1629,26 @@
     "18136330555752873": {
       "t": "2026-12-07T23:02:03+0000",
       "tipo": "VIDEO",
-      "a": 130,
-      "v": 142
+      "a": 133,
+      "v": 146
     },
     "18135623815764802": {
       "t": "2026-12-08T11:02:00+0000",
       "tipo": "VIDEO",
-      "a": 92,
-      "v": 100
+      "a": 97,
+      "v": 105
     },
     "17924358297244281": {
       "t": "2026-12-08T12:02:08+0000",
       "tipo": "VIDEO",
-      "a": 75,
-      "v": 80
+      "a": 80,
+      "v": 85
+    },
+    "18113355620349107": {
+      "t": "2026-12-08T20:02:27+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1712,11 +1718,11 @@
     "follows_count": 669,
     "media_count": 701,
     "id": "28888466970748824",
-    "el": "2026-12-08T19:01:32.383Z"
+    "el": "2026-12-08T20:02:53.079Z"
   },
   "res30": {
     "reach": 1938,
-    "views": 19772,
+    "views": 19794,
     "profile_views": 84,
     "accounts_engaged": 53
   },
@@ -1729,8 +1735,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 2,
-      "views": 7,
+      "reach": 4,
+      "views": 9,
       "saved": 0,
       "shares": 0
     },
@@ -3256,7 +3262,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-08T19:01:38.166Z",
+  "actualizado": "2026-12-08T20:02:57.565Z",
   "aud": {
     "edad": [
       {
