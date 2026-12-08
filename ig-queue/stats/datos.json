@@ -1611,26 +1611,26 @@
     "18131940646891852": {
       "t": "2026-12-07T11:01:48+0000",
       "tipo": "IMAGE",
-      "a": 159,
-      "v": 181
+      "a": 160,
+      "v": 182
     },
     "18646108498040430": {
       "t": "2026-12-07T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 143,
-      "v": 164
+      "a": 144,
+      "v": 166
     },
     "18128793461514015": {
       "t": "2026-12-07T20:02:06+0000",
       "tipo": "VIDEO",
-      "a": 99,
-      "v": 108
+      "a": 100,
+      "v": 109
     },
     "18136330555752873": {
       "t": "2026-12-07T23:02:03+0000",
       "tipo": "VIDEO",
-      "a": 81,
-      "v": 88
+      "a": 82,
+      "v": 89
     }
   },
   "seguidores": {
@@ -1700,13 +1700,13 @@
     "follows_count": 669,
     "media_count": 700,
     "id": "28888466970748824",
-    "el": "2026-12-08T07:01:33.383Z"
+    "el": "2026-12-08T08:01:37.149Z"
   },
   "res30": {
-    "reach": 2003,
-    "views": 19953,
-    "profile_views": 89,
-    "accounts_engaged": 56
+    "reach": 1933,
+    "views": 19354,
+    "profile_views": 83,
+    "accounts_engaged": 51
   },
   "posts": [
     {
@@ -3231,7 +3231,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-08T07:01:38.589Z",
+  "actualizado": "2026-12-08T08:01:42.573Z",
   "aud": {
     "edad": [
       {
@@ -3267,14 +3267,14 @@
           "45-54",
           "F"
         ],
-        "v": 195
+        "v": 194
       },
       {
         "d": [
           "55-64",
           "F"
         ],
-        "v": 100
+        "v": 101
       },
       {
         "d": [
@@ -3415,13 +3415,13 @@
       },
       {
         "d": [
-          "Junín, Buenos Aires"
+          "Lagos, Lagos State"
         ],
-        "v": 2
+        "v": 1
       },
       {
         "d": [
-          "Bahía Blanca, Buenos Aires"
+          "Junín, Buenos Aires"
         ],
         "v": 2
       },
@@ -3429,7 +3429,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 51
+        "v": 52
       },
       {
         "d": [
@@ -3439,27 +3439,15 @@
       },
       {
         "d": [
+          "Akure, Ondo State"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "9 de Julio, Buenos Aires"
         ],
-        "v": 9
-      },
-      {
-        "d": [
-          "Ingeniero Budge, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Boulogne Sur Mer, Buenos Aires"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
-          "Colonia San Bartolomé, Córdoba"
-        ],
-        "v": 1
+        "v": 10
       },
       {
         "d": [
@@ -3493,6 +3481,12 @@
       },
       {
         "d": [
+          "Elsmere, Delaware"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "General Belgrano, Buenos Aires"
         ],
         "v": 2
@@ -3511,7 +3505,7 @@
       },
       {
         "d": [
-          "Pergamino, Buenos Aires"
+          "La Rioja, La Rioja"
         ],
         "v": 1
       },
@@ -3523,19 +3517,19 @@
       },
       {
         "d": [
-          "Panama City, Panamá Province"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
           "González Catán, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "López Mateos, State of Mexico"
+          "Panama City, Panamá Province"
+        ],
+        "v": 2
+      },
+      {
+        "d": [
+          "Tlajomulco de Zúñiga, Jalisco"
         ],
         "v": 1
       },
@@ -3547,7 +3541,7 @@
       },
       {
         "d": [
-          "Remedios de Escalada de San Martín, Buenos Aires"
+          "Alta Floresta, Mato Grosso"
         ],
         "v": 1
       },
@@ -3567,7 +3561,13 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1055
+        "v": 1057
+      },
+      {
+        "d": [
+          "Risskov, Central Denmark Region"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3580,12 +3580,6 @@
           "Pehuajó, Buenos Aires"
         ],
         "v": 16
-      },
-      {
-        "d": [
-          "Arroyo Seco, Santa Fe"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -3603,7 +3597,7 @@
         "d": [
           "Bellocq, Buenos Aires"
         ],
-        "v": 3
+        "v": 2
       },
       {
         "d": [
@@ -3616,6 +3610,12 @@
           "Venado Tuerto, Santa Fe"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Santo Tomé, Santa Fe"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3752,7 +3752,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-07T11:02:03.850Z"
+    "el": "2026-12-08T08:01:40.471Z"
   },
   "dias": {
     "2026-10-11": {
