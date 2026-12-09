@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-09 07:30": "ok",
     "2026-12-09 09:00": "ok",
-    "2026-12-09 17:45": "ok"
+    "2026-12-09 17:45": "ok",
+    "2026-12-09 19:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -66,18 +67,20 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-09T22:01:46.555Z",
+  "statsEl": "2026-12-09T23:02:50.507Z",
   "stUltima": {
-    "cuando": "2026-12-09T21:02:26.756Z",
-    "franja": "17:45",
+    "cuando": "2026-12-09T23:02:43.841Z",
+    "franja": "19:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-09T22:01:39.627Z",
+    "cuando": "2026-12-09T23:01:35.949Z",
     "cola": 65,
     "enRepo": 65,
-    "pendientes": []
+    "pendientes": [
+      "19:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -370,7 +373,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mx9amflejyy",
+  "stUltimaId": "mwcieh6nv8x",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
@@ -386,7 +389,7 @@
     "mwfq9hkkpel": "2026-12-04T21:03:26.255Z",
     "mwhzbofe18y": "2026-12-05T12:59:40.589Z",
     "mweubd1si44": "2026-12-05T22:58:44.559Z",
-    "mwcieh6nv8x": "2026-12-05T23:02:38.245Z",
+    "mwcieh6nv8x": "2026-12-09T23:02:43.841Z",
     "mvjo0vz4xbo": "2026-12-07T12:01:51.375Z",
     "mwl7awh0ddv": "2026-12-07T20:02:43.163Z",
     "mwl7b5s6o4e": "2026-12-07T23:02:26.908Z",
@@ -434,7 +437,8 @@
   "stUsadosDia": {
     "mwezromh0kg": "2026-12-09",
     "mx5d35m0cjo": "2026-12-09",
-    "mx9amflejyy": "2026-12-09"
+    "mx9amflejyy": "2026-12-09",
+    "mwcieh6nv8x": "2026-12-09"
   },
   "autoBase": {
     "feed-fb/config.json": {
@@ -656,5 +660,5 @@
     "n": 104,
     "revisado": "2026-12-09T21:02:33.776Z"
   },
-  "stVueltas": 2
+  "stVueltas": 3
 }

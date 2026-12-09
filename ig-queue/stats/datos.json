@@ -1659,20 +1659,26 @@
     "17964263592011767": {
       "t": "2026-12-09T11:01:56+0000",
       "tipo": "VIDEO",
-      "a": 77,
-      "v": 85
+      "a": 83,
+      "v": 98
     },
     "18161518384518597": {
       "t": "2026-12-09T12:01:43+0000",
       "tipo": "IMAGE",
-      "a": 72,
-      "v": 85
+      "a": 77,
+      "v": 95
     },
     "18029342903874851": {
       "t": "2026-12-09T21:01:58+0000",
       "tipo": "VIDEO",
-      "a": 16,
-      "v": 21
+      "a": 37,
+      "v": 41
+    },
+    "18141023470710622": {
+      "t": "2026-12-09T23:02:02+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1743,11 +1749,11 @@
     "follows_count": 669,
     "media_count": 702,
     "id": "28888466970748824",
-    "el": "2026-12-09T22:01:41.914Z"
+    "el": "2026-12-09T23:02:44.894Z"
   },
   "res30": {
     "reach": 1902,
-    "views": 19739,
+    "views": 19789,
     "profile_views": 83,
     "accounts_engaged": 50
   },
@@ -1761,7 +1767,7 @@
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 20,
-      "views": 48,
+      "views": 49,
       "saved": 0,
       "shares": 0
     },
@@ -3300,7 +3306,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-09T22:01:46.555Z",
+  "actualizado": "2026-12-09T23:02:50.507Z",
   "aud": {
     "edad": [
       {
