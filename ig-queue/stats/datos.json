@@ -1641,24 +1641,30 @@
     "17924358297244281": {
       "t": "2026-12-08T12:02:08+0000",
       "tipo": "VIDEO",
-      "a": 111,
-      "v": 121
+      "a": 114,
+      "v": 124
     },
     "18113355620349107": {
       "t": "2026-12-08T20:02:27+0000",
       "tipo": "VIDEO",
-      "a": 71,
-      "v": 81
+      "a": 76,
+      "v": 84
     },
     "18039801842910760": {
       "t": "2026-12-08T23:02:14+0000",
       "tipo": "VIDEO",
-      "a": 57,
-      "v": 60
+      "a": 62,
+      "v": 64
     },
     "17964263592011767": {
       "t": "2026-12-09T11:01:56+0000",
       "tipo": "VIDEO",
+      "a": 12,
+      "v": 13
+    },
+    "18161518384518597": {
+      "t": "2026-12-09T12:01:43+0000",
+      "tipo": "IMAGE",
       "a": 0,
       "v": 0
     }
@@ -1731,11 +1737,11 @@
     "follows_count": 669,
     "media_count": 702,
     "id": "28888466970748824",
-    "el": "2026-12-09T11:02:28.330Z"
+    "el": "2026-12-09T12:01:52.233Z"
   },
   "res30": {
     "reach": 1895,
-    "views": 19420,
+    "views": 19449,
     "profile_views": 83,
     "accounts_engaged": 50
   },
@@ -1800,7 +1806,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 43,
+      "reach": 44,
       "views": 72,
       "saved": 0,
       "shares": 0
@@ -3288,7 +3294,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-09T11:02:32.790Z",
+  "actualizado": "2026-12-09T12:01:57.390Z",
   "aud": {
     "edad": [
       {
