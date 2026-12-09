@@ -1647,26 +1647,26 @@
     "18113355620349107": {
       "t": "2026-12-08T20:02:27+0000",
       "tipo": "VIDEO",
-      "a": 92,
-      "v": 101
+      "a": 95,
+      "v": 104
     },
     "18039801842910760": {
       "t": "2026-12-08T23:02:14+0000",
       "tipo": "VIDEO",
-      "a": 77,
-      "v": 82
+      "a": 81,
+      "v": 85
     },
     "17964263592011767": {
       "t": "2026-12-09T11:01:56+0000",
       "tipo": "VIDEO",
-      "a": 43,
-      "v": 44
+      "a": 49,
+      "v": 54
     },
     "18161518384518597": {
       "t": "2026-12-09T12:01:43+0000",
       "tipo": "IMAGE",
-      "a": 31,
-      "v": 40
+      "a": 43,
+      "v": 50
     }
   },
   "seguidores": {
@@ -1737,11 +1737,11 @@
     "follows_count": 669,
     "media_count": 702,
     "id": "28888466970748824",
-    "el": "2026-12-09T15:02:02.923Z"
+    "el": "2026-12-09T16:01:33.890Z"
   },
   "res30": {
     "reach": 1900,
-    "views": 19556,
+    "views": 19590,
     "profile_views": 83,
     "accounts_engaged": 50
   },
@@ -1754,8 +1754,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 17,
-      "views": 42,
+      "reach": 18,
+      "views": 43,
       "saved": 0,
       "shares": 0
     },
@@ -1767,8 +1767,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 17,
-      "views": 40,
+      "reach": 19,
+      "views": 41,
       "saved": 0,
       "shares": 0
     },
@@ -1793,8 +1793,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 30,
-      "views": 68,
+      "reach": 31,
+      "views": 70,
       "saved": 0,
       "shares": 0
     },
@@ -1806,8 +1806,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 47,
-      "views": 75,
+      "reach": 48,
+      "views": 76,
       "saved": 0,
       "shares": 0
     },
@@ -3294,7 +3294,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-09T15:02:07.806Z",
+  "actualizado": "2026-12-09T16:01:40.874Z",
   "aud": {
     "edad": [
       {
