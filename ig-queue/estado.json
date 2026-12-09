@@ -65,7 +65,7 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-09T18:01:44.717Z",
+  "statsEl": "2026-12-09T19:01:51.398Z",
   "stUltima": {
     "cuando": "2026-12-09T12:01:50.985Z",
     "franja": "09:00",
@@ -73,7 +73,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-09T18:01:35.524Z",
+    "cuando": "2026-12-09T19:01:45.475Z",
     "cola": 65,
     "enRepo": 65,
     "pendientes": []
