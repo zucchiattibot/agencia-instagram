@@ -1635,26 +1635,26 @@
     "18135623815764802": {
       "t": "2026-12-08T11:02:00+0000",
       "tipo": "VIDEO",
-      "a": 117,
-      "v": 129
+      "a": 120,
+      "v": 132
     },
     "17924358297244281": {
       "t": "2026-12-08T12:02:08+0000",
       "tipo": "VIDEO",
-      "a": 99,
-      "v": 109
+      "a": 103,
+      "v": 111
     },
     "18113355620349107": {
       "t": "2026-12-08T20:02:27+0000",
       "tipo": "VIDEO",
-      "a": 53,
-      "v": 61
+      "a": 58,
+      "v": 67
     },
     "18039801842910760": {
       "t": "2026-12-08T23:02:14+0000",
       "tipo": "VIDEO",
-      "a": 35,
-      "v": 37
+      "a": 44,
+      "v": 45
     }
   },
   "seguidores": {
@@ -1725,11 +1725,11 @@
     "follows_count": 669,
     "media_count": 702,
     "id": "28888466970748824",
-    "el": "2026-12-09T03:01:34.095Z"
+    "el": "2026-12-09T04:01:29.266Z"
   },
   "res30": {
     "reach": 1943,
-    "views": 20005,
+    "views": 20035,
     "profile_views": 84,
     "accounts_engaged": 53
   },
@@ -1742,8 +1742,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 13,
-      "views": 32,
+      "reach": 14,
+      "views": 37,
       "saved": 0,
       "shares": 0
     },
@@ -1756,7 +1756,7 @@
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 14,
-      "views": 32,
+      "views": 34,
       "saved": 0,
       "shares": 0
     },
@@ -1794,8 +1794,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 42,
-      "views": 69,
+      "reach": 43,
+      "views": 71,
       "saved": 0,
       "shares": 0
     },
@@ -3282,7 +3282,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-09T03:01:43.419Z",
+  "actualizado": "2026-12-09T04:01:34.629Z",
   "aud": {
     "edad": [
       {
