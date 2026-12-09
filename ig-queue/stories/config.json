@@ -527,6 +527,13 @@
       "tipo": "image",
       "nombre": "coleccionesclarin-2026-12-08.jpg",
       "origen": "rcmxes01r9b84b58"
+    },
+    {
+      "id": "mxg8upq2q6z",
+      "media": "ig-queue/stories/pool-p/mxg8upq2q6z.mp4",
+      "tipo": "video",
+      "nombre": "coleccionesclarin-2026-12-09.mp4",
+      "origen": "rcmxg8m5dgask5nc"
     }
   ],
   "autoNuevas": true,
