@@ -73,7 +73,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-09T14:01:37.489Z",
+    "cuando": "2026-12-09T14:41:18.778Z",
     "cola": 64,
     "enRepo": 64,
     "pendientes": []
@@ -611,7 +611,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-09T14:01:37.345Z",
+    "cuando": "2026-12-09T14:41:18.515Z",
     "n": 1
   },
   "stM": {
