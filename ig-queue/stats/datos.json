@@ -1647,26 +1647,26 @@
     "18113355620349107": {
       "t": "2026-12-08T20:02:27+0000",
       "tipo": "VIDEO",
-      "a": 104,
-      "v": 114
+      "a": 107,
+      "v": 116
     },
     "18039801842910760": {
       "t": "2026-12-08T23:02:14+0000",
       "tipo": "VIDEO",
-      "a": 91,
-      "v": 96
+      "a": 95,
+      "v": 100
     },
     "17964263592011767": {
       "t": "2026-12-09T11:01:56+0000",
       "tipo": "VIDEO",
-      "a": 63,
-      "v": 71
+      "a": 68,
+      "v": 76
     },
     "18161518384518597": {
       "t": "2026-12-09T12:01:43+0000",
       "tipo": "IMAGE",
-      "a": 60,
-      "v": 74
+      "a": 64,
+      "v": 76
     }
   },
   "seguidores": {
@@ -1737,11 +1737,11 @@
     "follows_count": 669,
     "media_count": 702,
     "id": "28888466970748824",
-    "el": "2026-12-09T19:01:46.537Z"
+    "el": "2026-12-09T20:01:34.673Z"
   },
   "res30": {
-    "reach": 1900,
-    "views": 19659,
+    "reach": 1902,
+    "views": 19686,
     "profile_views": 83,
     "accounts_engaged": 50
   },
@@ -1768,7 +1768,7 @@
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 19,
-      "views": 41,
+      "views": 42,
       "saved": 0,
       "shares": 0
     },
@@ -1793,8 +1793,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 31,
-      "views": 70,
+      "reach": 32,
+      "views": 72,
       "saved": 0,
       "shares": 0
     },
@@ -1806,8 +1806,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 50,
-      "views": 79,
+      "reach": 51,
+      "views": 80,
       "saved": 0,
       "shares": 0
     },
@@ -3294,7 +3294,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-09T19:01:51.398Z",
+  "actualizado": "2026-12-09T20:01:42.615Z",
   "aud": {
     "edad": [
       {
