@@ -3,7 +3,8 @@
   "latido": "2026-11-21T03:01:27.235Z",
   "stFranjas": {
     "2026-12-09 07:30": "ok",
-    "2026-12-09 09:00": "ok"
+    "2026-12-09 09:00": "ok",
+    "2026-12-09 17:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -65,18 +66,20 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-09T20:01:42.615Z",
+  "statsEl": "2026-12-09T21:02:33.774Z",
   "stUltima": {
-    "cuando": "2026-12-09T12:01:50.985Z",
-    "franja": "09:00",
+    "cuando": "2026-12-09T21:02:26.756Z",
+    "franja": "17:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-09T20:01:32.397Z",
+    "cuando": "2026-12-09T21:01:31.727Z",
     "cola": 65,
     "enRepo": 65,
-    "pendientes": []
+    "pendientes": [
+      "17:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -283,7 +286,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmw9fkmriqoji2f-fb": "2026-11-09T20:02:01.809Z",
       "mrcmw5ayjilcqvfnd-fb": "2026-11-10T11:02:09.041Z",
       "mrcmwb24lnrs3g3ge-fb": "2026-11-10T21:01:53.918Z",
       "mrcmwclosdvzhb8ry-fb": "2026-11-12T14:01:42.158Z",
@@ -370,7 +372,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mx5d35m0cjo",
+  "stUltimaId": "mx9amflejyy",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
@@ -424,7 +426,7 @@
     "mx6s8strz87": "2026-12-04T12:02:54.035Z",
     "mx884h9usby": "2026-12-04T23:01:49.275Z",
     "mxak271po1y": "2026-12-05T18:02:24.472Z",
-    "mx9amflejyy": "2026-12-05T21:02:27.085Z",
+    "mx9amflejyy": "2026-12-09T21:02:26.756Z",
     "mx9ng31s3as": "2026-12-06T18:01:41.854Z",
     "mxajte53p0k": "2026-12-06T21:01:48.104Z",
     "mxb2woxyktm": "2026-12-06T23:01:48.032Z",
@@ -433,80 +435,10 @@
   },
   "stUsadosDia": {
     "mwezromh0kg": "2026-12-09",
-    "mx5d35m0cjo": "2026-12-09"
+    "mx5d35m0cjo": "2026-12-09",
+    "mx9amflejyy": "2026-12-09"
   },
   "autoBase": {
-    "feed-ig/config.json": {
-      "t": "2026-11-25T19:01:54.718Z",
-      "med": 29,
-      "franjas": [
-        {
-          "h": "13:00",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            1,
-            3,
-            5
-          ]
-        },
-        {
-          "h": "13:00",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            4,
-            5
-          ]
-        },
-        {
-          "h": "19:00",
-          "n": 1,
-          "f": "feed",
-          "d": [
-            2,
-            4
-          ]
-        },
-        {
-          "h": "11:00",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            6
-          ]
-        },
-        {
-          "h": "18:00",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            1,
-            5
-          ]
-        },
-        {
-          "h": "21:30",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            1,
-            5
-          ]
-        },
-        {
-          "h": "21:30",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            2,
-            4,
-            6
-          ]
-        }
-      ],
-      "reelBaja": true
-    },
     "feed-fb/config.json": {
       "t": "2026-12-02T20:02:31.154Z",
       "med": 4,
@@ -578,20 +510,98 @@
       ],
       "reelBaja": false,
       "src": "csv"
+    },
+    "feed-ig/config.json": {
+      "t": "2026-12-09T21:02:33.776Z",
+      "med": 37.5,
+      "franjas": [
+        {
+          "h": "13:00",
+          "n": 1,
+          "f": "reel",
+          "d": [
+            3
+          ]
+        },
+        {
+          "h": "13:00",
+          "n": 1,
+          "f": "reel",
+          "d": [
+            4,
+            5
+          ]
+        },
+        {
+          "h": "19:00",
+          "n": 1,
+          "f": "feed",
+          "d": [
+            2,
+            4
+          ]
+        },
+        {
+          "h": "11:00",
+          "n": 1,
+          "f": "reel",
+          "d": [
+            6
+          ]
+        },
+        {
+          "h": "18:00",
+          "n": 1,
+          "f": "reel",
+          "d": [
+            1,
+            5
+          ]
+        },
+        {
+          "h": "21:30",
+          "n": 1,
+          "f": "reel",
+          "d": [
+            1,
+            5
+          ]
+        },
+        {
+          "h": "21:30",
+          "n": 1,
+          "f": "reel",
+          "d": [
+            2,
+            4,
+            6
+          ]
+        }
+      ],
+      "reelBaja": false,
+      "src": "motor"
     }
   },
   "autoPausa": {},
-  "autoOptimizacionUltimoChequeo": "2026-12-02T20:02:31.154Z",
+  "autoOptimizacionUltimoChequeo": "2026-12-09T21:02:33.776Z",
   "autoOptimizacionUltimoResultado": [
     {
       "red": "Instagram Feed/Reels",
-      "estado": "en-observacion",
-      "detalle": "Último ajuste hace 7 días: espero 14 para medir el efecto (si los Reels siguen cayendo, puedo bajar otro paso a los 7)."
+      "estado": "ajustado",
+      "detalle": "Moví una franja 19:00 del día 2 al 6 según medianas normalizadas (63%; muestras 16/21).",
+      "anterior": [
+        2,
+        4
+      ],
+      "nueva": [
+        4,
+        6
+      ]
     },
     {
       "red": "Facebook Feed/Reels",
-      "estado": "ajustado",
-      "detalle": "Formato de la franja 17:00: reel → feed; diferencia mediana de al menos 40% con 44 videos y 60 fotos."
+      "estado": "en-observacion",
+      "detalle": "Último ajuste hace 7 días: espero 14 para medir el efecto."
     },
     {
       "red": "Historias",
@@ -599,7 +609,7 @@
       "detalle": "La muestra no justifica un cambio seguro en horarios, formato o cantidad."
     }
   ],
-  "autoOptimizacionUltimoAjuste": "2026-12-02T20:02:31.154Z",
+  "autoOptimizacionUltimoAjuste": "2026-12-09T21:02:33.776Z",
   "stPrueba": {
     "dia": "2026-12-09",
     "h": "",
@@ -646,7 +656,7 @@
   "fbFuente": {
     "fuente": "csv",
     "n": 104,
-    "revisado": "2026-12-02T20:02:31.154Z"
+    "revisado": "2026-12-09T21:02:33.776Z"
   },
-  "stVueltas": 1
+  "stVueltas": 2
 }

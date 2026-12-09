@@ -1,6 +1,2027 @@
 {
   "cambios": [
     {
+      "fecha": "2026-12-09T21:02:33.797Z",
+      "ruta": "feed-ig/config.json",
+      "detalle": "Moví una franja 19:00 del día 2 al 6 según medianas normalizadas (63%; muestras 16/21).",
+      "anterior": {
+        "franjas": [
+          {
+            "h": "13:00",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              3
+            ]
+          },
+          {
+            "h": "13:00",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              4,
+              5
+            ]
+          },
+          {
+            "h": "19:00",
+            "n": 1,
+            "f": "feed",
+            "d": [
+              2,
+              4
+            ]
+          },
+          {
+            "h": "11:00",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              6
+            ]
+          },
+          {
+            "h": "18:00",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              1,
+              5
+            ]
+          },
+          {
+            "h": "21:30",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              1,
+              5
+            ]
+          },
+          {
+            "h": "21:30",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "reciclar": false,
+        "pausada": false,
+        "orden": "nuevo",
+        "autoNuevas": true,
+        "autoBase": true,
+        "autoOmitidas": [
+          "rcmvjhi6z4x3wo3s",
+          "rcmvjhhx7if449t0",
+          "rcmvig0f8ann6pgx",
+          "rcmvifznsgp098xg",
+          "rcmvi71n9hhfspk8",
+          "rcmvgwj3gj2a3230",
+          "rcmvgsxia418twkt",
+          "rcmvfdnf1z46k96g",
+          "rcmvci9pceylop46",
+          "rcmvci9ksis1jatx",
+          "rcmvcdczttdxm808",
+          "rcmvcdcuzl013ln0",
+          "rcmvcdcpgzwgwo60",
+          "rcmvcdcjl6wja6hx",
+          "rcmvcdcfi8g1lj0k",
+          "rcmvbcvfrt01zsjb",
+          "rcmvb6hky9qq9ff6",
+          "rcmvb365xu9yk6wt",
+          "rcmvb35y3pklyd9c",
+          "rcmv9rmtxtjcqwi6",
+          "rcmv9n2oavee95vd",
+          "rcmv9n2jdnjt394s",
+          "rcmv9fvoxgd6t2zw",
+          "rcmv8eda0vv3hhhl",
+          "rcmv7ex8d580yz8k",
+          "rcmv6wqadaqyx5vu",
+          "rcmv58yv729hctfj",
+          "rcmv36143fdosign",
+          "rcmv2x2z35zuzmp6",
+          "rcmv2ft88gjwzd2s",
+          "rcmv19l73osu7uks",
+          "rcmv169awfl060gg",
+          "rcmv15hd0xitk11n",
+          "rcmv0yeda3fa6j6z",
+          "rcmv0ye5xx7hjzhk",
+          "rcmv0vtegyc1bdtl",
+          "rcmv0vgkomryb65e",
+          "rcmuzvf2vhr68rer",
+          "rcmuzgczy9it3ekp",
+          "rcmuzgcs1ampp0gu",
+          "rcmuyes5fg0eb6x1",
+          "rcmuyerx6ghl7lge",
+          "rcmuy7plq3kj057s",
+          "rcmuy7pe88r36qcc",
+          "rcmuy7p6n52xx31k",
+          "rcmuy7p0k17bxqdn",
+          "rcmuy7ou332y9d45",
+          "rcmuy733pxpz9y2j",
+          "rcmuy246wcnwfxkw",
+          "rcmuy23qnasellqq",
+          "rcmuwpiaecyhot9q",
+          "rcmuvlkgukjkhbp3",
+          "rcmusbnv3ebt1r6k",
+          "rcmuqwhe55bj2pdl",
+          "rcmuqwh8hyey22nr",
+          "rcmuqwgxhsglcmex",
+          "rcmupugkmve8adaj",
+          "rcmupudno7frb73y",
+          "rcmupihw3ltlkkmw",
+          "rcmuo0aq97f2ezx0",
+          "rcmumz7woqdzqsv9",
+          "rcmumz7p1mq3pouj",
+          "rcmumxkvto6vefxs",
+          "rcmuh1e9kbsbjg5x",
+          "rcmuh1a460rmcun5",
+          "rcmuh12u3jlpd1ui",
+          "rcmugz8fpzwuf9vo",
+          "rcmufxmgi09dzmg2",
+          "rcmue5cosl8rqs6o",
+          "rcmue0bqsshyo7s3",
+          "rcmubcams5gn0s09",
+          "rcmubcagxrtoe07u",
+          "rcmu7dqsq6216qlc",
+          "rcmu7baspw3u542y",
+          "rcmu5l1i8ew5zket",
+          "rcmu5hf82bk8sqnz",
+          "rcmu5hbnhvr2wn56",
+          "rcmu38rxo3yas4bv",
+          "rcmu32j46en5za9r",
+          "rcmu2rr89dfr29y8",
+          "rcmu2rr3nfpamtux",
+          "rcmu2oa3rw138rcj",
+          "rcmtxfktdxemfjh5",
+          "rcmtwx48xxiienzr",
+          "rcmtvqkbcv0n02yt",
+          "rcmtuhpmspae48a9",
+          "rcmtsx7lndeprm9e",
+          "rcmtrl999pknj8za",
+          "rcmtnjj0nttvejkx",
+          "rcmtk5jadiuc33i0",
+          "rcmthjuwpesqte1h",
+          "rcmth5aeqa40x5ey",
+          "rcmtgbd74373prfs",
+          "rcmtelrw3lg8k85q",
+          "rcmtelrqbwidwwwn",
+          "rcmtelrho7zjwspg",
+          "rcmtec2k24y8a1zf",
+          "rcmtd970q8dt2u8w",
+          "rcmta286xb7uyoo4",
+          "rcmt8yv0ggjfakbg",
+          "rcmt8yuur5sz9xpy",
+          "rcmt8ktyl9phiqpg",
+          "rcmt8krg53od8077",
+          "rcmt8km9ijgk10r3",
+          "rcmt3hqeymkaytsb",
+          "rcmt27xorzf4d4w1",
+          "rcmt1l8cfypbyoe7",
+          "rcmt1l7wf2k8f14y",
+          "rcmt1l7lk7fz1zb1",
+          "rcmt1l79rnchm1bb",
+          "rcmt1l71t5zy1t6z",
+          "rcmujbgut4bqvf1m",
+          "rcmujav55iczvcwv",
+          "rcmth3k4rcisyk1u",
+          "rcmwwgkcm6qdlsds"
+        ],
+        "pool": [
+          {
+            "id": "mrcmvjw5vgqq1prmt-ig",
+            "matId": "rcmvjw5vgqq1prmt",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvjw5vgqq1prmt.mp4",
+            "caption": "Juntar las espadas del augurio ya no es cosa de la tele, ahora te las armás vos mismo y encima a $36.990. ⚡ Si querés revivir las tardes viendo a León-O y los muchachos, pasate por Agencia Albor, Carlos Casares. ⚔️ ¿Qué figura era tu favorita de bajarte de la bici para ver la serie?\n#thundercats #figura #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792696881111
+          },
+          {
+            "id": "mrcmvig01i5uxqlqa-ig",
+            "matId": "rcmvig01i5uxqlqa",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvig01i5uxqlqa.mp4",
+            "caption": "El sonido de los motores y el olor a nafta en las rutas de antes no se olvidan más. 🏎️💨 Si te apasiona el Turismo Carretera y querés revivir esa época dorada, cada detalle de estos autos a escala te va a encantar. Pasá por Agencia Albor, Carlos Casares y asegurá tu ejemplar.\n#turismocarretera #traverso #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792610600619
+          },
+          {
+            "id": "mrcmvi6y6jv2e815k-ig",
+            "matId": "rcmvi6y6jv2e815k",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmvi6y6jv2e815k.jpg",
+            "caption": "Empezá a armar tu propia vajilla de diseño con este primer fascículo. ☕ El tazón de porcelana de 450cc ya está disponible para que lo sumes a tus desayunos. Pasá a retirarlo por Agencia Albor, en Carlos Casares. \n\n#tazasvolf #porcelana #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792625365637
+          },
+          {
+            "id": "mrcmvfvlsvkwcj6fc-ig",
+            "matId": "rcmvfvlsvkwcj6fc",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvfvlsvkwcj6fc.mp4",
+            "caption": "¿Querés que tus platos de todos los días salgan con ese sabor bien casero que le gusta a todos en casa? 🥘 Mirá cómo se luce cada pieza de esta colección pensada para simplificar tus almuerzos y cenas sin complicaciones. Escribinos un mensaje para encargar la tuya y pasá a buscarla por Agencia Albor, Carlos Casares. \n#ollasysartenes #cocina #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792452755739
+          },
+          {
+            "id": "cmvlrq0ss-ig",
+            "matId": "rcmvkca9ddre2bbm",
+            "matIds": [
+              "rcmvkca9ddre2bbm",
+              "rcmvi71sfpuj3uka"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmvkca9ddre2bbm.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmvkca9ddre2bbm.jpg",
+              "ig-queue/feed/media/rcmvi71sfpuj3uka.jpg"
+            ],
+            "caption": "Para que los chicos armen sus propias historias y jueguen sin pantallas, esta colección de madera es un golazo 🪵🚜\n\nVienen los personajes y los escenarios para armar paso a paso en familia. \n\nReservala hoy en Agencia Albor, Carlos Casares. Mandanos un mensaje para asegurarla.\n\n#granjazenon #juguetesdemadera #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792722094888
+          },
+          {
+            "id": "mrcmvpmo3uzx0q0bp-ig",
+            "matId": "rcmvpmo3uzx0q0bp",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvpmo3uzx0q0bp.mp4",
+            "caption": "Para las que disfrutan de perderse entre páginas y personajes inolvidables, armar esta biblioteca es un viaje de ida. Contanos, ¿cuál es tu novela favorita de la autora? ☕📖 Escribinos por mensaje y reservá tus ejemplares en Agencia Albor, Carlos Casares.\n#florenciabonelli #lacasaneville #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793041920252
+          },
+          {
+            "id": "mrcmvl9fcivg188e4-ig",
+            "matId": "rcmvl9fcivg188e4",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvl9fcivg188e4.mp4",
+            "caption": "Renová las hornallas de tu casa con piezas que combinan diseño antiadherente y máxima durabilidad para cocinar sin que se pegue nada. 🍳 \n\n¿Qué receta estrenarías primero con este set? \n\nPasá por Agencia Albor y reservalo.\n\n#neroessenza #cocina #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792757395559
+          },
+          {
+            "id": "mrcmvl9ewp8zu938d-ig",
+            "matId": "rcmvl9ewp8zu938d",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvl9ewp8zu938d.mp4",
+            "caption": "¿Querés cocinar más rico y sin renegar con las comidas que se pegan? 🍳 Encontrá el secreto para simplificar tus mediodías pasando por Agencia Albor, Carlos Casares.\n\n#ollasysartenes #cocina #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792757376685
+          },
+          {
+            "id": "mrcmvqsm5x4etos0t-ig",
+            "matId": "rcmvqsm5x4etos0t",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmvqsm5x4etos0t.jpg",
+            "caption": "¿Querés que tus domingos de asado tengan el corte perfecto y la técnica justa de los que saben? 🥩🔪 Este set de cubiertos Soklingen con diseño alemán y el fascículo práctico son el equipamiento que le faltaba a tu mesa para lucirte en cada picada o reunión. Reservá tu ejemplar en Agencia Albor y empezá a disfrutar de una tradición bien nuestra. Comentá ASADO y te pasamos toda la info.\n#soklingen #asado #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793112171206
+          },
+          {
+            "id": "mrcmvqw4j9ncuo4l7-ig",
+            "matId": "rcmvqw4j9ncuo4l7",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvqw4j9ncuo4l7.mp4",
+            "caption": "Para cocinar rico todos los días y olvidarte de que la comida se pegue, este set de ollas y sartenes con titanio te cambia la cocina 🍳 Pasá por Agencia Albor para encargar tus piezas.\n#soklingen #ollas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793118266524
+          },
+          {
+            "id": "mrcmvwe03pm947brj-ig",
+            "matId": "rcmvwe03pm947brj",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvwe03pm947brj.mp4",
+            "caption": "Volver a comer en casa como cuando éramos chicos y las ollas duraban toda la vida hoy es posible 🍳🍳 Mirá cómo se luce esta batería en el video y contanos: ¿cuál de todas es la hornalla que más usás?\nReservá la tuya en Agencia Albor\n#bateria #carloscasares #clarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793450498917,
+            "prov": "Clarín"
+          },
+          {
+            "id": "mrcmvwlruqb8nsl0v-ig",
+            "matId": "rcmvwlruqb8nsl0v",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvwlruqb8nsl0v.mp4",
+            "caption": "Los chicos construyen lo que imaginan sin pantallas de por medio. 🧩 Pasá por Agencia Albor y reservá tu set antes de que vuelen.\n#magnetix #juguetes #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793463381661,
+            "prov": "Clarín",
+            "shas": [
+              "4dfc6e23d55a3ca40e6265f8001ba36be1db16a7"
+            ]
+          },
+          {
+            "id": "mrcmvzjh8k3r238ie-ig",
+            "matId": "rcmvzjh8k3r238ie",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvzjh8k3r238ie.mp4",
+            "caption": "¿Te acordás de los moldes pesados que eran un dolor de cabeza para desmoldar? 👵🏼 La repostería cambió posta y llegó la hora de pasar a la silicona premium para tus tortas y budines. \n\nPasá por Agencia Albor, Carlos Casares, y reservá los tuyos. \n#SuperRepostería #moldesdesilicona #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793642063615,
+            "prov": "Clarín",
+            "shas": [
+              "06b592db1e8beaa131dd8ca628e811c87a613c50"
+            ]
+          },
+          {
+            "id": "mrcmw0067ism3yzn9-ig",
+            "matId": "rcmw0067ism3yzn9",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmw0067ism3yzn9.mp4",
+            "caption": "¿Pensando qué regalar para renovar la cocina o armar un buen presente? 🍳 Con las piezas de Cocina fácil y casera vas a quedar de diez. \n\nPasá a verlas por Agencia Albor, Carlos Casares y llevate la tuya. 🎁\n\n#cocinafacilycasera #regalos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793668982668,
+            "prov": "Clarín",
+            "shas": [
+              "bfd1c1ef59919263a4cfdcd1c7a4f8268429a91c"
+            ]
+          },
+          {
+            "id": "mrcmw0m77zomyubui-ig",
+            "matId": "rcmw0m77zomyubui",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmw0m77zomyubui.jpg",
+            "caption": "El poder de los Thundercats vuelve a la estantería con esta figura de Tigro que detalla cada rasgo del guerrero felino. Una pieza clave para quienes crecieron mirando la serie y hoy disfrutan coleccionando su infancia. Encontrala en Agencia Albor, Carlos Casares. \n\nComentá TIGRO y te paso la info por privado.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793707414011,
+            "prov": "La nación",
+            "shas": [
+              "bbb50b9fc98d59ec0d258630b9f6f37136a4f8fd"
+            ]
+          },
+          {
+            "id": "mrcmw5ayjilcqvfnd-ig",
+            "matId": "rcmw5ayjilcqvfnd",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmw5ayjilcqvfnd.mp4",
+            "caption": "Basta de renegar con que se peguen las tortas en el fondo del molde viejo. 🍰\nConseguí los nuevos moldes de silicona premium de Maipú 175, Agencia Albor, Maipú 175 y hacé tus preparaciones sin dramas.\n¿Qué receta vas a estrenar primero? \n\n#superrepostería #moldesdesilicona #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793989427128,
+            "prov": "Clarín",
+            "shas": [
+              "6c7bdfb19b800f6e40495ad960e555cb2fb483a8"
+            ]
+          },
+          {
+            "id": "mrcmw9fkmriqoji2f-ig",
+            "matId": "rcmw9fkmriqoji2f",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmw9fkmriqoji2f.mp4",
+            "caption": "Renová tus utensilios de cocina con estos moldes de silicona súper prácticos que te hacen la vida más fácil. 🧁 Pasá a verlos por Maipú 175, Agencia Albor.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794239047823,
+            "prov": "Clarín",
+            "shas": [
+              "2544b9553bde71d8fb5099117b996624b91195a6"
+            ]
+          },
+          {
+            "id": "mrcmwb24lnrs3g3ge-ig",
+            "matId": "rcmwb24lnrs3g3ge",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwb24lnrs3g3ge.jpg",
+            "caption": "Hacer un budín casero sin renegar para que se desmolde sano y salvo ya dejó de ser un milagro 🍰✨ Con este molde cuadrado de silicona premium de la colección Super Repostería te ahorrás los dolores de cabeza de que se pegue todo. Te esperamos en Maipú 175, Agencia Albor para que te lo lleves. Comentá MOLDE y te guardamos el tuyo.\n#moldesdesilicona #carloscasares #superrepostería\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794337385862,
+            "prov": "Clarin",
+            "shas": [
+              "fde0534be2ab3bdf8633ede1d5a368fbe979f788"
+            ]
+          },
+          {
+            "id": "mrcmwba3w8i3doj45-ig",
+            "matId": "rcmwba3w8i3doj45",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwba3w8i3doj45.mp4",
+            "caption": "Reviví la magia de las tardes de lectura con las figuras oficiales de La Familia Peanuts. 🌼📚\nArrancá la colección con el primer fascículo y la dupla clásica por solo $24.990.\nTe esperamos en Maipú 175, Agencia Albor, Maipú 175 para encargar la tuya antes de que vuelen. 🏃‍♂️💨\n¿Qué personaje te gustaría que sea el próximo en sumarse a tu vitrina? 💬\n#charliebrown #carloscasares #peanuts\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794350799632,
+            "prov": "La Nación",
+            "shas": [
+              "fa24194259e2470c7c979fcf5e74f19ee4b7b338"
+            ]
+          },
+          {
+            "id": "mrcmwc3g3lahafrpk-ig",
+            "matId": "rcmwc3g3lahafrpk",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwc3g3lahafrpk.jpg",
+            "caption": "¿Te acordás de esas tardes de domingo pegados a la tele escuchando el rugido de los motores y sintiendo esa pasión inconfundible del automovilismo nacional? 🏁📻\n\nLos fierros y la velocidad vuelven a estar bien cerca con la llegada de la colección oficial de autos a escala de Turismo Carretera de La Nación. 🏎️✨\n\nEsta propuesta imperdible cuenta con 15 modelos detallados para coleccionar y revivir los hitos que marcaron la historia grande de la categoría en cada época. 🏆\n\nLa primera entrega arranca con toda la gloria: el icónico Chevy 1995 de Juan María Traverso acompañado de su respectivo fascículo coleccionable a un precio de $34.990. 📖🔥\n\nEntre los 15 modelos que forman parte de la obra vas a encontrar joyas inolvidables como el Torino Liebre de Rubén Luis Di Palma, el Ford Falcon del “Gurí” Martínez y la máquina de Marcos Di Palma que se ve en la imagen. 🚗💨\n\nSumá esta pieza única a tu vitrina pasando a buscarla por Maipú 175, Agencia Albor, Carlos Casares. 📍👋\n\nSi querés asegurar tu ejemplar de esta edición quincenal, mandanos un mensaje directo y te contamos cómo reservarlo. 📩💬\n\n#turismocarretera #marcosdipalma #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794400067642,
+            "prov": "La Nación",
+            "shas": [
+              "b0c6385265119fed3410421f949c5a1ccdaca0c4"
+            ]
+          },
+          {
+            "id": "mrcmwcics0dh3xbu3-ig",
+            "matId": "rcmwcics0dh3xbu3",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwcics0dh3xbu3.mp4",
+            "caption": "Para que los chicos aprendan jugando y estimulen su creatividad todos los días. 🎨✏️\nReservá tu ejemplar en Maipú 175, Agencia Albor.\n#preescolar #carloscasares #editorialclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794425174436,
+            "prov": "Clarin",
+            "shas": [
+              "9e9d0f8f2dc10f086459be498fd3b807ffb1eaff"
+            ]
+          },
+          {
+            "id": "mrcmwcicymcarkzuz-ig",
+            "matId": "rcmwcicymcarkzuz",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwcicymcarkzuz.mp4",
+            "caption": "Para sorprender a los chicos con un mimo que los mantenga alejados de las pantallas y estimule su ingenio. Reservá tu ejemplar en Maipú 175, Agencia Albor, Carlos Casares. 🎁🧠\n#juegosdemesa #carloscasares #genios\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794430668711,
+            "prov": "Clarin",
+            "shas": [
+              "f0563fafc638fc57b11e01a5718e8680113b10a8"
+            ]
+          },
+          {
+            "id": "mrcmwclosdvzhb8ry-ig",
+            "matId": "rcmwclosdvzhb8ry",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwclosdvzhb8ry.jpg",
+            "caption": "Seguimos sumando los títulos que tanto esperás para tu biblioteca. 📚 Ya podés encargar tu ejemplar de La casa Neville para continuar la colección de Florencia Bonelli y disfrutar otra gran historia de romance e intriga. Te esperamos en Maipú 175, Agencia Albor.\n\nComentá NEVILLE y te guardamos la entrega.\n\n#florenciabonelli #lacasaneville #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794430699776,
+            "prov": "Clarin",
+            "shas": [
+              "a7f0f68c3b3f59f59b84a4b80e0bca9adfa0d838"
+            ]
+          },
+          {
+            "id": "mrcmwezr7g7je100z-ig",
+            "matId": "rcmwezr7g7je100z",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwezr7g7je100z.mp4",
+            "caption": "¿Te acordás de la emoción con la que esperabas cada nuevo libro de Florencia Bonelli? 📚 Pasá a encargar los tuyos por Agencia Albor, Maipú 175, Agencia Albor y llená tu estantería de clásicos.\n#florenciabonelli #carlosc\nasares #novelas\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796400501173,
+            "prov": "Clarin",
+            "shas": [
+              "c54f7b16ed128d6584da0e3d48bc444286ac756d"
+            ]
+          },
+          {
+            "id": "mrcmwf0q3t2d9n4ay-ig",
+            "matId": "rcmwf0q3t2d9n4ay",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwf0q3t2d9n4ay.mp4",
+            "caption": "¿Te imaginás armar pieza por pieza esta impresionante figura de los Masters of the Universe en tu propia casa? ⚡ Encontrala en Maipú 175, Agencia Albor. ¿Qué personaje de Eternia querés armar primero?\n#princeadam #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794576905237,
+            "prov": "La nación",
+            "shas": [
+              "20abf369159ad6eb4b71efeeff299165b10c850a"
+            ]
+          },
+          {
+            "id": "mrcmwfq9bj2qcprdz-ig",
+            "matId": "rcmwfq9bj2qcprdz",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwfq9bj2qcprdz.mp4",
+            "caption": "Buscás un regalo original que los entrene y divierta un rato largo sin pantallas de por medio? 🧩 🦁 Mirá cómo se arman estos animales en 3D con piezas magnéticas y elegí el favorito para sorprender en su cumple o visita, pasá a buscar el tuyo en Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#magnetix #juguetesdidacticos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794619774760,
+            "prov": "Clarin",
+            "shas": [
+              "866db93037fc4dbc3f97982614c9fedc196f67dd"
+            ]
+          },
+          {
+            "id": "mrcmwl20941lmiwo4-ig",
+            "matId": "rcmwl20941lmiwo4",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwl20941lmiwo4.jpg",
+            "caption": "¿Hacer bizcochuelos perfectos y que no se pegue nada sin renegar con el molde viejo? Con este molde redondo de silicona premium de la entrega Nº3 de Super Repostería te olvidás de andar renegando con el fondo. 🧁 Reservalo hoy mismo y pasá a buscarlo por Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #moldesdesilicona #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794941846836,
+            "prov": "Clarin",
+            "shas": [
+              "855f38f8b851ff449b1d193cd5ddb5c488e2bb23"
+            ]
+          },
+          {
+            "id": "mrcmwmsjcnlpm9o6y-ig",
+            "matId": "rcmwmsjcnlpm9o6y",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwmsjcnlpm9o6y.mp4",
+            "caption": "¿Te acordás del olor a tarta recién horneada en la cocina de casa los domingos al mediodía? 🥧 Con este molde antiadherente para tarteletas volvés a cocinar rico sin renegar con el fondo pegado. Pasá a buscar el tuyo por Maipú 175, Agencia Albor.\n\n#tarteletas #carloscasares #recetasclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795047314879,
+            "prov": "Clarin",
+            "shas": [
+              "d56588c4e9af8a9e4fa837f636dcf241069286df"
+            ]
+          },
+          {
+            "id": "cmwp18t7a-ig",
+            "matId": "rcmwp0kw42bd4rz7",
+            "matIds": [
+              "rcmwp0kw42bd4rz7",
+              "rcmwp0i8ocali286"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwp0kw42bd4rz7.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmwp0kw42bd4rz7.jpg",
+              "ig-queue/feed/media/rcmwp0i8ocali286.jpg"
+            ],
+            "caption": "Tener estacionado el icónico Renault 4S amarillo en miniatura es una tentación difícil de dejar pasar si sos fanático de los fierros clásicos 🚕\n\nCada entrega de la colección Autos Inolvidables Argentinos sorprende por el nivel de detalle en la carrocería.\n\nEncontralo en Maipú 175, Agencia Albor.\n\n#autito #carloscasares #coleccionables\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795182331542
+          },
+          {
+            "id": "mrcmwrzunewbghrtg-ig",
+            "matId": "rcmwrzunewbghrtg",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwrzunewbghrtg.jpg",
+            "caption": "¿Todavía te emociona recordar los partidos interminables en la canchera del barrio? ⚽ Volvé a sentir esa magia sumando a tu repisa la figura de Tsubasa, porque crecer es obligatorio pero fanático se es para siempre. Pasá a buscar la tuya por Maipú 175, Agencia Albor.\n#tsubasa #juguetes #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795368118745,
+            "prov": "Rba",
+            "shas": [
+              "0f8cba547a05d3d52199a17a7402aa075a397a1b"
+            ]
+          },
+          {
+            "id": "mrcmwtpfw5i91k6ss-ig",
+            "matId": "rcmwtpfw5i91k6ss",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwtpfw5i91k6ss.mp4",
+            "caption": "Entender a fondo cómo se planeó el frente oriental en el frente de batalla es clave para los que estudian la historia bélica moderna 📖\nPodes encargar tu ejemplar pasando por Maipú 175, Agencia Albor.\n#robertkirchubel #historia #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795464927771,
+            "prov": "Rba",
+            "shas": [
+              "a852739d6e323c37cd475eeef50664d76678558a"
+            ]
+          },
+          {
+            "id": "mrcmwuv9omzh4pk7a-ig",
+            "matId": "rcmwuv9omzh4pk7a",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwuv9omzh4pk7a.jpg",
+            "caption": "¿Te acordás de esa noche inolvidable donde Boca hizo historia y levantó la copa? 🏆 Toda la emoción de los festejos, el color y los protagonistas quedó plasmada en esta revista premium de edición limitada para hojear mil veces. Te esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#bocajuniors #ole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795632329922,
+            "prov": "Clarín",
+            "shas": [
+              "bf21f08fc0ee8db2a2da47d9377510a198550a9c"
+            ]
+          },
+          {
+            "id": "mrcmwv05q1swqbvdv-ig",
+            "matId": "rcmwv05q1swqbvdv",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwv05q1swqbvdv.jpg",
+            "caption": "¿Buscando el regalo perfecto para ese fanático de los Super Campeones que tiene en la cabeza cada jugada de Oliver y Benji? ⚽ Conseguí la figura coleccionable de Tom Misaki de la colección Oliver y Benji Figuras y sorprendelo en su día. Pasá a buscarla por Maipú 17\n5, Agencia Albor, Carlos Casares. 🎁\n\nComentá REGALO y te paso toda la info.\n\n#tommisaki #coleccionables #carloscasares #oliveriybenji\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795557335117,
+            "prov": "Rba",
+            "shas": [
+              "409322d930c0b6702ab2ee430ca88a89a3bba2d9"
+            ]
+          },
+          {
+            "id": "mrcmwvadjsia7ldj2-ig",
+            "matId": "rcmwvadjsia7ldj2",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwvadjsia7ldj2.mp4",
+            "caption": "Hacerse un mimo a la tarde es más fácil cuando tenés estas magdalenas de avena, coco y dulce de leche esperándote en casa. Pasá a buscarlas por Maipú 175, Agencia Albor 🥥☕\n#carloscasares #avena #dulcedeleche\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794575307875,
+            "prov": "Clarin",
+            "shas": [
+              "2fddadc0c36afdd67fefa91ccea5a55c26e8665b"
+            ]
+          },
+          {
+            "id": "mrcmwvad6ymlh8u5z-ig",
+            "matId": "rcmwvad6ymlh8u5z",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwvad6ymlh8u5z.jpg",
+            "caption": "Para los que disfrutan preparando cosas ricas en casa, tener los utensilios justos hace toda la diferencia en la cocina 🧁\nEste molde para seis muffins de silicona premium es antiadherente y súper práctico para tus recetas de todos los días. \nReservalo hoy en Maipú 175, Agencia Albor.\nComentá MUFFINS y te pasamos toda la info.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#siliconapremium #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795560642362,
+            "prov": "Clarin",
+            "shas": [
+              "587a2053e3b3e17ecc14e9bfc4c5e596484e24b7"
+            ]
+          },
+          {
+            "id": "cmwxr95t2-ig",
+            "matId": "rcmwxmyhdv0mp18w",
+            "matIds": [
+              "rcmwxmyhdv0mp18w",
+              "rcmwxmxjf8ks9q8y",
+              "rcmwxmxr7vnu5xe1"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwxmyhdv0mp18w.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmwxmyhdv0mp18w.jpg",
+              "ig-queue/feed/media/rcmwxmxjf8ks9q8y.jpg",
+              "ig-queue/feed/media/rcmwxmxr7vnu5xe1.jpg"
+            ],
+            "caption": "¿Querés llevar tu música al parque, a una juntada con amigos o simplemente escucharla fuerte mientras cocinas en casa? Con sonido potente, luces LED de colores y batería recargable, este parlante portátil es todo lo que necesitás para musicalizar cualquier momento sin depender de cables 🎶🔋\n\nPasá a buscarlo por Maipú 175, Agencia Albor. Mandanos un mensaje con la palabra RITMO y te guardamos el tuyo 🎸\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#parlanteportatil #sonidopotente #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795709760737
+          },
+          {
+            "id": "mrcmwycl0uusquads-ig",
+            "matId": "rcmwycl0uusquads",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwycl0uusquads.mp4",
+            "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795536882353,
+            "prov": "La Nacion",
+            "shas": [
+              "8defadaa13c4b72e27da1f2da809d9362471817e"
+            ]
+          },
+          {
+            "id": "mrcmwzaujndhj87op-ig",
+            "matId": "rcmwzaujndhj87op",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwzaujndhj87op.jpg",
+            "caption": "Las tardes de taller en casa tienen otra emoción cuando hay que ajustar cada tuerca y dar forma a este clásico de siempre. 🔧\n\nNo te quedes sin tu kit: reservalo mandándonos un mensaje directo y pasá a retirarlo por Maipú 175, Agencia Albor. \n\n#MeccanoMasters #armables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795803327809,
+            "prov": "La Nacion",
+            "medias": [
+              "ig-queue/feed/media/rcmwzaujndhj87op.jpg",
+              "ig-queue/feed/media/rcmwzauqdqtqqqlp.jpg",
+              "ig-queue/feed/media/rcmwzavl0ibte0uf.jpg",
+              "ig-queue/feed/media/rcmwzavqrhtj452u.jpg",
+              "ig-queue/feed/media/rcmwzavvzqxwzipn.jpg"
+            ],
+            "matIds": [
+              "rcmwzaujndhj87op",
+              "rcmwzauqdqtqqqlp",
+              "rcmwzavl0ibte0uf",
+              "rcmwzavqrhtj452u",
+              "rcmwzavvzqxwzipn"
+            ],
+            "shas": [
+              "cdef6e8e16a21c01c55aec169e62440a306fa0d5",
+              "62dcad03c53ad00949de779b66fc9d8b0c76ebd0",
+              "b014870888a57c4eaf2d0218c8536cf21887c8a7",
+              "41049b747fdf47ce1b96191a7d33bdc8617941eb",
+              "3254c866f1b08eff2f128e5966021422065f96e6"
+            ]
+          },
+          {
+            "id": "mrcmx0hrgmrkcowxs-ig",
+            "matId": "rcmx0hrgmrkcowxs",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx0hrgmrkcowxs.mp4",
+            "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795745687907,
+            "prov": "La Nacion",
+            "shas": [
+              "8743a9cc3b0e02b06666153b1c1b2715b5bbed25"
+            ]
+          },
+          {
+            "id": "mrcmx0k3f5ft10bf2-ig",
+            "matId": "rcmx0k3f5ft10bf2",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx0k3f5ft10bf2.mp4",
+            "caption": "¿Buscás una opción distinta para estimular la curiosidad de los chicos en casa? 🦒🔍\n\nDejá tu mensaje y te contamos cómo conseguirlo en Maipú 175, Agencia Albor.\n\n#juguetesinfantiles #carloscasares #Magnetix\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795879217672,
+            "prov": "Clarin",
+            "shas": [
+              "ad88757f43dfd1bd7a90873ece61d0fab4d7263b"
+            ]
+          },
+          {
+            "id": "cmx4rxcrd-ig",
+            "matId": "rcmx4rt3oppu7z84",
+            "matIds": [
+              "rcmx4rt3oppu7z84",
+              "rcmx4ru8jwawdo5n",
+              "rcmx4rtzwp6ts8m9"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmx4rt3oppu7z84.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmx4rt3oppu7z84.jpg",
+              "ig-queue/feed/media/rcmx4ru8jwawdo5n.jpg",
+              "ig-queue/feed/media/rcmx4rtzwp6ts8m9.jpg"
+            ],
+            "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796163751749
+          },
+          {
+            "id": "mrcmx4wlm6gh5h7xz-ig",
+            "matId": "rcmx4wlm6gh5h7xz",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmx4wlm6gh5h7xz.jpg",
+            "caption": "¿Preparando la pastaflora o unas ricas tartas dulces para el finde? 🥧✨ Con la tartera anti adherente de silicona premium de la entrega N°5 de Super Repostería te asegurás que el fondo quede crocante y nada se pegue. \n\nPasá a buscar tu ejemplar por Maipú 175, Agencia Albor, Carlos Casares.\n\nMandanos un mensaje para reservar la tuya.\n\n#soklingen #carloscasares #superreposteria\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796134148702,
+            "prov": "Clarin",
+            "shas": [
+              "6d9d0684455302ddf6d276cc1f7e46ae9ed767b9"
+            ]
+          },
+          {
+            "id": "mrcmx59d9t703zbd4-ig",
+            "matId": "rcmx59d9t703zbd4",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx59d9t703zbd4.mp4",
+            "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796152370222,
+            "prov": "Clarin",
+            "shas": [
+              "5be555997eb7644ac1dd9004fc3eef3190f0b8f3"
+            ]
+          },
+          {
+            "id": "mrcmx6s82fj913y4g-ig",
+            "matId": "rcmx6s82fj913y4g",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx6s82fj913y4g.mp4",
+            "caption": "¿Ya sabés en qué repisa vas a ubicar a Hello Kitty con este tierno disfraz de oso de la colección Hello Kitty and Friends? 🧸✨ Pasá a buscarla por Maipú 175, Agencia Albor.\n#sanrio #carloscasares #figuras\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796255645893,
+            "prov": "Clarin",
+            "shas": [
+              "584357abaa23d0b6f5c44748a79102201cbcde5c"
+            ]
+          },
+          {
+            "id": "mrcmx7s7fvh311778-ig",
+            "matId": "rcmx7s7fvh311778",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmx7s7fvh311778.jpg",
+            "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796316129460,
+            "prov": "Clarin",
+            "shas": [
+              "39d3df1f08eef1edb69e85c6a908736228364de8"
+            ]
+          },
+          {
+            "id": "mrcmx96gkh1g5ui5e-ig",
+            "matId": "rcmx96gkh1g5ui5e",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx96gkh1g5ui5e.mp4",
+            "caption": "¿Quién no se paró frente al espejo a imitar la mirada eléctrica y el estilo único del gran Duque del rock ⚡? Encontrá los mejores fascículos de la colección en Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#davidbowie #carloscasares #musica\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795875276353,
+            "prov": "La Nacion",
+            "shas": [
+              "dfb6833291aab512a864eb08c41bd42e0d6391be"
+            ]
+          },
+          {
+            "id": "mrcmx9alnlhug4roj-ig",
+            "matId": "rcmx9alnlhug4roj",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx9alnlhug4roj.mp4",
+            "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796407493827,
+            "prov": "La Nacion",
+            "shas": [
+              "0f95b12983bdeb61fab44a16c7257543df3666da"
+            ]
+          },
+          {
+            "id": "mrcmx9f0yuuxbk99j-ig",
+            "matId": "rcmx9f0yuuxbk99j",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmx9f0yuuxbk99j.jpg",
+            "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796414936020,
+            "prov": "Silmar",
+            "shas": [
+              "1a82f6b0346ba5e8291450376f6a78a7be4eb984"
+            ]
+          },
+          {
+            "id": "cmxaidk9z-ig",
+            "matId": "rcmxai9vw22sqka2",
+            "matIds": [
+              "rcmxai9vw22sqka2",
+              "rcmxaianaar0dbmf",
+              "rcmxaias08c5hoqo",
+              "rcmxaiavuleygu2y",
+              "rcmxaib0400zjhjy"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
+              "ig-queue/feed/media/rcmxaianaar0dbmf.jpg",
+              "ig-queue/feed/media/rcmxaias08c5hoqo.jpg",
+              "ig-queue/feed/media/rcmxaiavuleygu2y.jpg",
+              "ig-queue/feed/media/rcmxaib0400zjhjy.jpg"
+            ],
+            "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796480922166
+          },
+          {
+            "id": "mrcmxajt9pfm82sw8-ig",
+            "matId": "rcmxajt9pfm82sw8",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmxajt9pfm82sw8.mp4",
+            "caption": "Cada etapa de la vida tiene su propia banda de sonido, sus recuerdos y esas historias que vale la pena revivir una y otra vez. Te esperamos en Maipú 175, Agencia Albor, para elegir juntos el próximo título que se va a sumar a tu biblioteca. 📚☕\n¿Qué temática no puede faltar en tus estantes?\n#libros #nostalgia #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796483401872,
+            "prov": "Clarin",
+            "shas": [
+              "5d14f21f00fde63da3d42c822cfb4d7c5c1b8861"
+            ]
+          },
+          {
+            "id": "mrcmxew3nkvf6g9w2-ig",
+            "matId": "rcmxew3nkvf6g9w2",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmxew3nkvf6g9w2.jpg",
+            "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796745891811,
+            "prov": "Clarin",
+            "shas": [
+              "20180ccdb075d5b3bfdf6cefbddff8db8dca9657"
+            ]
+          },
+          {
+            "id": "cmxf4xxn7-ig",
+            "matId": "rcmxf4r0vhkkp5q2",
+            "matIds": [
+              "rcmxf4r0vhkkp5q2",
+              "rcmxes01r9b84b58",
+              "rcmxf4r6qcmaa1u4",
+              "rcmxf4rct9q53m2o"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmxf4r0vhkkp5q2.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmxf4r0vhkkp5q2.jpg",
+              "ig-queue/feed/media/rcmxes01r9b84b58.jpg",
+              "ig-queue/feed/media/rcmxf4r6qcmaa1u4.jpg",
+              "ig-queue/feed/media/rcmxf4rct9q53m2o.jpg"
+            ],
+            "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796760690087
+          },
+          {
+            "id": "mrcmxf6qx70ruyb0p-ig",
+            "matId": "rcmxf6qx70ruyb0p",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmxf6qx70ruyb0p.mp4",
+            "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796763804618,
+            "prov": "RBa",
+            "shas": [
+              "914d39d380bd71b1f85cf5333b44d6e832c5eb5a"
+            ]
+          },
+          {
+            "id": "mrcmxg8m5dgask5nc-ig",
+            "matId": "rcmxg8m5dgask5nc",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmxg8m5dgask5nc.mp4",
+            "caption": "¿Tenés ganas de revivir la emoción de abrir una carta escrita a mano y sellada con lacre? ✉️ Sentí la intriga de descubrir historias secretas y detalles de época que parecen sacados de otra vida. \n\nGuardá la tuya pasándo por Maipú 175, Agencia Albor. \n\n#cartasantiguas #planeta #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796827730776,
+            "prov": "Clarin",
+            "shas": [
+              "6d877c13286c6a0c257cd662dd06268649b4f5d9"
+            ]
+          }
+        ],
+        "publicadas": [
+          "rcmvig0klfnulc2i",
+          "rcmvl2gs4nrjsef0",
+          "rcmvl2g3jjkky6r1",
+          "rcmvi6xv6sez428q",
+          "rcmvs1sk7afqgvg4",
+          "rcmw0u98qf4qv2l4",
+          "rcmvwdzj83jcceeo",
+          "rcmvwdzj9x7t2hv8",
+          "rcmujsmu82vt76e8",
+          "rcmujsmu2smvhtyg",
+          "rcmujbgv0xqo9upm",
+          "rcmth8ctg5o91185",
+          "rcmth8ctedidn46u",
+          "rcmth7vpg0oze6gl",
+          "rcmth3pb4f9ifij4",
+          "rcmth3pb2muyrdtl",
+          "rcmth3kicu62ycfq",
+          "rcmth3kiba9y4v5d",
+          "rcmth3k4sai3f0yo",
+          "rcmwba3v3x4x90cc",
+          "rcmvcdd41hhbt44q",
+          "rcmvify7ezmygp4k",
+          "rcmvifylpsyhmmbm",
+          "rcmvifyv1f4jeqtk",
+          "rcmvifzartv8ax9n",
+          "rcmvgo0q2mooqf73",
+          "rcmvifxz57qi6da3",
+          "rcmvifxs6ll8kcok",
+          "rcmvifxm87mxdh88",
+          "rcmvifxawbtb8gnw",
+          "rcmvifyzwq66sikh",
+          "rcmvqm1wgtmobmxo",
+          "rcmwm7lib9hk7735",
+          "rcmwdo5aespu9d36",
+          "rcmvs17yshc98yg6",
+          "rcmvph4b9mok297a",
+          "rcmw86hsbj7n8ive",
+          "rcmw2fesseg7i1d1",
+          "rcmvkz37g3wp0bqm",
+          "rcmvjhhrsrwt9zig",
+          "rcmvp3e1oalc1fe5",
+          "rcmwc3dla0legjug",
+          "rcmwcgig6hy2giju",
+          "rcmwatfr3zfx4d4r",
+          "rcmvzbmi68xxlvdo",
+          "rcmvr08nxeykj1h9",
+          "rcmwxr779vnr847i",
+          "rcmwwgkcp42wpzyf",
+          "rcmwpagjdal320um",
+          "rcmwnx3bsxbivj41",
+          "rcmwe2dopzkbcmkv",
+          "rcmvvax283ikddiz",
+          "rcmvk22n2tbhwzkv",
+          "rcmvpmpgcwtrr132",
+          "rcmvp3dmrgv06grk",
+          "rcmvci9b9wxht7er",
+          "rcmvl9eh2gjav6ib",
+          "rcmvv4ugay58g2am",
+          "rcmvjw60jjyli615",
+          "rcmwgiacmp4wlg4k",
+          "rcmwgbb6kcf5epba",
+          "rcmvl9fodfhb7wl7",
+          "rcmwk23qz3myhqof",
+          "rcmw86pwrt30u3di",
+          "rcmw14r34wwjrrzf",
+          "rcmvzjfzmhmra97n",
+          "rcmvqw5xq2695pzc",
+          "rcmw4z6257c7gmcn",
+          "rcmvqqgjigs4t5n3"
+        ],
+        "borradas": [
+          "rcmw0u98qf4qv2l4",
+          "rcmvwdzj83jcceeo",
+          "rcmvwdzj9x7t2hv8",
+          "rcmujsmu82vt76e8",
+          "rcmujsmu2smvhtyg",
+          "rcmujbgv0xqo9upm",
+          "rcmth8ctg5o91185",
+          "rcmth8ctedidn46u",
+          "rcmth7vpg0oze6gl",
+          "rcmth3pb4f9ifij4",
+          "rcmth3pb2muyrdtl",
+          "rcmth3kicu62ycfq",
+          "rcmth3kiba9y4v5d",
+          "rcmth3k4sai3f0yo",
+          "rcmwba3v3x4x90cc",
+          "rcmvify7ezmygp4k",
+          "rcmvifylpsyhmmbm",
+          "rcmvifyv1f4jeqtk",
+          "rcmvifzartv8ax9n",
+          "rcmvgo0q2mooqf73",
+          "rcmvifxz57qi6da3",
+          "rcmvifxs6ll8kcok",
+          "rcmvifxm87mxdh88",
+          "rcmvifxawbtb8gnw",
+          "rcmvifyzwq66sikh",
+          "rcmvl9fodfhb7wl7"
+        ]
+      },
+      "nueva": {
+        "franjas": [
+          {
+            "h": "13:00",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              3
+            ]
+          },
+          {
+            "h": "13:00",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              4,
+              5
+            ]
+          },
+          {
+            "h": "19:00",
+            "n": 1,
+            "f": "feed",
+            "d": [
+              4,
+              6
+            ]
+          },
+          {
+            "h": "11:00",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              6
+            ]
+          },
+          {
+            "h": "18:00",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              1,
+              5
+            ]
+          },
+          {
+            "h": "21:30",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              1,
+              5
+            ]
+          },
+          {
+            "h": "21:30",
+            "n": 1,
+            "f": "reel",
+            "d": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "reciclar": false,
+        "pausada": false,
+        "orden": "nuevo",
+        "autoNuevas": true,
+        "autoBase": true,
+        "autoOmitidas": [
+          "rcmvjhi6z4x3wo3s",
+          "rcmvjhhx7if449t0",
+          "rcmvig0f8ann6pgx",
+          "rcmvifznsgp098xg",
+          "rcmvi71n9hhfspk8",
+          "rcmvgwj3gj2a3230",
+          "rcmvgsxia418twkt",
+          "rcmvfdnf1z46k96g",
+          "rcmvci9pceylop46",
+          "rcmvci9ksis1jatx",
+          "rcmvcdczttdxm808",
+          "rcmvcdcuzl013ln0",
+          "rcmvcdcpgzwgwo60",
+          "rcmvcdcjl6wja6hx",
+          "rcmvcdcfi8g1lj0k",
+          "rcmvbcvfrt01zsjb",
+          "rcmvb6hky9qq9ff6",
+          "rcmvb365xu9yk6wt",
+          "rcmvb35y3pklyd9c",
+          "rcmv9rmtxtjcqwi6",
+          "rcmv9n2oavee95vd",
+          "rcmv9n2jdnjt394s",
+          "rcmv9fvoxgd6t2zw",
+          "rcmv8eda0vv3hhhl",
+          "rcmv7ex8d580yz8k",
+          "rcmv6wqadaqyx5vu",
+          "rcmv58yv729hctfj",
+          "rcmv36143fdosign",
+          "rcmv2x2z35zuzmp6",
+          "rcmv2ft88gjwzd2s",
+          "rcmv19l73osu7uks",
+          "rcmv169awfl060gg",
+          "rcmv15hd0xitk11n",
+          "rcmv0yeda3fa6j6z",
+          "rcmv0ye5xx7hjzhk",
+          "rcmv0vtegyc1bdtl",
+          "rcmv0vgkomryb65e",
+          "rcmuzvf2vhr68rer",
+          "rcmuzgczy9it3ekp",
+          "rcmuzgcs1ampp0gu",
+          "rcmuyes5fg0eb6x1",
+          "rcmuyerx6ghl7lge",
+          "rcmuy7plq3kj057s",
+          "rcmuy7pe88r36qcc",
+          "rcmuy7p6n52xx31k",
+          "rcmuy7p0k17bxqdn",
+          "rcmuy7ou332y9d45",
+          "rcmuy733pxpz9y2j",
+          "rcmuy246wcnwfxkw",
+          "rcmuy23qnasellqq",
+          "rcmuwpiaecyhot9q",
+          "rcmuvlkgukjkhbp3",
+          "rcmusbnv3ebt1r6k",
+          "rcmuqwhe55bj2pdl",
+          "rcmuqwh8hyey22nr",
+          "rcmuqwgxhsglcmex",
+          "rcmupugkmve8adaj",
+          "rcmupudno7frb73y",
+          "rcmupihw3ltlkkmw",
+          "rcmuo0aq97f2ezx0",
+          "rcmumz7woqdzqsv9",
+          "rcmumz7p1mq3pouj",
+          "rcmumxkvto6vefxs",
+          "rcmuh1e9kbsbjg5x",
+          "rcmuh1a460rmcun5",
+          "rcmuh12u3jlpd1ui",
+          "rcmugz8fpzwuf9vo",
+          "rcmufxmgi09dzmg2",
+          "rcmue5cosl8rqs6o",
+          "rcmue0bqsshyo7s3",
+          "rcmubcams5gn0s09",
+          "rcmubcagxrtoe07u",
+          "rcmu7dqsq6216qlc",
+          "rcmu7baspw3u542y",
+          "rcmu5l1i8ew5zket",
+          "rcmu5hf82bk8sqnz",
+          "rcmu5hbnhvr2wn56",
+          "rcmu38rxo3yas4bv",
+          "rcmu32j46en5za9r",
+          "rcmu2rr89dfr29y8",
+          "rcmu2rr3nfpamtux",
+          "rcmu2oa3rw138rcj",
+          "rcmtxfktdxemfjh5",
+          "rcmtwx48xxiienzr",
+          "rcmtvqkbcv0n02yt",
+          "rcmtuhpmspae48a9",
+          "rcmtsx7lndeprm9e",
+          "rcmtrl999pknj8za",
+          "rcmtnjj0nttvejkx",
+          "rcmtk5jadiuc33i0",
+          "rcmthjuwpesqte1h",
+          "rcmth5aeqa40x5ey",
+          "rcmtgbd74373prfs",
+          "rcmtelrw3lg8k85q",
+          "rcmtelrqbwidwwwn",
+          "rcmtelrho7zjwspg",
+          "rcmtec2k24y8a1zf",
+          "rcmtd970q8dt2u8w",
+          "rcmta286xb7uyoo4",
+          "rcmt8yv0ggjfakbg",
+          "rcmt8yuur5sz9xpy",
+          "rcmt8ktyl9phiqpg",
+          "rcmt8krg53od8077",
+          "rcmt8km9ijgk10r3",
+          "rcmt3hqeymkaytsb",
+          "rcmt27xorzf4d4w1",
+          "rcmt1l8cfypbyoe7",
+          "rcmt1l7wf2k8f14y",
+          "rcmt1l7lk7fz1zb1",
+          "rcmt1l79rnchm1bb",
+          "rcmt1l71t5zy1t6z",
+          "rcmujbgut4bqvf1m",
+          "rcmujav55iczvcwv",
+          "rcmth3k4rcisyk1u",
+          "rcmwwgkcm6qdlsds"
+        ],
+        "pool": [
+          {
+            "id": "mrcmvjw5vgqq1prmt-ig",
+            "matId": "rcmvjw5vgqq1prmt",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvjw5vgqq1prmt.mp4",
+            "caption": "Juntar las espadas del augurio ya no es cosa de la tele, ahora te las armás vos mismo y encima a $36.990. ⚡ Si querés revivir las tardes viendo a León-O y los muchachos, pasate por Agencia Albor, Carlos Casares. ⚔️ ¿Qué figura era tu favorita de bajarte de la bici para ver la serie?\n#thundercats #figura #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792696881111
+          },
+          {
+            "id": "mrcmvig01i5uxqlqa-ig",
+            "matId": "rcmvig01i5uxqlqa",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvig01i5uxqlqa.mp4",
+            "caption": "El sonido de los motores y el olor a nafta en las rutas de antes no se olvidan más. 🏎️💨 Si te apasiona el Turismo Carretera y querés revivir esa época dorada, cada detalle de estos autos a escala te va a encantar. Pasá por Agencia Albor, Carlos Casares y asegurá tu ejemplar.\n#turismocarretera #traverso #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792610600619
+          },
+          {
+            "id": "mrcmvi6y6jv2e815k-ig",
+            "matId": "rcmvi6y6jv2e815k",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmvi6y6jv2e815k.jpg",
+            "caption": "Empezá a armar tu propia vajilla de diseño con este primer fascículo. ☕ El tazón de porcelana de 450cc ya está disponible para que lo sumes a tus desayunos. Pasá a retirarlo por Agencia Albor, en Carlos Casares. \n\n#tazasvolf #porcelana #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792625365637
+          },
+          {
+            "id": "mrcmvfvlsvkwcj6fc-ig",
+            "matId": "rcmvfvlsvkwcj6fc",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvfvlsvkwcj6fc.mp4",
+            "caption": "¿Querés que tus platos de todos los días salgan con ese sabor bien casero que le gusta a todos en casa? 🥘 Mirá cómo se luce cada pieza de esta colección pensada para simplificar tus almuerzos y cenas sin complicaciones. Escribinos un mensaje para encargar la tuya y pasá a buscarla por Agencia Albor, Carlos Casares. \n#ollasysartenes #cocina #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792452755739
+          },
+          {
+            "id": "cmvlrq0ss-ig",
+            "matId": "rcmvkca9ddre2bbm",
+            "matIds": [
+              "rcmvkca9ddre2bbm",
+              "rcmvi71sfpuj3uka"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmvkca9ddre2bbm.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmvkca9ddre2bbm.jpg",
+              "ig-queue/feed/media/rcmvi71sfpuj3uka.jpg"
+            ],
+            "caption": "Para que los chicos armen sus propias historias y jueguen sin pantallas, esta colección de madera es un golazo 🪵🚜\n\nVienen los personajes y los escenarios para armar paso a paso en familia. \n\nReservala hoy en Agencia Albor, Carlos Casares. Mandanos un mensaje para asegurarla.\n\n#granjazenon #juguetesdemadera #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792722094888
+          },
+          {
+            "id": "mrcmvpmo3uzx0q0bp-ig",
+            "matId": "rcmvpmo3uzx0q0bp",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvpmo3uzx0q0bp.mp4",
+            "caption": "Para las que disfrutan de perderse entre páginas y personajes inolvidables, armar esta biblioteca es un viaje de ida. Contanos, ¿cuál es tu novela favorita de la autora? ☕📖 Escribinos por mensaje y reservá tus ejemplares en Agencia Albor, Carlos Casares.\n#florenciabonelli #lacasaneville #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793041920252
+          },
+          {
+            "id": "mrcmvl9fcivg188e4-ig",
+            "matId": "rcmvl9fcivg188e4",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvl9fcivg188e4.mp4",
+            "caption": "Renová las hornallas de tu casa con piezas que combinan diseño antiadherente y máxima durabilidad para cocinar sin que se pegue nada. 🍳 \n\n¿Qué receta estrenarías primero con este set? \n\nPasá por Agencia Albor y reservalo.\n\n#neroessenza #cocina #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792757395559
+          },
+          {
+            "id": "mrcmvl9ewp8zu938d-ig",
+            "matId": "rcmvl9ewp8zu938d",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvl9ewp8zu938d.mp4",
+            "caption": "¿Querés cocinar más rico y sin renegar con las comidas que se pegan? 🍳 Encontrá el secreto para simplificar tus mediodías pasando por Agencia Albor, Carlos Casares.\n\n#ollasysartenes #cocina #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1792757376685
+          },
+          {
+            "id": "mrcmvqsm5x4etos0t-ig",
+            "matId": "rcmvqsm5x4etos0t",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmvqsm5x4etos0t.jpg",
+            "caption": "¿Querés que tus domingos de asado tengan el corte perfecto y la técnica justa de los que saben? 🥩🔪 Este set de cubiertos Soklingen con diseño alemán y el fascículo práctico son el equipamiento que le faltaba a tu mesa para lucirte en cada picada o reunión. Reservá tu ejemplar en Agencia Albor y empezá a disfrutar de una tradición bien nuestra. Comentá ASADO y te pasamos toda la info.\n#soklingen #asado #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793112171206
+          },
+          {
+            "id": "mrcmvqw4j9ncuo4l7-ig",
+            "matId": "rcmvqw4j9ncuo4l7",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvqw4j9ncuo4l7.mp4",
+            "caption": "Para cocinar rico todos los días y olvidarte de que la comida se pegue, este set de ollas y sartenes con titanio te cambia la cocina 🍳 Pasá por Agencia Albor para encargar tus piezas.\n#soklingen #ollas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793118266524
+          },
+          {
+            "id": "mrcmvwe03pm947brj-ig",
+            "matId": "rcmvwe03pm947brj",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvwe03pm947brj.mp4",
+            "caption": "Volver a comer en casa como cuando éramos chicos y las ollas duraban toda la vida hoy es posible 🍳🍳 Mirá cómo se luce esta batería en el video y contanos: ¿cuál de todas es la hornalla que más usás?\nReservá la tuya en Agencia Albor\n#bateria #carloscasares #clarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793450498917,
+            "prov": "Clarín"
+          },
+          {
+            "id": "mrcmvwlruqb8nsl0v-ig",
+            "matId": "rcmvwlruqb8nsl0v",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvwlruqb8nsl0v.mp4",
+            "caption": "Los chicos construyen lo que imaginan sin pantallas de por medio. 🧩 Pasá por Agencia Albor y reservá tu set antes de que vuelen.\n#magnetix #juguetes #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793463381661,
+            "prov": "Clarín",
+            "shas": [
+              "4dfc6e23d55a3ca40e6265f8001ba36be1db16a7"
+            ]
+          },
+          {
+            "id": "mrcmvzjh8k3r238ie-ig",
+            "matId": "rcmvzjh8k3r238ie",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmvzjh8k3r238ie.mp4",
+            "caption": "¿Te acordás de los moldes pesados que eran un dolor de cabeza para desmoldar? 👵🏼 La repostería cambió posta y llegó la hora de pasar a la silicona premium para tus tortas y budines. \n\nPasá por Agencia Albor, Carlos Casares, y reservá los tuyos. \n#SuperRepostería #moldesdesilicona #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793642063615,
+            "prov": "Clarín",
+            "shas": [
+              "06b592db1e8beaa131dd8ca628e811c87a613c50"
+            ]
+          },
+          {
+            "id": "mrcmw0067ism3yzn9-ig",
+            "matId": "rcmw0067ism3yzn9",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmw0067ism3yzn9.mp4",
+            "caption": "¿Pensando qué regalar para renovar la cocina o armar un buen presente? 🍳 Con las piezas de Cocina fácil y casera vas a quedar de diez. \n\nPasá a verlas por Agencia Albor, Carlos Casares y llevate la tuya. 🎁\n\n#cocinafacilycasera #regalos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793668982668,
+            "prov": "Clarín",
+            "shas": [
+              "bfd1c1ef59919263a4cfdcd1c7a4f8268429a91c"
+            ]
+          },
+          {
+            "id": "mrcmw0m77zomyubui-ig",
+            "matId": "rcmw0m77zomyubui",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmw0m77zomyubui.jpg",
+            "caption": "El poder de los Thundercats vuelve a la estantería con esta figura de Tigro que detalla cada rasgo del guerrero felino. Una pieza clave para quienes crecieron mirando la serie y hoy disfrutan coleccionando su infancia. Encontrala en Agencia Albor, Carlos Casares. \n\nComentá TIGRO y te paso la info por privado.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793707414011,
+            "prov": "La nación",
+            "shas": [
+              "bbb50b9fc98d59ec0d258630b9f6f37136a4f8fd"
+            ]
+          },
+          {
+            "id": "mrcmw5ayjilcqvfnd-ig",
+            "matId": "rcmw5ayjilcqvfnd",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmw5ayjilcqvfnd.mp4",
+            "caption": "Basta de renegar con que se peguen las tortas en el fondo del molde viejo. 🍰\nConseguí los nuevos moldes de silicona premium de Maipú 175, Agencia Albor, Maipú 175 y hacé tus preparaciones sin dramas.\n¿Qué receta vas a estrenar primero? \n\n#superrepostería #moldesdesilicona #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1793989427128,
+            "prov": "Clarín",
+            "shas": [
+              "6c7bdfb19b800f6e40495ad960e555cb2fb483a8"
+            ]
+          },
+          {
+            "id": "mrcmw9fkmriqoji2f-ig",
+            "matId": "rcmw9fkmriqoji2f",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmw9fkmriqoji2f.mp4",
+            "caption": "Renová tus utensilios de cocina con estos moldes de silicona súper prácticos que te hacen la vida más fácil. 🧁 Pasá a verlos por Maipú 175, Agencia Albor.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794239047823,
+            "prov": "Clarín",
+            "shas": [
+              "2544b9553bde71d8fb5099117b996624b91195a6"
+            ]
+          },
+          {
+            "id": "mrcmwb24lnrs3g3ge-ig",
+            "matId": "rcmwb24lnrs3g3ge",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwb24lnrs3g3ge.jpg",
+            "caption": "Hacer un budín casero sin renegar para que se desmolde sano y salvo ya dejó de ser un milagro 🍰✨ Con este molde cuadrado de silicona premium de la colección Super Repostería te ahorrás los dolores de cabeza de que se pegue todo. Te esperamos en Maipú 175, Agencia Albor para que te lo lleves. Comentá MOLDE y te guardamos el tuyo.\n#moldesdesilicona #carloscasares #superrepostería\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794337385862,
+            "prov": "Clarin",
+            "shas": [
+              "fde0534be2ab3bdf8633ede1d5a368fbe979f788"
+            ]
+          },
+          {
+            "id": "mrcmwba3w8i3doj45-ig",
+            "matId": "rcmwba3w8i3doj45",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwba3w8i3doj45.mp4",
+            "caption": "Reviví la magia de las tardes de lectura con las figuras oficiales de La Familia Peanuts. 🌼📚\nArrancá la colección con el primer fascículo y la dupla clásica por solo $24.990.\nTe esperamos en Maipú 175, Agencia Albor, Maipú 175 para encargar la tuya antes de que vuelen. 🏃‍♂️💨\n¿Qué personaje te gustaría que sea el próximo en sumarse a tu vitrina? 💬\n#charliebrown #carloscasares #peanuts\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794350799632,
+            "prov": "La Nación",
+            "shas": [
+              "fa24194259e2470c7c979fcf5e74f19ee4b7b338"
+            ]
+          },
+          {
+            "id": "mrcmwc3g3lahafrpk-ig",
+            "matId": "rcmwc3g3lahafrpk",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwc3g3lahafrpk.jpg",
+            "caption": "¿Te acordás de esas tardes de domingo pegados a la tele escuchando el rugido de los motores y sintiendo esa pasión inconfundible del automovilismo nacional? 🏁📻\n\nLos fierros y la velocidad vuelven a estar bien cerca con la llegada de la colección oficial de autos a escala de Turismo Carretera de La Nación. 🏎️✨\n\nEsta propuesta imperdible cuenta con 15 modelos detallados para coleccionar y revivir los hitos que marcaron la historia grande de la categoría en cada época. 🏆\n\nLa primera entrega arranca con toda la gloria: el icónico Chevy 1995 de Juan María Traverso acompañado de su respectivo fascículo coleccionable a un precio de $34.990. 📖🔥\n\nEntre los 15 modelos que forman parte de la obra vas a encontrar joyas inolvidables como el Torino Liebre de Rubén Luis Di Palma, el Ford Falcon del “Gurí” Martínez y la máquina de Marcos Di Palma que se ve en la imagen. 🚗💨\n\nSumá esta pieza única a tu vitrina pasando a buscarla por Maipú 175, Agencia Albor, Carlos Casares. 📍👋\n\nSi querés asegurar tu ejemplar de esta edición quincenal, mandanos un mensaje directo y te contamos cómo reservarlo. 📩💬\n\n#turismocarretera #marcosdipalma #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794400067642,
+            "prov": "La Nación",
+            "shas": [
+              "b0c6385265119fed3410421f949c5a1ccdaca0c4"
+            ]
+          },
+          {
+            "id": "mrcmwcics0dh3xbu3-ig",
+            "matId": "rcmwcics0dh3xbu3",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwcics0dh3xbu3.mp4",
+            "caption": "Para que los chicos aprendan jugando y estimulen su creatividad todos los días. 🎨✏️\nReservá tu ejemplar en Maipú 175, Agencia Albor.\n#preescolar #carloscasares #editorialclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794425174436,
+            "prov": "Clarin",
+            "shas": [
+              "9e9d0f8f2dc10f086459be498fd3b807ffb1eaff"
+            ]
+          },
+          {
+            "id": "mrcmwcicymcarkzuz-ig",
+            "matId": "rcmwcicymcarkzuz",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwcicymcarkzuz.mp4",
+            "caption": "Para sorprender a los chicos con un mimo que los mantenga alejados de las pantallas y estimule su ingenio. Reservá tu ejemplar en Maipú 175, Agencia Albor, Carlos Casares. 🎁🧠\n#juegosdemesa #carloscasares #genios\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794430668711,
+            "prov": "Clarin",
+            "shas": [
+              "f0563fafc638fc57b11e01a5718e8680113b10a8"
+            ]
+          },
+          {
+            "id": "mrcmwclosdvzhb8ry-ig",
+            "matId": "rcmwclosdvzhb8ry",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwclosdvzhb8ry.jpg",
+            "caption": "Seguimos sumando los títulos que tanto esperás para tu biblioteca. 📚 Ya podés encargar tu ejemplar de La casa Neville para continuar la colección de Florencia Bonelli y disfrutar otra gran historia de romance e intriga. Te esperamos en Maipú 175, Agencia Albor.\n\nComentá NEVILLE y te guardamos la entrega.\n\n#florenciabonelli #lacasaneville #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794430699776,
+            "prov": "Clarin",
+            "shas": [
+              "a7f0f68c3b3f59f59b84a4b80e0bca9adfa0d838"
+            ]
+          },
+          {
+            "id": "mrcmwezr7g7je100z-ig",
+            "matId": "rcmwezr7g7je100z",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwezr7g7je100z.mp4",
+            "caption": "¿Te acordás de la emoción con la que esperabas cada nuevo libro de Florencia Bonelli? 📚 Pasá a encargar los tuyos por Agencia Albor, Maipú 175, Agencia Albor y llená tu estantería de clásicos.\n#florenciabonelli #carlosc\nasares #novelas\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796400501173,
+            "prov": "Clarin",
+            "shas": [
+              "c54f7b16ed128d6584da0e3d48bc444286ac756d"
+            ]
+          },
+          {
+            "id": "mrcmwf0q3t2d9n4ay-ig",
+            "matId": "rcmwf0q3t2d9n4ay",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwf0q3t2d9n4ay.mp4",
+            "caption": "¿Te imaginás armar pieza por pieza esta impresionante figura de los Masters of the Universe en tu propia casa? ⚡ Encontrala en Maipú 175, Agencia Albor. ¿Qué personaje de Eternia querés armar primero?\n#princeadam #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794576905237,
+            "prov": "La nación",
+            "shas": [
+              "20abf369159ad6eb4b71efeeff299165b10c850a"
+            ]
+          },
+          {
+            "id": "mrcmwfq9bj2qcprdz-ig",
+            "matId": "rcmwfq9bj2qcprdz",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwfq9bj2qcprdz.mp4",
+            "caption": "Buscás un regalo original que los entrene y divierta un rato largo sin pantallas de por medio? 🧩 🦁 Mirá cómo se arman estos animales en 3D con piezas magnéticas y elegí el favorito para sorprender en su cumple o visita, pasá a buscar el tuyo en Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#magnetix #juguetesdidacticos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794619774760,
+            "prov": "Clarin",
+            "shas": [
+              "866db93037fc4dbc3f97982614c9fedc196f67dd"
+            ]
+          },
+          {
+            "id": "mrcmwl20941lmiwo4-ig",
+            "matId": "rcmwl20941lmiwo4",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwl20941lmiwo4.jpg",
+            "caption": "¿Hacer bizcochuelos perfectos y que no se pegue nada sin renegar con el molde viejo? Con este molde redondo de silicona premium de la entrega Nº3 de Super Repostería te olvidás de andar renegando con el fondo. 🧁 Reservalo hoy mismo y pasá a buscarlo por Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #moldesdesilicona #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794941846836,
+            "prov": "Clarin",
+            "shas": [
+              "855f38f8b851ff449b1d193cd5ddb5c488e2bb23"
+            ]
+          },
+          {
+            "id": "mrcmwmsjcnlpm9o6y-ig",
+            "matId": "rcmwmsjcnlpm9o6y",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwmsjcnlpm9o6y.mp4",
+            "caption": "¿Te acordás del olor a tarta recién horneada en la cocina de casa los domingos al mediodía? 🥧 Con este molde antiadherente para tarteletas volvés a cocinar rico sin renegar con el fondo pegado. Pasá a buscar el tuyo por Maipú 175, Agencia Albor.\n\n#tarteletas #carloscasares #recetasclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795047314879,
+            "prov": "Clarin",
+            "shas": [
+              "d56588c4e9af8a9e4fa837f636dcf241069286df"
+            ]
+          },
+          {
+            "id": "cmwp18t7a-ig",
+            "matId": "rcmwp0kw42bd4rz7",
+            "matIds": [
+              "rcmwp0kw42bd4rz7",
+              "rcmwp0i8ocali286"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwp0kw42bd4rz7.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmwp0kw42bd4rz7.jpg",
+              "ig-queue/feed/media/rcmwp0i8ocali286.jpg"
+            ],
+            "caption": "Tener estacionado el icónico Renault 4S amarillo en miniatura es una tentación difícil de dejar pasar si sos fanático de los fierros clásicos 🚕\n\nCada entrega de la colección Autos Inolvidables Argentinos sorprende por el nivel de detalle en la carrocería.\n\nEncontralo en Maipú 175, Agencia Albor.\n\n#autito #carloscasares #coleccionables\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795182331542
+          },
+          {
+            "id": "mrcmwrzunewbghrtg-ig",
+            "matId": "rcmwrzunewbghrtg",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwrzunewbghrtg.jpg",
+            "caption": "¿Todavía te emociona recordar los partidos interminables en la canchera del barrio? ⚽ Volvé a sentir esa magia sumando a tu repisa la figura de Tsubasa, porque crecer es obligatorio pero fanático se es para siempre. Pasá a buscar la tuya por Maipú 175, Agencia Albor.\n#tsubasa #juguetes #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795368118745,
+            "prov": "Rba",
+            "shas": [
+              "0f8cba547a05d3d52199a17a7402aa075a397a1b"
+            ]
+          },
+          {
+            "id": "mrcmwtpfw5i91k6ss-ig",
+            "matId": "rcmwtpfw5i91k6ss",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwtpfw5i91k6ss.mp4",
+            "caption": "Entender a fondo cómo se planeó el frente oriental en el frente de batalla es clave para los que estudian la historia bélica moderna 📖\nPodes encargar tu ejemplar pasando por Maipú 175, Agencia Albor.\n#robertkirchubel #historia #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795464927771,
+            "prov": "Rba",
+            "shas": [
+              "a852739d6e323c37cd475eeef50664d76678558a"
+            ]
+          },
+          {
+            "id": "mrcmwuv9omzh4pk7a-ig",
+            "matId": "rcmwuv9omzh4pk7a",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwuv9omzh4pk7a.jpg",
+            "caption": "¿Te acordás de esa noche inolvidable donde Boca hizo historia y levantó la copa? 🏆 Toda la emoción de los festejos, el color y los protagonistas quedó plasmada en esta revista premium de edición limitada para hojear mil veces. Te esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#bocajuniors #ole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795632329922,
+            "prov": "Clarín",
+            "shas": [
+              "bf21f08fc0ee8db2a2da47d9377510a198550a9c"
+            ]
+          },
+          {
+            "id": "mrcmwv05q1swqbvdv-ig",
+            "matId": "rcmwv05q1swqbvdv",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwv05q1swqbvdv.jpg",
+            "caption": "¿Buscando el regalo perfecto para ese fanático de los Super Campeones que tiene en la cabeza cada jugada de Oliver y Benji? ⚽ Conseguí la figura coleccionable de Tom Misaki de la colección Oliver y Benji Figuras y sorprendelo en su día. Pasá a buscarla por Maipú 17\n5, Agencia Albor, Carlos Casares. 🎁\n\nComentá REGALO y te paso toda la info.\n\n#tommisaki #coleccionables #carloscasares #oliveriybenji\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795557335117,
+            "prov": "Rba",
+            "shas": [
+              "409322d930c0b6702ab2ee430ca88a89a3bba2d9"
+            ]
+          },
+          {
+            "id": "mrcmwvadjsia7ldj2-ig",
+            "matId": "rcmwvadjsia7ldj2",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwvadjsia7ldj2.mp4",
+            "caption": "Hacerse un mimo a la tarde es más fácil cuando tenés estas magdalenas de avena, coco y dulce de leche esperándote en casa. Pasá a buscarlas por Maipú 175, Agencia Albor 🥥☕\n#carloscasares #avena #dulcedeleche\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1794575307875,
+            "prov": "Clarin",
+            "shas": [
+              "2fddadc0c36afdd67fefa91ccea5a55c26e8665b"
+            ]
+          },
+          {
+            "id": "mrcmwvad6ymlh8u5z-ig",
+            "matId": "rcmwvad6ymlh8u5z",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwvad6ymlh8u5z.jpg",
+            "caption": "Para los que disfrutan preparando cosas ricas en casa, tener los utensilios justos hace toda la diferencia en la cocina 🧁\nEste molde para seis muffins de silicona premium es antiadherente y súper práctico para tus recetas de todos los días. \nReservalo hoy en Maipú 175, Agencia Albor.\nComentá MUFFINS y te pasamos toda la info.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#siliconapremium #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795560642362,
+            "prov": "Clarin",
+            "shas": [
+              "587a2053e3b3e17ecc14e9bfc4c5e596484e24b7"
+            ]
+          },
+          {
+            "id": "cmwxr95t2-ig",
+            "matId": "rcmwxmyhdv0mp18w",
+            "matIds": [
+              "rcmwxmyhdv0mp18w",
+              "rcmwxmxjf8ks9q8y",
+              "rcmwxmxr7vnu5xe1"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwxmyhdv0mp18w.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmwxmyhdv0mp18w.jpg",
+              "ig-queue/feed/media/rcmwxmxjf8ks9q8y.jpg",
+              "ig-queue/feed/media/rcmwxmxr7vnu5xe1.jpg"
+            ],
+            "caption": "¿Querés llevar tu música al parque, a una juntada con amigos o simplemente escucharla fuerte mientras cocinas en casa? Con sonido potente, luces LED de colores y batería recargable, este parlante portátil es todo lo que necesitás para musicalizar cualquier momento sin depender de cables 🎶🔋\n\nPasá a buscarlo por Maipú 175, Agencia Albor. Mandanos un mensaje con la palabra RITMO y te guardamos el tuyo 🎸\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#parlanteportatil #sonidopotente #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795709760737
+          },
+          {
+            "id": "mrcmwycl0uusquads-ig",
+            "matId": "rcmwycl0uusquads",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmwycl0uusquads.mp4",
+            "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795536882353,
+            "prov": "La Nacion",
+            "shas": [
+              "8defadaa13c4b72e27da1f2da809d9362471817e"
+            ]
+          },
+          {
+            "id": "mrcmwzaujndhj87op-ig",
+            "matId": "rcmwzaujndhj87op",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmwzaujndhj87op.jpg",
+            "caption": "Las tardes de taller en casa tienen otra emoción cuando hay que ajustar cada tuerca y dar forma a este clásico de siempre. 🔧\n\nNo te quedes sin tu kit: reservalo mandándonos un mensaje directo y pasá a retirarlo por Maipú 175, Agencia Albor. \n\n#MeccanoMasters #armables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795803327809,
+            "prov": "La Nacion",
+            "medias": [
+              "ig-queue/feed/media/rcmwzaujndhj87op.jpg",
+              "ig-queue/feed/media/rcmwzauqdqtqqqlp.jpg",
+              "ig-queue/feed/media/rcmwzavl0ibte0uf.jpg",
+              "ig-queue/feed/media/rcmwzavqrhtj452u.jpg",
+              "ig-queue/feed/media/rcmwzavvzqxwzipn.jpg"
+            ],
+            "matIds": [
+              "rcmwzaujndhj87op",
+              "rcmwzauqdqtqqqlp",
+              "rcmwzavl0ibte0uf",
+              "rcmwzavqrhtj452u",
+              "rcmwzavvzqxwzipn"
+            ],
+            "shas": [
+              "cdef6e8e16a21c01c55aec169e62440a306fa0d5",
+              "62dcad03c53ad00949de779b66fc9d8b0c76ebd0",
+              "b014870888a57c4eaf2d0218c8536cf21887c8a7",
+              "41049b747fdf47ce1b96191a7d33bdc8617941eb",
+              "3254c866f1b08eff2f128e5966021422065f96e6"
+            ]
+          },
+          {
+            "id": "mrcmx0hrgmrkcowxs-ig",
+            "matId": "rcmx0hrgmrkcowxs",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx0hrgmrkcowxs.mp4",
+            "caption": "Desafiar la creatividad armando vehículos con tus propias manos 🔧\nCada entrega trae una moto con piezas metálicas reales y su fascículo 📖\nPasá por Maipú 175, Agencia Albor a buscar el tuyo 📍\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795745687907,
+            "prov": "La Nacion",
+            "shas": [
+              "8743a9cc3b0e02b06666153b1c1b2715b5bbed25"
+            ]
+          },
+          {
+            "id": "mrcmx0k3f5ft10bf2-ig",
+            "matId": "rcmx0k3f5ft10bf2",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx0k3f5ft10bf2.mp4",
+            "caption": "¿Buscás una opción distinta para estimular la curiosidad de los chicos en casa? 🦒🔍\n\nDejá tu mensaje y te contamos cómo conseguirlo en Maipú 175, Agencia Albor.\n\n#juguetesinfantiles #carloscasares #Magnetix\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795879217672,
+            "prov": "Clarin",
+            "shas": [
+              "ad88757f43dfd1bd7a90873ece61d0fab4d7263b"
+            ]
+          },
+          {
+            "id": "cmx4rxcrd-ig",
+            "matId": "rcmx4rt3oppu7z84",
+            "matIds": [
+              "rcmx4rt3oppu7z84",
+              "rcmx4ru8jwawdo5n",
+              "rcmx4rtzwp6ts8m9"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmx4rt3oppu7z84.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmx4rt3oppu7z84.jpg",
+              "ig-queue/feed/media/rcmx4ru8jwawdo5n.jpg",
+              "ig-queue/feed/media/rcmx4rtzwp6ts8m9.jpg"
+            ],
+            "caption": "Esa emoción intacta de gritar campeón con el alma en la garganta y la Copa en lo más alto ⭐⭐⭐. ¿Te acordás dónde estabas ese 18 de diciembre? Reviví cada detalle de la gloria eterna para tenerlo siempre presente en casa. Reservá tu ejemplar en Maipú 175, Agencia Albor, o mandanos un mensaje para asegurarlo. \n\n#seleccionargentina #carloscasares #copamundial\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796163751749
+          },
+          {
+            "id": "mrcmx4wlm6gh5h7xz-ig",
+            "matId": "rcmx4wlm6gh5h7xz",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmx4wlm6gh5h7xz.jpg",
+            "caption": "¿Preparando la pastaflora o unas ricas tartas dulces para el finde? 🥧✨ Con la tartera anti adherente de silicona premium de la entrega N°5 de Super Repostería te asegurás que el fondo quede crocante y nada se pegue. \n\nPasá a buscar tu ejemplar por Maipú 175, Agencia Albor, Carlos Casares.\n\nMandanos un mensaje para reservar la tuya.\n\n#soklingen #carloscasares #superreposteria\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796134148702,
+            "prov": "Clarin",
+            "shas": [
+              "6d9d0684455302ddf6d276cc1f7e46ae9ed767b9"
+            ]
+          },
+          {
+            "id": "mrcmx59d9t703zbd4-ig",
+            "matId": "rcmx59d9t703zbd4",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx59d9t703zbd4.mp4",
+            "caption": "El arte de armar esta torta y desmoldarla sin romper ni una frutilla existe y arranca por acá 😍🍰. Sumá practicidad a tus recetas con la tartera antiadherente de silicona premium.\nTe esperamos en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796152370222,
+            "prov": "Clarin",
+            "shas": [
+              "5be555997eb7644ac1dd9004fc3eef3190f0b8f3"
+            ]
+          },
+          {
+            "id": "mrcmx6s82fj913y4g-ig",
+            "matId": "rcmx6s82fj913y4g",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx6s82fj913y4g.mp4",
+            "caption": "¿Ya sabés en qué repisa vas a ubicar a Hello Kitty con este tierno disfraz de oso de la colección Hello Kitty and Friends? 🧸✨ Pasá a buscarla por Maipú 175, Agencia Albor.\n#sanrio #carloscasares #figuras\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796255645893,
+            "prov": "Clarin",
+            "shas": [
+              "584357abaa23d0b6f5c44748a79102201cbcde5c"
+            ]
+          },
+          {
+            "id": "mrcmx7s7fvh311778-ig",
+            "matId": "rcmx7s7fvh311778",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmx7s7fvh311778.jpg",
+            "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796316129460,
+            "prov": "Clarin",
+            "shas": [
+              "39d3df1f08eef1edb69e85c6a908736228364de8"
+            ]
+          },
+          {
+            "id": "mrcmx96gkh1g5ui5e-ig",
+            "matId": "rcmx96gkh1g5ui5e",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx96gkh1g5ui5e.mp4",
+            "caption": "¿Quién no se paró frente al espejo a imitar la mirada eléctrica y el estilo único del gran Duque del rock ⚡? Encontrá los mejores fascículos de la colección en Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#davidbowie #carloscasares #musica\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1795875276353,
+            "prov": "La Nacion",
+            "shas": [
+              "dfb6833291aab512a864eb08c41bd42e0d6391be"
+            ]
+          },
+          {
+            "id": "mrcmx9alnlhug4roj-ig",
+            "matId": "rcmx9alnlhug4roj",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmx9alnlhug4roj.mp4",
+            "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796407493827,
+            "prov": "La Nacion",
+            "shas": [
+              "0f95b12983bdeb61fab44a16c7257543df3666da"
+            ]
+          },
+          {
+            "id": "mrcmx9f0yuuxbk99j-ig",
+            "matId": "rcmx9f0yuuxbk99j",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmx9f0yuuxbk99j.jpg",
+            "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796414936020,
+            "prov": "Silmar",
+            "shas": [
+              "1a82f6b0346ba5e8291450376f6a78a7be4eb984"
+            ]
+          },
+          {
+            "id": "cmxaidk9z-ig",
+            "matId": "rcmxai9vw22sqka2",
+            "matIds": [
+              "rcmxai9vw22sqka2",
+              "rcmxaianaar0dbmf",
+              "rcmxaias08c5hoqo",
+              "rcmxaiavuleygu2y",
+              "rcmxaib0400zjhjy"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmxai9vw22sqka2.jpg",
+              "ig-queue/feed/media/rcmxaianaar0dbmf.jpg",
+              "ig-queue/feed/media/rcmxaias08c5hoqo.jpg",
+              "ig-queue/feed/media/rcmxaiavuleygu2y.jpg",
+              "ig-queue/feed/media/rcmxaib0400zjhjy.jpg"
+            ],
+            "caption": "Imposible pasar por alto la mirada penetrante y el talento descomunal de una de las figuras más grandes que dio el rock internacional 👨‍🎤. Sumar este material a tu biblioteca musical es un verdadero homenaje a los años dorados de la buena música. Reservá el tuyo antes de que vuele escribiéndonos por WhatsApp o pasando por Maipú 175, Agencia Albor.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #rock #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796480922166
+          },
+          {
+            "id": "mrcmxajt9pfm82sw8-ig",
+            "matId": "rcmxajt9pfm82sw8",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmxajt9pfm82sw8.mp4",
+            "caption": "Cada etapa de la vida tiene su propia banda de sonido, sus recuerdos y esas historias que vale la pena revivir una y otra vez. Te esperamos en Maipú 175, Agencia Albor, para elegir juntos el próximo título que se va a sumar a tu biblioteca. 📚☕\n¿Qué temática no puede faltar en tus estantes?\n#libros #nostalgia #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796483401872,
+            "prov": "Clarin",
+            "shas": [
+              "5d14f21f00fde63da3d42c822cfb4d7c5c1b8861"
+            ]
+          },
+          {
+            "id": "mrcmxew3nkvf6g9w2-ig",
+            "matId": "rcmxew3nkvf6g9w2",
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmxew3nkvf6g9w2.jpg",
+            "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796745891811,
+            "prov": "Clarin",
+            "shas": [
+              "20180ccdb075d5b3bfdf6cefbddff8db8dca9657"
+            ]
+          },
+          {
+            "id": "cmxf4xxn7-ig",
+            "matId": "rcmxf4r0vhkkp5q2",
+            "matIds": [
+              "rcmxf4r0vhkkp5q2",
+              "rcmxes01r9b84b58",
+              "rcmxf4r6qcmaa1u4",
+              "rcmxf4rct9q53m2o"
+            ],
+            "tipo": "image",
+            "fmt": "feed",
+            "media": "ig-queue/feed/media/rcmxf4r0vhkkp5q2.jpg",
+            "medias": [
+              "ig-queue/feed/media/rcmxf4r0vhkkp5q2.jpg",
+              "ig-queue/feed/media/rcmxes01r9b84b58.jpg",
+              "ig-queue/feed/media/rcmxf4r6qcmaa1u4.jpg",
+              "ig-queue/feed/media/rcmxf4rct9q53m2o.jpg"
+            ],
+            "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796760690087
+          },
+          {
+            "id": "mrcmxf6qx70ruyb0p-ig",
+            "matId": "rcmxf6qx70ruyb0p",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmxf6qx70ruyb0p.mp4",
+            "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796763804618,
+            "prov": "RBa",
+            "shas": [
+              "914d39d380bd71b1f85cf5333b44d6e832c5eb5a"
+            ]
+          },
+          {
+            "id": "mrcmxg8m5dgask5nc-ig",
+            "matId": "rcmxg8m5dgask5nc",
+            "tipo": "video",
+            "fmt": "reel",
+            "media": "ig-queue/feed/media/rcmxg8m5dgask5nc.mp4",
+            "caption": "¿Tenés ganas de revivir la emoción de abrir una carta escrita a mano y sellada con lacre? ✉️ Sentí la intriga de descubrir historias secretas y detalles de época que parecen sacados de otra vida. \n\nGuardá la tuya pasándo por Maipú 175, Agencia Albor. \n\n#cartasantiguas #planeta #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+            "ord": 1796827730776,
+            "prov": "Clarin",
+            "shas": [
+              "6d877c13286c6a0c257cd662dd06268649b4f5d9"
+            ]
+          }
+        ],
+        "publicadas": [
+          "rcmvig0klfnulc2i",
+          "rcmvl2gs4nrjsef0",
+          "rcmvl2g3jjkky6r1",
+          "rcmvi6xv6sez428q",
+          "rcmvs1sk7afqgvg4",
+          "rcmw0u98qf4qv2l4",
+          "rcmvwdzj83jcceeo",
+          "rcmvwdzj9x7t2hv8",
+          "rcmujsmu82vt76e8",
+          "rcmujsmu2smvhtyg",
+          "rcmujbgv0xqo9upm",
+          "rcmth8ctg5o91185",
+          "rcmth8ctedidn46u",
+          "rcmth7vpg0oze6gl",
+          "rcmth3pb4f9ifij4",
+          "rcmth3pb2muyrdtl",
+          "rcmth3kicu62ycfq",
+          "rcmth3kiba9y4v5d",
+          "rcmth3k4sai3f0yo",
+          "rcmwba3v3x4x90cc",
+          "rcmvcdd41hhbt44q",
+          "rcmvify7ezmygp4k",
+          "rcmvifylpsyhmmbm",
+          "rcmvifyv1f4jeqtk",
+          "rcmvifzartv8ax9n",
+          "rcmvgo0q2mooqf73",
+          "rcmvifxz57qi6da3",
+          "rcmvifxs6ll8kcok",
+          "rcmvifxm87mxdh88",
+          "rcmvifxawbtb8gnw",
+          "rcmvifyzwq66sikh",
+          "rcmvqm1wgtmobmxo",
+          "rcmwm7lib9hk7735",
+          "rcmwdo5aespu9d36",
+          "rcmvs17yshc98yg6",
+          "rcmvph4b9mok297a",
+          "rcmw86hsbj7n8ive",
+          "rcmw2fesseg7i1d1",
+          "rcmvkz37g3wp0bqm",
+          "rcmvjhhrsrwt9zig",
+          "rcmvp3e1oalc1fe5",
+          "rcmwc3dla0legjug",
+          "rcmwcgig6hy2giju",
+          "rcmwatfr3zfx4d4r",
+          "rcmvzbmi68xxlvdo",
+          "rcmvr08nxeykj1h9",
+          "rcmwxr779vnr847i",
+          "rcmwwgkcp42wpzyf",
+          "rcmwpagjdal320um",
+          "rcmwnx3bsxbivj41",
+          "rcmwe2dopzkbcmkv",
+          "rcmvvax283ikddiz",
+          "rcmvk22n2tbhwzkv",
+          "rcmvpmpgcwtrr132",
+          "rcmvp3dmrgv06grk",
+          "rcmvci9b9wxht7er",
+          "rcmvl9eh2gjav6ib",
+          "rcmvv4ugay58g2am",
+          "rcmvjw60jjyli615",
+          "rcmwgiacmp4wlg4k",
+          "rcmwgbb6kcf5epba",
+          "rcmvl9fodfhb7wl7",
+          "rcmwk23qz3myhqof",
+          "rcmw86pwrt30u3di",
+          "rcmw14r34wwjrrzf",
+          "rcmvzjfzmhmra97n",
+          "rcmvqw5xq2695pzc",
+          "rcmw4z6257c7gmcn",
+          "rcmvqqgjigs4t5n3"
+        ],
+        "borradas": [
+          "rcmw0u98qf4qv2l4",
+          "rcmvwdzj83jcceeo",
+          "rcmvwdzj9x7t2hv8",
+          "rcmujsmu82vt76e8",
+          "rcmujsmu2smvhtyg",
+          "rcmujbgv0xqo9upm",
+          "rcmth8ctg5o91185",
+          "rcmth8ctedidn46u",
+          "rcmth7vpg0oze6gl",
+          "rcmth3pb4f9ifij4",
+          "rcmth3pb2muyrdtl",
+          "rcmth3kicu62ycfq",
+          "rcmth3kiba9y4v5d",
+          "rcmth3k4sai3f0yo",
+          "rcmwba3v3x4x90cc",
+          "rcmvify7ezmygp4k",
+          "rcmvifylpsyhmmbm",
+          "rcmvifyv1f4jeqtk",
+          "rcmvifzartv8ax9n",
+          "rcmvgo0q2mooqf73",
+          "rcmvifxz57qi6da3",
+          "rcmvifxs6ll8kcok",
+          "rcmvifxm87mxdh88",
+          "rcmvifxawbtb8gnw",
+          "rcmvifyzwq66sikh",
+          "rcmvl9fodfhb7wl7"
+        ]
+      }
+    },
+    {
       "fecha": "2026-12-02T20:02:31.202Z",
       "ruta": "feed-fb/config.json",
       "detalle": "Formato de la franja 17:00: reel → feed; diferencia mediana de al menos 40% con 44 videos y 60 fotos.",
