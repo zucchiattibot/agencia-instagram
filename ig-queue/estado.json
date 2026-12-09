@@ -65,7 +65,7 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-09T13:01:45.862Z",
+  "statsEl": "2026-12-09T14:01:44.321Z",
   "stUltima": {
     "cuando": "2026-12-09T12:01:50.985Z",
     "franja": "09:00",
@@ -73,13 +73,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-09T13:01:36.849Z",
+    "cuando": "2026-12-09T14:01:37.489Z",
     "cola": 64,
     "enRepo": 64,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-09 08:00": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -609,7 +611,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-08T21:01:36.004Z",
+    "cuando": "2026-12-09T14:01:37.345Z",
     "n": 1
   },
   "stM": {
