@@ -1635,26 +1635,26 @@
     "18135623815764802": {
       "t": "2026-12-08T11:02:00+0000",
       "tipo": "VIDEO",
-      "a": 107,
+      "a": 110,
       "v": 120
     },
     "17924358297244281": {
       "t": "2026-12-08T12:02:08+0000",
       "tipo": "VIDEO",
-      "a": 92,
-      "v": 100
+      "a": 93,
+      "v": 102
     },
     "18113355620349107": {
       "t": "2026-12-08T20:02:27+0000",
       "tipo": "VIDEO",
-      "a": 33,
-      "v": 44
+      "a": 39,
+      "v": 47
     },
     "18039801842910760": {
       "t": "2026-12-08T23:02:14+0000",
       "tipo": "VIDEO",
-      "a": 0,
-      "v": 0
+      "a": 13,
+      "v": 15
     }
   },
   "seguidores": {
@@ -1724,11 +1724,11 @@
     "follows_count": 669,
     "media_count": 702,
     "id": "28888466970748824",
-    "el": "2026-12-08T23:03:21.363Z"
+    "el": "2026-12-09T00:01:37.062Z"
   },
   "res30": {
     "reach": 1941,
-    "views": 19890,
+    "views": 19930,
     "profile_views": 84,
     "accounts_engaged": 53
   },
@@ -1741,8 +1741,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 4,
+      "views": 13,
       "saved": 0,
       "shares": 0
     },
@@ -1755,7 +1755,7 @@
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 12,
-      "views": 28,
+      "views": 30,
       "saved": 0,
       "shares": 0
     },
@@ -1833,7 +1833,7 @@
       "comments_count": 0,
       "caption": "¿Te acordás de esas comidas de domingo en familia donde el asado o el pollo salía siempre perfectamente cortado? 🍗✨ Ese corte prolijo y sin esfuerzo\n vuelve a tu mesa con los cuchillos y tenedores de alta calidad. Pasá a buscarlos por Maipú 175, Agencia Albor, y equipate como corresponde.\n\nComentá MESA y te cuento cómo reservarlo.\n\n#soklingen #carloscasares #historiasalamesa\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 38,
-      "views": 49,
+      "views": 50,
       "saved": 0,
       "shares": 0
     },
@@ -3281,7 +3281,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-08T23:03:26.632Z",
+  "actualizado": "2026-12-09T00:01:43.816Z",
   "aud": {
     "edad": [
       {
