@@ -1,12 +1,7 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-11-21T03:01:27.235Z",
-  "stFranjas": {
-    "2026-12-08 08:00": "ok",
-    "2026-12-08 09:00": "ok",
-    "2026-12-08 16:30": "ok",
-    "2026-12-08 19:45": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvjo0vz4xbo",
@@ -67,7 +62,7 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-09T02:01:55.539Z",
+  "statsEl": "2026-12-09T03:01:43.419Z",
   "stUltima": {
     "cuando": "2026-12-08T23:02:46.210Z",
     "franja": "19:45",
@@ -75,16 +70,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-09T02:01:45.947Z",
+    "cuando": "2026-12-09T03:01:31.053Z",
     "cola": 64,
     "enRepo": 64,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-08 15:00": "ok",
-      "2026-12-08 19:15": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -181,30 +173,27 @@
       "mrcmxew3nkvf6g9w2-ig": "2026-12-08T18:01:40.807Z",
       "cmxf4xxn7-ig": "2026-12-08T23:03:20.205Z"
     },
-    "usadosDia": {
-      "mrcmxew3nkvf6g9w2-ig": "2026-12-08",
-      "cmxf4xxn7-ig": "2026-12-08"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-08",
+      "dia": "2026-12-09",
       "extras": [
-        "15:00"
+        "22:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:30.",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-08",
-      "h": "",
-      "de": "",
-      "tramo": ""
+      "dia": "2026-12-09",
+      "h": "08:00",
+      "de": "12:30",
+      "tramo": "primera mañana"
     },
     "pruebaRec": [],
-    "pruebaUlt": "2026-11-25",
-    "repruebaUlt": "2026-11-25",
+    "pruebaUlt": "2026-12-09",
+    "repruebaUlt": "2026-12-09",
     "menos": {
       "dia": "2026-11-28",
       "ult": "2026-11-28",
@@ -222,10 +211,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-08 18:00": "ok",
-      "2026-12-08 20:00": "omitida"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -335,23 +321,21 @@
       "mrcmx96gkh1g5ui5e-fb": "2026-12-07T16:01:58.190Z",
       "mrcmxew3nkvf6g9w2-fb": "2026-12-08T21:01:41.791Z"
     },
-    "usadosDia": {
-      "mrcmxew3nkvf6g9w2-fb": "2026-12-08"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-08",
+      "dia": "2026-12-09",
       "extras": [],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 22:00 (noche) en lugar de 12:00.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-08",
-      "h": "22:00",
-      "de": "12:00",
-      "tramo": "noche"
+      "dia": "2026-12-09",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [
       {
@@ -438,12 +422,7 @@
     "mxajsupbmxt": "2026-12-07T00:01:48.646Z",
     "mxajt1qbftd": "2026-12-07T11:01:54.930Z"
   },
-  "stUsadosDia": {
-    "mvig7p62n3p": "2026-12-08",
-    "mvzk7tbtj4y": "2026-12-08",
-    "mx0hs9bkzh0": "2026-12-08",
-    "mvwm6in8xad": "2026-12-08"
-  },
+  "stUsadosDia": {},
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-11-25T19:01:54.718Z",
@@ -610,7 +589,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-02T20:02:31.154Z",
   "stPrueba": {
-    "dia": "2026-12-08",
+    "dia": "2026-12-09",
     "h": "",
     "de": "",
     "tramo": ""
