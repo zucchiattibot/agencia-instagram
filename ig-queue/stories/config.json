@@ -513,6 +513,20 @@
       "tipo": "video",
       "nombre": "rba_argentina-2026-12-08.mp4",
       "origen": "rcmxf6qx70ruyb0p"
+    },
+    {
+      "id": "mxfeqlzthp7",
+      "media": "ig-queue/stories/pool-p/mxfeqlzthp7.jpg",
+      "tipo": "image",
+      "nombre": "coleccionesclarin-2026-12-08.webp",
+      "origen": "rcmxew3nkvf6g9w2"
+    },
+    {
+      "id": "mxfeqr1bmi7",
+      "media": "ig-queue/stories/pool-p/mxfeqr1bmi7.jpg",
+      "tipo": "image",
+      "nombre": "coleccionesclarin-2026-12-08.jpg",
+      "origen": "rcmxes01r9b84b58"
     }
   ],
   "autoNuevas": true,
