@@ -943,6 +943,43 @@
       "shas": [
         "5b09afc5d574581cfb575d2ce198ade4428b875c"
       ]
+    },
+    {
+      "id": "mrcmxi0skfwr03mhy-ig",
+      "matId": "rcmxi0skfwr03mhy",
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmxi0skfwr03mhy.jpg",
+      "caption": "Para los que todavía guardan la aguja como oro y disfrutan escuchar los discos como antes, tenemos una selección imperdible de vinilos de rock nacional, Madonna y David Bowie 🎶\n\nPasá a elegir el tuyo por Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#vinilosderock #davidbowie #madonna #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1796935276860,
+      "prov": "La Nacion",
+      "medias": [
+        "ig-queue/feed/media/rcmxi0skfwr03mhy.jpg",
+        "ig-queue/feed/media/rcmxi0sqhksckfc7.jpg",
+        "ig-queue/feed/media/rcmxi0suy5a25y4p.jpg",
+        "ig-queue/feed/media/rcmxi0t1hnp01k4p.jpg",
+        "ig-queue/feed/media/rcmxi0t6f74tdhtu.jpg",
+        "ig-queue/feed/media/rcmxi0taaihdxt1d.jpg",
+        "ig-queue/feed/media/rcmxi0tedoc585yq.jpg"
+      ],
+      "matIds": [
+        "rcmxi0skfwr03mhy",
+        "rcmxi0sqhksckfc7",
+        "rcmxi0suy5a25y4p",
+        "rcmxi0t1hnp01k4p",
+        "rcmxi0t6f74tdhtu",
+        "rcmxi0taaihdxt1d",
+        "rcmxi0tedoc585yq"
+      ],
+      "shas": [
+        "47630b698196c1091bb2cb03ff2b123d5ca74d2d",
+        "d1425f5bca9cac2257d78a065f8b14ee2988be65",
+        "2a9c761566b5e113c335c6c646f2c8924f12646e",
+        "c106eb4a526fc6b76c1ef63d6dbdb40b802b367d",
+        "ea50526aa1ff9323001e689ee7de2ccaa33d341c",
+        "9046a4a17d9c2f658ec8bafdb1279e2dd1da74d9",
+        "5367466559eeda4daba7a397c341627f6ba59289"
+      ]
     }
   ],
   "publicadas": [
