@@ -1659,26 +1659,26 @@
     "17964263592011767": {
       "t": "2026-12-09T11:01:56+0000",
       "tipo": "VIDEO",
-      "a": 92,
-      "v": 104
+      "a": 99,
+      "v": 113
     },
     "18161518384518597": {
       "t": "2026-12-09T12:01:43+0000",
       "tipo": "IMAGE",
-      "a": 86,
-      "v": 101
+      "a": 91,
+      "v": 110
     },
     "18029342903874851": {
       "t": "2026-12-09T21:01:58+0000",
       "tipo": "VIDEO",
-      "a": 44,
-      "v": 50
+      "a": 53,
+      "v": 60
     },
     "18141023470710622": {
       "t": "2026-12-09T23:02:02+0000",
       "tipo": "VIDEO",
-      "a": 14,
-      "v": 17
+      "a": 27,
+      "v": 32
     }
   },
   "seguidores": {
@@ -1747,17 +1747,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 669,
-    "media_count": 702,
+    "media_count": 703,
     "id": "28888466970748824",
-    "el": "2026-12-10T00:01:37.975Z"
+    "el": "2026-12-10T01:02:05.260Z"
   },
   "res30": {
     "reach": 1902,
-    "views": 19837,
+    "views": 19873,
     "profile_views": 83,
     "accounts_engaged": 50
   },
   "posts": [
+    {
+      "id": "18106488011406098",
+      "timestamp": "2026-12-10T01:01:57+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgv7Rr0h16X/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "¿Tenés ganas de revivir la emoción de abrir una carta escrita a mano y sellada con lacre? ✉️ Sentí la intriga de descubrir historias secretas y detalles de época que parecen sacados de otra vida. \n\nGuardá la tuya pasándo por Maipú 175, Agencia Albor. \n\n#cartasantiguas #planeta #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18126102107319886",
       "timestamp": "2026-12-08T23:03:15+0000",
@@ -3306,7 +3319,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-10T00:01:43.623Z",
+  "actualizado": "2026-12-10T01:02:12.205Z",
   "aud": {
     "edad": [
       {
@@ -3328,14 +3341,14 @@
           "25-34",
           "F"
         ],
-        "v": 119
+        "v": 118
       },
       {
         "d": [
           "35-44",
           "F"
         ],
-        "v": 264
+        "v": 265
       },
       {
         "d": [
@@ -3460,6 +3473,12 @@
     "ciudades": [
       {
         "d": [
+          "Santiago de Cali, Valle del Cauca"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Merlo, Buenos Aires"
         ],
         "v": 2
@@ -3484,12 +3503,6 @@
       },
       {
         "d": [
-          "Alberti, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "San Luis, San Luis"
         ],
         "v": 2
@@ -3504,7 +3517,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 52
+        "v": 51
       },
       {
         "d": [
@@ -3521,12 +3534,6 @@
       {
         "d": [
           "San Isidro, Catamarca"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Colonia San Bartolomé, Córdoba"
         ],
         "v": 1
       },
@@ -3592,25 +3599,19 @@
       },
       {
         "d": [
-          "González Catán, Buenos Aires"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
           "Panama City, Panamá Province"
         ],
         "v": 2
       },
       {
         "d": [
-          "Talca, Maule Region"
+          "González Catán, Buenos Aires"
         ],
-        "v": 1
+        "v": 2
       },
       {
         "d": [
-          "Tlajomulco de Zúñiga, Jalisco"
+          "López Mateos, State of Mexico"
         ],
         "v": 1
       },
@@ -3622,7 +3623,7 @@
       },
       {
         "d": [
-          "Villa de Mayo, Buenos Aires"
+          "Villa María, Córdoba"
         ],
         "v": 1
       },
@@ -3634,6 +3635,18 @@
       },
       {
         "d": [
+          "Timon, Maranhão"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Aarhus, Central Denmark Region"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Coronel Martínez de Hoz, Buenos Aires"
         ],
         "v": 9
@@ -3642,7 +3655,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1055
+        "v": 1056
       },
       {
         "d": [
@@ -3654,17 +3667,23 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 16
+        "v": 17
+      },
+      {
+        "d": [
+          "Los Toldos, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
-        "v": 3
+        "v": 4
       },
       {
         "d": [
-          "Tucuruí, Pará"
+          "Salliqueló, Buenos Aires"
         ],
         "v": 1
       },
@@ -3691,12 +3710,6 @@
           "Venado Tuerto, Santa Fe"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Santo Tomé, Santa Fe"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -3827,7 +3840,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-09T05:01:42.771Z"
+    "el": "2026-12-10T01:02:10.293Z"
   },
   "dias": {
     "2026-10-11": {
