@@ -1659,26 +1659,26 @@
     "17964263592011767": {
       "t": "2026-12-09T11:01:56+0000",
       "tipo": "VIDEO",
-      "a": 99,
-      "v": 113
+      "a": 106,
+      "v": 121
     },
     "18161518384518597": {
       "t": "2026-12-09T12:01:43+0000",
       "tipo": "IMAGE",
-      "a": 91,
-      "v": 110
+      "a": 99,
+      "v": 118
     },
     "18029342903874851": {
       "t": "2026-12-09T21:01:58+0000",
       "tipo": "VIDEO",
-      "a": 53,
-      "v": 60
+      "a": 64,
+      "v": 75
     },
     "18141023470710622": {
       "t": "2026-12-09T23:02:02+0000",
       "tipo": "VIDEO",
-      "a": 27,
-      "v": 32
+      "a": 42,
+      "v": 49
     }
   },
   "seguidores": {
@@ -1749,11 +1749,11 @@
     "follows_count": 669,
     "media_count": 703,
     "id": "28888466970748824",
-    "el": "2026-12-10T01:02:05.260Z"
+    "el": "2026-12-10T02:01:33.141Z"
   },
   "res30": {
     "reach": 1902,
-    "views": 19873,
+    "views": 19925,
     "profile_views": 83,
     "accounts_engaged": 50
   },
@@ -1766,8 +1766,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Tenés ganas de revivir la emoción de abrir una carta escrita a mano y sellada con lacre? ✉️ Sentí la intriga de descubrir historias secretas y detalles de época que parecen sacados de otra vida. \n\nGuardá la tuya pasándo por Maipú 175, Agencia Albor. \n\n#cartasantiguas #planeta #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 3,
+      "views": 8,
       "saved": 0,
       "shares": 0
     },
@@ -1780,7 +1780,7 @@
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 21,
-      "views": 49,
+      "views": 50,
       "saved": 0,
       "shares": 0
     },
@@ -3319,7 +3319,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-10T01:02:12.205Z",
+  "actualizado": "2026-12-10T02:01:39.798Z",
   "aud": {
     "edad": [
       {
