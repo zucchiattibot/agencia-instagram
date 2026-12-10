@@ -1659,26 +1659,26 @@
     "17964263592011767": {
       "t": "2026-12-09T11:01:56+0000",
       "tipo": "VIDEO",
-      "a": 83,
-      "v": 98
+      "a": 92,
+      "v": 104
     },
     "18161518384518597": {
       "t": "2026-12-09T12:01:43+0000",
       "tipo": "IMAGE",
-      "a": 77,
-      "v": 95
+      "a": 86,
+      "v": 101
     },
     "18029342903874851": {
       "t": "2026-12-09T21:01:58+0000",
       "tipo": "VIDEO",
-      "a": 37,
-      "v": 41
+      "a": 44,
+      "v": 50
     },
     "18141023470710622": {
       "t": "2026-12-09T23:02:02+0000",
       "tipo": "VIDEO",
-      "a": 0,
-      "v": 0
+      "a": 14,
+      "v": 17
     }
   },
   "seguidores": {
@@ -1749,11 +1749,11 @@
     "follows_count": 669,
     "media_count": 702,
     "id": "28888466970748824",
-    "el": "2026-12-09T23:02:44.894Z"
+    "el": "2026-12-10T00:01:37.975Z"
   },
   "res30": {
     "reach": 1902,
-    "views": 19789,
+    "views": 19837,
     "profile_views": 83,
     "accounts_engaged": 50
   },
@@ -1766,7 +1766,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 20,
+      "reach": 21,
       "views": 49,
       "saved": 0,
       "shares": 0
@@ -1844,8 +1844,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Quién no se paró frente al espejo a imitar la mirada eléctrica y el estilo único del gran Duque del rock ⚡? Encontrá los mejores fascículos de la colección en Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#davidbowie #carloscasares #musica\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 25,
-      "views": 33,
+      "reach": 26,
+      "views": 34,
       "saved": 0,
       "shares": 0
     },
@@ -3306,7 +3306,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-09T23:02:50.507Z",
+  "actualizado": "2026-12-10T00:01:43.623Z",
   "aud": {
     "edad": [
       {
