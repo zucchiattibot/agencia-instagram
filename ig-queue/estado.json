@@ -1,12 +1,7 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-11-21T03:01:27.235Z",
-  "stFranjas": {
-    "2026-12-09 07:30": "ok",
-    "2026-12-09 09:00": "ok",
-    "2026-12-09 17:45": "ok",
-    "2026-12-09 19:45": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvjo0vz4xbo",
@@ -67,7 +62,7 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-10T02:01:39.798Z",
+  "statsEl": "2026-12-10T03:01:39.330Z",
   "stUltima": {
     "cuando": "2026-12-09T23:02:43.841Z",
     "franja": "19:45",
@@ -75,16 +70,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-10T02:01:30.416Z",
+    "cuando": "2026-12-10T03:01:30.013Z",
     "cola": 65,
     "enRepo": 65,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-09 08:00": "omitida",
-      "2026-12-09 22:00": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -182,25 +174,23 @@
       "cmxf4xxn7-ig": "2026-12-08T23:03:20.205Z",
       "mrcmxg8m5dgask5nc-ig": "2026-12-10T01:02:03.952Z"
     },
-    "usadosDia": {
-      "mrcmxg8m5dgask5nc-ig": "2026-12-09"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-09",
+      "dia": "2026-12-10",
       "extras": [
-        "22:00"
+        "16:30"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:30.",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-09",
-      "h": "08:00",
-      "de": "12:30",
-      "tramo": "primera mañana"
+      "dia": "2026-12-10",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [],
     "pruebaUlt": "2026-12-09",
@@ -221,9 +211,7 @@
     ]
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-09 12:00": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -334,31 +322,24 @@
       "mrcmxew3nkvf6g9w2-fb": "2026-12-08T21:01:41.791Z",
       "mrcmxg8m5dgask5nc-fb": "2026-12-09T15:02:01.796Z"
     },
-    "usadosDia": {
-      "mrcmxg8m5dgask5nc-fb": "2026-12-09"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-09",
+      "dia": "2026-12-10",
       "extras": [],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 22:30 (noche) en lugar de 12:30.",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-09",
-      "h": "",
-      "de": "",
-      "tramo": ""
+      "dia": "2026-12-10",
+      "h": "22:30",
+      "de": "12:30",
+      "tramo": "noche"
     },
-    "pruebaRec": [
-      {
-        "t": "2026-12-06T23:02:18.145Z",
-        "tramo": "noche temprana"
-      }
-    ],
-    "pruebaUlt": "2026-12-08",
+    "pruebaRec": [],
+    "pruebaUlt": "2026-12-10",
     "menos": {
       "dia": "2026-12-05",
       "ult": "2026-12-05",
@@ -436,12 +417,7 @@
     "mxajsupbmxt": "2026-12-07T00:01:48.646Z",
     "mxajt1qbftd": "2026-12-07T11:01:54.930Z"
   },
-  "stUsadosDia": {
-    "mwezromh0kg": "2026-12-09",
-    "mx5d35m0cjo": "2026-12-09",
-    "mx9amflejyy": "2026-12-09",
-    "mwcieh6nv8x": "2026-12-09"
-  },
+  "stUsadosDia": {},
   "autoBase": {
     "feed-fb/config.json": {
       "t": "2026-12-02T20:02:31.154Z",
@@ -615,7 +591,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-09T21:02:33.776Z",
   "stPrueba": {
-    "dia": "2026-12-09",
+    "dia": "2026-12-10",
     "h": "",
     "de": "",
     "tramo": ""

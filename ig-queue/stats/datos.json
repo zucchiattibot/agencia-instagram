@@ -1659,26 +1659,26 @@
     "17964263592011767": {
       "t": "2026-12-09T11:01:56+0000",
       "tipo": "VIDEO",
-      "a": 106,
-      "v": 121
+      "a": 111,
+      "v": 126
     },
     "18161518384518597": {
       "t": "2026-12-09T12:01:43+0000",
       "tipo": "IMAGE",
-      "a": 99,
-      "v": 118
+      "a": 105,
+      "v": 124
     },
     "18029342903874851": {
       "t": "2026-12-09T21:01:58+0000",
       "tipo": "VIDEO",
-      "a": 64,
-      "v": 75
+      "a": 74,
+      "v": 83
     },
     "18141023470710622": {
       "t": "2026-12-09T23:02:02+0000",
       "tipo": "VIDEO",
-      "a": 42,
-      "v": 49
+      "a": 53,
+      "v": 62
     }
   },
   "seguidores": {
@@ -1741,7 +1741,8 @@
     "2026-12-06": 1406,
     "2026-12-07": 1404,
     "2026-12-08": 1404,
-    "2026-12-09": 1404
+    "2026-12-09": 1404,
+    "2026-12-10": 1404
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -1749,11 +1750,11 @@
     "follows_count": 669,
     "media_count": 703,
     "id": "28888466970748824",
-    "el": "2026-12-10T02:01:33.141Z"
+    "el": "2026-12-10T03:01:32.024Z"
   },
   "res30": {
     "reach": 1902,
-    "views": 19925,
+    "views": 19967,
     "profile_views": 83,
     "accounts_engaged": 50
   },
@@ -1766,8 +1767,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Tenés ganas de revivir la emoción de abrir una carta escrita a mano y sellada con lacre? ✉️ Sentí la intriga de descubrir historias secretas y detalles de época que parecen sacados de otra vida. \n\nGuardá la tuya pasándo por Maipú 175, Agencia Albor. \n\n#cartasantiguas #planeta #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 3,
-      "views": 8,
+      "reach": 8,
+      "views": 12,
       "saved": 0,
       "shares": 0
     },
@@ -3319,7 +3320,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-10T02:01:39.798Z",
+  "actualizado": "2026-12-10T03:01:39.330Z",
   "aud": {
     "edad": [
       {
@@ -4194,6 +4195,10 @@
     "2026-12-08": {
       "a": 158,
       "v": 650
+    },
+    "2026-12-09": {
+      "a": 144,
+      "v": 581
     }
   }
 }
