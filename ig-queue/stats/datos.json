@@ -1671,14 +1671,20 @@
     "18029342903874851": {
       "t": "2026-12-09T21:01:58+0000",
       "tipo": "VIDEO",
-      "a": 94,
-      "v": 104
+      "a": 98,
+      "v": 109
     },
     "18141023470710622": {
       "t": "2026-12-09T23:02:02+0000",
       "tipo": "VIDEO",
-      "a": 73,
-      "v": 79
+      "a": 75,
+      "v": 83
+    },
+    "17980188417178710": {
+      "t": "2026-12-10T14:40:18+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 5
     }
   },
   "seguidores": {
@@ -1750,11 +1756,11 @@
     "follows_count": 669,
     "media_count": 703,
     "id": "28888466970748824",
-    "el": "2026-12-10T14:01:49.728Z"
+    "el": "2026-12-10T15:01:41.488Z"
   },
   "res30": {
     "reach": 1837,
-    "views": 19279,
+    "views": 19288,
     "profile_views": 80,
     "accounts_engaged": 49
   },
@@ -1781,7 +1787,7 @@
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 21,
-      "views": 51,
+      "views": 52,
       "saved": 0,
       "shares": 0
     },
@@ -1794,7 +1800,7 @@
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 22,
-      "views": 49,
+      "views": 50,
       "saved": 0,
       "shares": 0
     },
@@ -3320,7 +3326,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-10T14:01:54.443Z",
+  "actualizado": "2026-12-10T15:01:46.586Z",
   "aud": {
     "edad": [
       {
