@@ -62,7 +62,7 @@
     "mxajsupbmxt",
     "mxajt1qbftd"
   ],
-  "statsEl": "2026-12-10T18:01:41.156Z",
+  "statsEl": "2026-12-10T19:01:38.183Z",
   "stUltima": {
     "cuando": "2026-12-09T23:02:43.841Z",
     "franja": "19:45",
@@ -70,9 +70,9 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-10T18:01:35.202Z",
-    "cola": 65,
-    "enRepo": 65,
+    "cuando": "2026-12-10T19:01:32.587Z",
+    "cola": 66,
+    "enRepo": 66,
     "pendientes": []
   },
   "fdig": {
@@ -190,7 +190,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-10",
@@ -335,7 +335,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 22:30 (noche) en lugar de 12:30.",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 22:30 (noche) en lugar de 12:30.",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-10",
