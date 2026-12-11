@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-11 07:15": "ok"
+    "2026-12-11 07:15": "ok",
+    "2026-12-11 09:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -65,20 +66,23 @@
     "mxajt1qbftd",
     "mxf5ycbxezr",
     "mxhv8la2vmm",
-    "mxfeqr1bmi7"
+    "mxfeqr1bmi7",
+    "mxf5y51df5f"
   ],
-  "statsEl": "2026-12-11T11:01:43.318Z",
+  "statsEl": "2026-12-11T12:01:54.626Z",
   "stUltima": {
-    "cuando": "2026-12-11T10:51:40.253Z",
-    "franja": "07:15",
+    "cuando": "2026-12-11T12:01:46.018Z",
+    "franja": "09:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-11T11:01:34.398Z",
+    "cuando": "2026-12-11T12:01:30.645Z",
     "cola": 75,
     "enRepo": 75,
-    "pendientes": []
+    "pendientes": [
+      "09:00"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -375,7 +379,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxfeqr1bmi7",
+  "stUltimaId": "mxf5y51df5f",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
@@ -437,10 +441,12 @@
     "mxajt1qbftd": "2026-12-07T11:01:54.930Z",
     "mxf5ycbxezr": "2026-12-10T20:58:44.295Z",
     "mxhv8la2vmm": "2026-12-11T00:03:05.387Z",
-    "mxfeqr1bmi7": "2026-12-11T10:51:40.253Z"
+    "mxfeqr1bmi7": "2026-12-11T10:51:40.253Z",
+    "mxf5y51df5f": "2026-12-11T12:01:46.018Z"
   },
   "stUsadosDia": {
-    "mxfeqr1bmi7": "2026-12-11"
+    "mxfeqr1bmi7": "2026-12-11",
+    "mxf5y51df5f": "2026-12-11"
   },
   "autoBase": {
     "feed-fb/config.json": {
