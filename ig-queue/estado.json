@@ -69,7 +69,7 @@
     "mxfeqr1bmi7",
     "mxf5y51df5f"
   ],
-  "statsEl": "2026-12-11T20:02:16.082Z",
+  "statsEl": "2026-12-11T21:01:44.838Z",
   "stUltima": {
     "cuando": "2026-12-11T12:01:46.018Z",
     "franja": "09:00",
@@ -77,9 +77,9 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-11T20:01:32.172Z",
-    "cola": 76,
-    "enRepo": 76,
+    "cuando": "2026-12-11T21:01:37.342Z",
+    "cola": 77,
+    "enRepo": 77,
     "pendientes": []
   },
   "fdig": {
@@ -151,7 +151,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwcics0dh3xbu3-ig": "2026-11-11T20:02:08.987Z",
       "mrcmwcicymcarkzuz-ig": "2026-11-12T17:02:07.409Z",
       "mrcmwf0q3t2d9n4ay-ig": "2026-11-13T16:02:22.500Z",
       "mrcmwclosdvzhb8ry-ig": "2026-11-13T22:01:45.976Z",
@@ -202,7 +201,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-11",
@@ -639,7 +638,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-11T20:01:31.974Z",
+    "cuando": "2026-12-11T21:01:37.292Z",
     "n": 1
   },
   "stM": {

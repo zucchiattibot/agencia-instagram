@@ -1701,20 +1701,20 @@
     "18115363664583100": {
       "t": "2026-12-11T00:02:37+0000",
       "tipo": "VIDEO",
-      "a": 102,
-      "v": 113
+      "a": 104,
+      "v": 116
     },
     "18148052296588916": {
       "t": "2026-12-11T10:51:31+0000",
       "tipo": "IMAGE",
-      "a": 76,
-      "v": 89
+      "a": 79,
+      "v": 92
     },
     "18079326281760601": {
       "t": "2026-12-11T12:01:37+0000",
       "tipo": "IMAGE",
-      "a": 72,
-      "v": 79
+      "a": 74,
+      "v": 81
     }
   },
   "seguidores": {
@@ -1787,13 +1787,13 @@
     "follows_count": 669,
     "media_count": 707,
     "id": "28888466970748824",
-    "el": "2026-12-11T20:02:10.133Z"
+    "el": "2026-12-11T21:01:38.893Z"
   },
   "res30": {
-    "reach": 1845,
-    "views": 19551,
+    "reach": 1915,
+    "views": 19640,
     "profile_views": 75,
-    "accounts_engaged": 50
+    "accounts_engaged": 53
   },
   "posts": [
     {
@@ -1801,11 +1801,11 @@
       "timestamp": "2026-12-11T20:02:00+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dg0iiZRhZS5/",
-      "like_count": 0,
+      "like_count": 4,
       "comments_count": 0,
       "caption": "Volver a ver esa abrazo y sentir otra vez esa locura hermosa que nos hizo gritar a todos 🇦🇷✨ Mirá este momento y reviví cada segundo de la gloria eterna. ¿Cuál fue el partido que más sufriste del Mundial? Reservalo ya por WhatsApp o pasá a buscarlo por Maipú 175, Agencia Albor.\n#lionelmessi #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 68,
+      "views": 122,
       "saved": 0,
       "shares": 0
     },
@@ -1830,8 +1830,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cortar hierbas finitas o preparar la cena sin renegar con las herramientas es posible cuando tenés el elemento justo en la mesada de la cocina 🌿\n\nTe esperamos en Maipú 175, Agencia Albor, para que te lleves esta tijera que no puede faltar en tu casa.\n\nComentá TIJERA y te pasamos toda la info para que la reserves antes de que vuele.\n\n#soklingen #utensillosdecocina #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 20,
-      "views": 37,
+      "reach": 21,
+      "views": 38,
       "saved": 0,
       "shares": 0
     },
@@ -1921,7 +1921,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 53,
+      "reach": 54,
       "views": 85,
       "saved": 0,
       "shares": 0
@@ -3409,7 +3409,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-11T20:02:16.082Z",
+  "actualizado": "2026-12-11T21:01:44.838Z",
   "aud": {
     "edad": [
       {
