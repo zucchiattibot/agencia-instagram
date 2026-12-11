@@ -1683,26 +1683,26 @@
     "17980188417178710": {
       "t": "2026-12-10T14:40:18+0000",
       "tipo": "VIDEO",
-      "a": 63,
-      "v": 74
+      "a": 69,
+      "v": 77
     },
     "17969700441223808": {
       "t": "2026-12-10T20:58:37+0000",
       "tipo": "IMAGE",
-      "a": 40,
-      "v": 48
+      "a": 48,
+      "v": 52
     },
     "17916114966664221": {
       "t": "2026-12-10T20:18:28+0000",
       "tipo": "VIDEO",
-      "a": 47,
-      "v": 54
+      "a": 55,
+      "v": 58
     },
     "18115363664583100": {
       "t": "2026-12-11T00:02:37+0000",
       "tipo": "VIDEO",
-      "a": 24,
-      "v": 30
+      "a": 35,
+      "v": 39
     }
   },
   "seguidores": {
@@ -1766,7 +1766,8 @@
     "2026-12-07": 1404,
     "2026-12-08": 1404,
     "2026-12-09": 1404,
-    "2026-12-10": 1404
+    "2026-12-10": 1404,
+    "2026-12-11": 1404
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -1774,11 +1775,11 @@
     "follows_count": 669,
     "media_count": 706,
     "id": "28888466970748824",
-    "el": "2026-12-11T02:01:43.764Z"
+    "el": "2026-12-11T03:01:33.867Z"
   },
   "res30": {
-    "reach": 1852,
-    "views": 19673,
+    "reach": 1855,
+    "views": 19722,
     "profile_views": 81,
     "accounts_engaged": 50
   },
@@ -1791,8 +1792,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Para los que todavía guardan la aguja como oro y disfrutan escuchar los discos como antes, tenemos una selección imperdible de vinilos de rock nacional, Madonna y David Bowie 🎶\n\nPasá a elegir el tuyo por Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#vinilosderock #davidbowie #madonna #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 18,
-      "views": 50,
+      "reach": 19,
+      "views": 58,
       "saved": 0,
       "shares": 0
     },
@@ -1804,7 +1805,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cortar hierbas finitas o preparar la cena sin renegar con las herramientas es posible cuando tenés el elemento justo en la mesada de la cocina 🌿\n\nTe esperamos en Maipú 175, Agencia Albor, para que te lleves esta tijera que no puede faltar en tu casa.\n\nComentá TIJERA y te pasamos toda la info para que la reserves antes de que vuele.\n\n#soklingen #utensillosdecocina #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 18,
+      "reach": 19,
       "views": 34,
       "saved": 0,
       "shares": 0
@@ -3383,7 +3384,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-11T02:01:50.634Z",
+  "actualizado": "2026-12-11T03:01:39.922Z",
   "aud": {
     "edad": [
       {
@@ -4262,6 +4263,10 @@
     "2026-12-09": {
       "a": 144,
       "v": 581
+    },
+    "2026-12-10": {
+      "a": 132,
+      "v": 494
     }
   }
 }
