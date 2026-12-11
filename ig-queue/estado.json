@@ -69,7 +69,7 @@
     "mxfeqr1bmi7",
     "mxf5y51df5f"
   ],
-  "statsEl": "2026-12-11T13:01:47.557Z",
+  "statsEl": "2026-12-11T14:01:46.785Z",
   "stUltima": {
     "cuando": "2026-12-11T12:01:46.018Z",
     "franja": "09:00",
@@ -77,7 +77,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-11T13:01:39.890Z",
+    "cuando": "2026-12-11T14:01:37.882Z",
     "cola": 75,
     "enRepo": 75,
     "pendientes": []
@@ -633,7 +633,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-10T20:58:31.715Z",
+    "cuando": "2026-12-11T14:01:37.727Z",
     "n": 1
   },
   "stM": {
