@@ -64,7 +64,7 @@
     "mxf5ycbxezr",
     "mxhv8la2vmm"
   ],
-  "statsEl": "2026-12-11T06:01:43.665Z",
+  "statsEl": "2026-12-11T07:01:37.978Z",
   "stUltima": {
     "cuando": "2026-12-11T00:03:05.387Z",
     "franja": "20:30",
@@ -72,7 +72,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-11T06:01:37.801Z",
+    "cuando": "2026-12-11T07:01:31.035Z",
     "cola": 73,
     "enRepo": 73,
     "pendientes": []
