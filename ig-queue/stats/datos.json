@@ -1689,32 +1689,32 @@
     "17969700441223808": {
       "t": "2026-12-10T20:58:37+0000",
       "tipo": "IMAGE",
-      "a": 102,
-      "v": 109
+      "a": 104,
+      "v": 111
     },
     "17916114966664221": {
       "t": "2026-12-10T20:18:28+0000",
       "tipo": "VIDEO",
-      "a": 108,
-      "v": 118
+      "a": 111,
+      "v": 120
     },
     "18115363664583100": {
       "t": "2026-12-11T00:02:37+0000",
       "tipo": "VIDEO",
-      "a": 92,
-      "v": 101
+      "a": 97,
+      "v": 106
     },
     "18148052296588916": {
       "t": "2026-12-11T10:51:31+0000",
       "tipo": "IMAGE",
-      "a": 66,
-      "v": 75
+      "a": 71,
+      "v": 82
     },
     "18079326281760601": {
       "t": "2026-12-11T12:01:37+0000",
       "tipo": "IMAGE",
-      "a": 61,
-      "v": 66
+      "a": 67,
+      "v": 72
     }
   },
   "seguidores": {
@@ -1787,11 +1787,11 @@
     "follows_count": 669,
     "media_count": 706,
     "id": "28888466970748824",
-    "el": "2026-12-11T18:01:41.485Z"
+    "el": "2026-12-11T19:01:39.072Z"
   },
   "res30": {
     "reach": 1845,
-    "views": 19503,
+    "views": 19528,
     "profile_views": 75,
     "accounts_engaged": 50
   },
@@ -3396,7 +3396,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-11T18:01:47.285Z",
+  "actualizado": "2026-12-11T19:01:47.090Z",
   "aud": {
     "edad": [
       {
@@ -3550,12 +3550,6 @@
     "ciudades": [
       {
         "d": [
-          "Santiago de Cali, Valle del Cauca"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Merlo, Buenos Aires"
         ],
         "v": 2
@@ -3594,7 +3588,13 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 51
+        "v": 50
+      },
+      {
+        "d": [
+          "Lincoln, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3610,7 +3610,13 @@
       },
       {
         "d": [
-          "San Isidro, Catamarca"
+          "Ingeniero Budge, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Colonia San Bartolomé, Córdoba"
         ],
         "v": 1
       },
@@ -3640,7 +3646,7 @@
       },
       {
         "d": [
-          "Hinojo, Buenos Aires"
+          "Paraná, Entre Rios"
         ],
         "v": 1
       },
@@ -3664,15 +3670,15 @@
       },
       {
         "d": [
-          "Munro, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Quiroga, Buenos Aires"
         ],
         "v": 3
+      },
+      {
+        "d": [
+          "General La Madrid, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3688,7 +3694,7 @@
       },
       {
         "d": [
-          "López Mateos, State of Mexico"
+          "Talca, Maule Region"
         ],
         "v": 1
       },
@@ -3700,27 +3706,9 @@
       },
       {
         "d": [
-          "Villa María, Córdoba"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "San Miguel de Tucumán, Tucuman"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Timon, Maranhão"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Aarhus, Central Denmark Region"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -3736,6 +3724,12 @@
       },
       {
         "d": [
+          "Ituzaingó, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Batán, Buenos Aires"
         ],
         "v": 2
@@ -3748,7 +3742,7 @@
       },
       {
         "d": [
-          "Los Toldos, Buenos Aires"
+          "Garín, Buenos Aires"
         ],
         "v": 1
       },
@@ -3757,12 +3751,6 @@
           "Santiago, Santiago Metropolitan Region"
         ],
         "v": 4
-      },
-      {
-        "d": [
-          "Salliqueló, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -3778,6 +3766,18 @@
       },
       {
         "d": [
+          "Quimilí, Santiago del Estero"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Santa Fe, Santa Fe"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "San Carlos de Bolívar, Buenos Aires"
         ],
         "v": 9
@@ -3790,13 +3790,13 @@
       },
       {
         "d": [
-          "Chos Malal, Neuquén"
+          "Bragado, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Bragado, Buenos Aires"
+          "Chos Malal, Neuquén"
         ],
         "v": 2
       },
@@ -3917,7 +3917,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-10T22:02:33.431Z"
+    "el": "2026-12-11T19:01:44.473Z"
   },
   "dias": {
     "2026-10-11": {
