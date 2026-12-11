@@ -1683,20 +1683,26 @@
     "17980188417178710": {
       "t": "2026-12-10T14:40:18+0000",
       "tipo": "VIDEO",
-      "a": 50,
-      "v": 54
+      "a": 54,
+      "v": 56
     },
     "17969700441223808": {
       "t": "2026-12-10T20:58:37+0000",
       "tipo": "IMAGE",
-      "a": 16,
-      "v": 20
+      "a": 25,
+      "v": 28
     },
     "17916114966664221": {
       "t": "2026-12-10T20:18:28+0000",
       "tipo": "VIDEO",
-      "a": 24,
-      "v": 26
+      "a": 31,
+      "v": 32
+    },
+    "18115363664583100": {
+      "t": "2026-12-11T00:02:37+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1768,11 +1774,11 @@
     "follows_count": 669,
     "media_count": 706,
     "id": "28888466970748824",
-    "el": "2026-12-10T23:01:37.783Z"
+    "el": "2026-12-11T00:03:11.613Z"
   },
   "res30": {
     "reach": 1852,
-    "views": 19529,
+    "views": 19571,
     "profile_views": 81,
     "accounts_engaged": 50
   },
@@ -1785,8 +1791,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Para los que todavía guardan la aguja como oro y disfrutan escuchar los discos como antes, tenemos una selección imperdible de vinilos de rock nacional, Madonna y David Bowie 🎶\n\nPasá a elegir el tuyo por Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#vinilosderock #davidbowie #madonna #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 10,
-      "views": 24,
+      "reach": 14,
+      "views": 33,
       "saved": 0,
       "shares": 0
     },
@@ -1798,8 +1804,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cortar hierbas finitas o preparar la cena sin renegar con las herramientas es posible cuando tenés el elemento justo en la mesada de la cocina 🌿\n\nTe esperamos en Maipú 175, Agencia Albor, para que te lleves esta tijera que no puede faltar en tu casa.\n\nComentá TIJERA y te pasamos toda la info para que la reserves antes de que vuele.\n\n#soklingen #utensillosdecocina #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 11,
-      "views": 23,
+      "reach": 13,
+      "views": 26,
       "saved": 0,
       "shares": 0
     },
@@ -1812,7 +1818,7 @@
       "comments_count": 0,
       "caption": "¿Te acordás cuando levantabas la espada gritando esa frase que le ganaba a cualquier tarde aburrida en el living de casa? ⚔️\n\nLos héroes y villanos de Eternia que marcaron una época vuelven en\n una edición de lujo para que los sumes a tu repisa o le des una sorpresa única a alguien que creció con ellos. \n\nCada entrega trae una figura oficial impecable acompañada por un fascículo imperdible con fichas técnicas, bocetos originales y toda la historia secreta del universo Eternia para coleccionar. 📖✨\n\nEl recorrido arranca con He-Man y sigue con personajes icónicos como Skeletor, Prince Adam, Orko, Teela, Beast Man y muchos más que ya podés encargar. \n\nSumá un viaje directo a la infancia o armá el mejor regalo de todos pasando a encargar el tuyo por Maipú 175, Agencia Albor. \n\nComentá PODER y te pasamos toda la info para que no te quedes sin el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#mastersoftheuniverse #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 22,
-      "views": 38,
+      "views": 42,
       "saved": 0,
       "shares": 0
     },
@@ -1824,8 +1830,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Tenés ganas de revivir la emoción de abrir una carta escrita a mano y sellada con lacre? ✉️ Sentí la intriga de descubrir historias secretas y detalles de época que parecen sacados de otra vida. \n\nGuardá la tuya pasándo por Maipú 175, Agencia Albor. \n\n#cartasantiguas #planeta #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 21,
-      "views": 27,
+      "reach": 22,
+      "views": 28,
       "saved": 0,
       "shares": 0
     },
@@ -1837,8 +1843,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 24,
-      "views": 58,
+      "reach": 25,
+      "views": 62,
       "saved": 0,
       "shares": 0
     },
@@ -3377,7 +3383,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-10T23:01:46.130Z",
+  "actualizado": "2026-12-11T00:03:19.258Z",
   "aud": {
     "edad": [
       {
