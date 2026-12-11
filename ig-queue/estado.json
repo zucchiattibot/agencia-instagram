@@ -69,7 +69,7 @@
     "mxfeqr1bmi7",
     "mxf5y51df5f"
   ],
-  "statsEl": "2026-12-11T19:01:47.090Z",
+  "statsEl": "2026-12-11T20:02:16.082Z",
   "stUltima": {
     "cuando": "2026-12-11T12:01:46.018Z",
     "franja": "09:00",
@@ -77,13 +77,16 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-11T19:01:36.843Z",
-    "cola": 75,
-    "enRepo": 75,
+    "cuando": "2026-12-11T20:01:32.172Z",
+    "cola": 76,
+    "enRepo": 76,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-11 13:15": "omitida",
+      "2026-12-11 16:00": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -138,11 +141,12 @@
       "mrcmxg8m5dgask5nc-ig",
       "mrcmxhnqivjct8cet-ig",
       "mrcmxhv8p7nhy3p80-ig",
-      "mrcmxi0skfwr03mhy-ig"
+      "mrcmxi0skfwr03mhy-ig",
+      "mrcmxjd5ef39558ei-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-10T22:02:27.743Z",
-      "franja": "19:00",
+      "cuando": "2026-12-11T20:02:08.432Z",
+      "franja": "16:00",
       "ok": 1,
       "fallos": 0
     },
@@ -183,9 +187,12 @@
       "mrcmxg8m5dgask5nc-ig": "2026-12-10T01:02:03.952Z",
       "mrcmxhnqivjct8cet-ig": "2026-12-10T17:01:52.108Z",
       "mrcmxhv8p7nhy3p80-ig": "2026-12-10T20:01:42.224Z",
-      "mrcmxi0skfwr03mhy-ig": "2026-12-10T22:02:27.742Z"
+      "mrcmxi0skfwr03mhy-ig": "2026-12-10T22:02:27.742Z",
+      "mrcmxjd5ef39558ei-ig": "2026-12-11T20:02:08.430Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmxjd5ef39558ei-ig": "2026-12-11"
+    },
     "carga": {
       "nivel": 1,
       "dia": "2026-12-11",
@@ -195,8 +202,8 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
-    "ultimaProv": "La Nacion",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
+    "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-11",
       "h": "",
@@ -219,8 +226,7 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    ]
   },
   "fdfb": {
     "franjas": {},
@@ -346,7 +352,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-11",
@@ -633,7 +639,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-11T19:01:36.606Z",
+    "cuando": "2026-12-11T20:01:31.974Z",
     "n": 1
   },
   "stM": {

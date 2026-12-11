@@ -1689,32 +1689,32 @@
     "17969700441223808": {
       "t": "2026-12-10T20:58:37+0000",
       "tipo": "IMAGE",
-      "a": 104,
-      "v": 111
+      "a": 108,
+      "v": 117
     },
     "17916114966664221": {
       "t": "2026-12-10T20:18:28+0000",
       "tipo": "VIDEO",
-      "a": 111,
-      "v": 120
+      "a": 114,
+      "v": 125
     },
     "18115363664583100": {
       "t": "2026-12-11T00:02:37+0000",
       "tipo": "VIDEO",
-      "a": 97,
-      "v": 106
+      "a": 102,
+      "v": 113
     },
     "18148052296588916": {
       "t": "2026-12-11T10:51:31+0000",
       "tipo": "IMAGE",
-      "a": 71,
-      "v": 82
+      "a": 76,
+      "v": 89
     },
     "18079326281760601": {
       "t": "2026-12-11T12:01:37+0000",
       "tipo": "IMAGE",
-      "a": 67,
-      "v": 72
+      "a": 72,
+      "v": 79
     }
   },
   "seguidores": {
@@ -1785,17 +1785,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 669,
-    "media_count": 706,
+    "media_count": 707,
     "id": "28888466970748824",
-    "el": "2026-12-11T19:01:39.072Z"
+    "el": "2026-12-11T20:02:10.133Z"
   },
   "res30": {
     "reach": 1845,
-    "views": 19528,
+    "views": 19551,
     "profile_views": 75,
     "accounts_engaged": 50
   },
   "posts": [
+    {
+      "id": "17876118990646607",
+      "timestamp": "2026-12-11T20:02:00+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dg0iiZRhZS5/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Volver a ver esa abrazo y sentir otra vez esa locura hermosa que nos hizo gritar a todos 🇦🇷✨ Mirá este momento y reviví cada segundo de la gloria eterna. ¿Cuál fue el partido que más sufriste del Mundial? Reservalo ya por WhatsApp o pasá a buscarlo por Maipú 175, Agencia Albor.\n#lionelmessi #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "17955308328053528",
       "timestamp": "2026-12-10T22:02:22+0000",
@@ -1909,7 +1922,7 @@
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 53,
-      "views": 84,
+      "views": 85,
       "saved": 0,
       "shares": 0
     },
@@ -3396,7 +3409,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-11T19:01:47.090Z",
+  "actualizado": "2026-12-11T20:02:16.082Z",
   "aud": {
     "edad": [
       {
