@@ -4,7 +4,10 @@
   "stFranjas": {
     "2026-12-12 09:00": "ok",
     "2026-12-12 15:45": "ok",
-    "2026-12-12 17:45": "ok"
+    "2026-12-12 17:45": "ok",
+    "2026-12-12 19:30": {
+      "intentos": 1
+    }
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -74,18 +77,20 @@
     "mxg8upq2q6z",
     "mxi4yv4swz4"
   ],
-  "statsEl": "2026-12-12T22:01:39.913Z",
+  "statsEl": "2026-12-12T23:02:15.265Z",
   "stUltima": {
-    "cuando": "2026-12-12T21:01:44.294Z",
-    "franja": "17:45",
-    "ok": 1,
-    "fallos": 0
+    "cuando": "2026-12-12T23:01:44.046Z",
+    "franja": "19:30",
+    "ok": 0,
+    "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-12T22:01:31.921Z",
+    "cuando": "2026-12-12T23:01:38.140Z",
     "cola": 77,
     "enRepo": 77,
-    "pendientes": []
+    "pendientes": [
+      "19:30"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -237,7 +242,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-12 19:15": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -298,11 +305,12 @@
       "mrcmxi0skfwr03mhy-fb",
       "mrcmxhv8p7nhy3p80-fb",
       "mrcmxhnqivjct8cet-fb",
-      "mrcmxjd5ef39558ei-fb"
+      "mrcmxjd5ef39558ei-fb",
+      "mrcmxhv89jt2x7pwa-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-11T23:02:24.753Z",
-      "franja": "19:45",
+      "cuando": "2026-12-12T23:02:09.126Z",
+      "franja": "19:15",
       "ok": 1,
       "fallos": 0
     },
@@ -350,9 +358,12 @@
       "mrcmxi0skfwr03mhy-fb": "2026-12-10T20:58:54.458Z",
       "mrcmxhv8p7nhy3p80-fb": "2026-12-11T00:03:09.604Z",
       "mrcmxhnqivjct8cet-fb": "2026-12-11T02:01:42.359Z",
-      "mrcmxjd5ef39558ei-fb": "2026-12-11T23:02:24.751Z"
+      "mrcmxjd5ef39558ei-fb": "2026-12-11T23:02:24.751Z",
+      "mrcmxhv89jt2x7pwa-fb": "2026-12-12T23:02:09.124Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmxhv89jt2x7pwa-fb": "2026-12-12"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-12",
@@ -686,5 +697,6 @@
     "n": 104,
     "revisado": "2026-12-09T21:02:33.776Z"
   },
-  "stVueltas": 3
+  "stVueltas": 3,
+  "stError": "The media with 18,138,508,318,670,222 cannot be found. (código 24)"
 }
