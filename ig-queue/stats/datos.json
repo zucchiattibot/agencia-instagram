@@ -1707,20 +1707,20 @@
     "18148052296588916": {
       "t": "2026-12-11T10:51:31+0000",
       "tipo": "IMAGE",
-      "a": 104,
-      "v": 117
+      "a": 108,
+      "v": 124
     },
     "18079326281760601": {
       "t": "2026-12-11T12:01:37+0000",
       "tipo": "IMAGE",
-      "a": 93,
-      "v": 101
+      "a": 97,
+      "v": 106
     },
     "17959554543032880": {
       "t": "2026-12-11T23:01:47+0000",
       "tipo": "IMAGE",
-      "a": 44,
-      "v": 50
+      "a": 55,
+      "v": 60
     }
   },
   "seguidores": {
@@ -1785,7 +1785,8 @@
     "2026-12-08": 1404,
     "2026-12-09": 1404,
     "2026-12-10": 1404,
-    "2026-12-11": 1404
+    "2026-12-11": 1404,
+    "2026-12-12": 1404
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -1793,13 +1794,13 @@
     "follows_count": 669,
     "media_count": 708,
     "id": "28888466970748824",
-    "el": "2026-12-12T02:01:28.841Z"
+    "el": "2026-12-12T03:01:36.250Z"
   },
   "res30": {
-    "reach": 2022,
-    "views": 19917,
+    "reach": 2063,
+    "views": 20000,
     "profile_views": 75,
-    "accounts_engaged": 54
+    "accounts_engaged": 55
   },
   "posts": [
     {
@@ -1810,8 +1811,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "El olorcito a pan recién horneado te transporta directo a la mesa familiar de los domingos. 🥖 Pasá a buscar el tuyo por Maipú 175, Agencia Albor. ¿Cuál es tu favorito para arrancar el día?\n#panaderia #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 71,
-      "views": 134,
+      "reach": 125,
+      "views": 146,
       "saved": 0,
       "shares": 0
     },
@@ -1823,7 +1824,7 @@
       "like_count": 4,
       "comments_count": 0,
       "caption": "Volver a ver esa abrazo y sentir otra vez esa locura hermosa que nos hizo gritar a todos 🇦🇷✨ Mirá este momento y reviví cada segundo de la gloria eterna. ¿Cuál fue el partido que más sufriste del Mundial? Reservalo ya por WhatsApp o pasá a buscarlo por Maipú 175, Agencia Albor.\n#lionelmessi #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 126,
+      "reach": 127,
       "views": 142,
       "saved": 0,
       "shares": 0
@@ -3428,7 +3429,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-12T02:01:37.975Z",
+  "actualizado": "2026-12-12T03:01:41.821Z",
   "aud": {
     "edad": [
       {
@@ -4311,6 +4312,10 @@
     "2026-12-10": {
       "a": 132,
       "v": 494
+    },
+    "2026-12-11": {
+      "a": 374,
+      "v": 837
     }
   }
 }
