@@ -1719,14 +1719,20 @@
     "17959554543032880": {
       "t": "2026-12-11T23:01:47+0000",
       "tipo": "IMAGE",
-      "a": 118,
-      "v": 128
+      "a": 121,
+      "v": 129
     },
     "18115777676525254": {
       "t": "2026-12-12T12:01:42+0000",
       "tipo": "IMAGE",
-      "a": 79,
-      "v": 93
+      "a": 85,
+      "v": 96
+    },
+    "17917790469486180": {
+      "t": "2026-12-12T19:01:14+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1800,11 +1806,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-12T18:01:32.065Z"
+    "el": "2026-12-12T19:01:38.594Z"
   },
   "res30": {
     "reach": 2052,
-    "views": 19872,
+    "views": 19885,
     "profile_views": 76,
     "accounts_engaged": 55
   },
@@ -1817,8 +1823,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
-      "reach": 18,
-      "views": 27,
+      "reach": 19,
+      "views": 29,
       "saved": 0,
       "shares": 0
     },
@@ -1830,7 +1836,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "El olorcito a pan recién horneado te transporta directo a la mesa familiar de los domingos. 🥖 Pasá a buscar el tuyo por Maipú 175, Agencia Albor. ¿Cuál es tu favorito para arrancar el día?\n#panaderia #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 138,
+      "reach": 140,
       "views": 167,
       "saved": 0,
       "shares": 0
@@ -1973,7 +1979,7 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "Hacer un regalo que de verdad emocione a alguien fanático de la música y de los buenos clásicos a veces cuesta, pero con este vinilo la vas a embocar seguro 🎁🎸\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#davidbowie #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 55,
+      "reach": 56,
       "views": 70,
       "saved": 1,
       "shares": 1
@@ -3448,7 +3454,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-12T18:01:39.795Z",
+  "actualizado": "2026-12-12T19:01:43.639Z",
   "aud": {
     "edad": [
       {
