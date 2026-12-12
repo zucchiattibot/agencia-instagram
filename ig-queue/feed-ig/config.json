@@ -1058,6 +1058,28 @@
       "shas": [
         "bc3314a30b10327d693a97e18b2fa7b4c84301cc"
       ]
+    },
+    {
+      "id": "mrcmvkz30k7sqkjju-ig",
+      "matId": "rcmvkz30k7sqkjju",
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmvkz30k7sqkjju.jpg",
+      "caption": "¿Buscas una lectura atrapante o necesitás conectar con algo diferente? 🌿✨ Encontrá desde relatos para chicos hasta talleres y guías de bienestar pasando las fotos. Te esperamos en Agencia Albor, Maipú 175, Carlos Casares. Escribinos un mensaje privado para encargar el tuyo.\n\n#flávialinsesilva #lucianumerbellomi #carloscasares #bienestar",
+      "ord": 1792766374815,
+      "prov": "La nación",
+      "medias": [
+        "ig-queue/feed/media/rcmvkz30k7sqkjju.jpg",
+        "ig-queue/feed/media/rcmvkz3deonkqaj8.jpg"
+      ],
+      "matIds": [
+        "rcmvkz30k7sqkjju",
+        "rcmvkz3deonkqaj8"
+      ],
+      "shas": [
+        "d5ac05fc2c11cd86648115875c8bfd30955dfcb1",
+        "8d1673e5d956e37303dd8d17236f3edaaacf7f2e"
+      ]
     }
   ],
   "publicadas": [
