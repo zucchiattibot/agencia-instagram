@@ -1707,20 +1707,20 @@
     "18148052296588916": {
       "t": "2026-12-11T10:51:31+0000",
       "tipo": "IMAGE",
-      "a": 96,
-      "v": 110
+      "a": 100,
+      "v": 114
     },
     "18079326281760601": {
       "t": "2026-12-11T12:01:37+0000",
       "tipo": "IMAGE",
-      "a": 88,
-      "v": 95
+      "a": 91,
+      "v": 99
     },
     "17959554543032880": {
       "t": "2026-12-11T23:01:47+0000",
       "tipo": "IMAGE",
-      "a": 18,
-      "v": 27
+      "a": 34,
+      "v": 39
     }
   },
   "seguidores": {
@@ -1791,17 +1791,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 669,
-    "media_count": 707,
+    "media_count": 708,
     "id": "28888466970748824",
-    "el": "2026-12-12T00:01:30.920Z"
+    "el": "2026-12-12T01:02:08.503Z"
   },
   "res30": {
     "reach": 1969,
-    "views": 19788,
+    "views": 19815,
     "profile_views": 75,
     "accounts_engaged": 54
   },
   "posts": [
+    {
+      "id": "18028111943713904",
+      "timestamp": "2026-12-12T01:02:01+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dg1E3wNxZxM/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "El olorcito a pan recién horneado te transporta directo a la mesa familiar de los domingos. 🥖 Pasá a buscar el tuyo por Maipú 175, Agencia Albor. ¿Cuál es tu favorito para arrancar el día?\n#panaderia #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "17876118990646607",
       "timestamp": "2026-12-11T20:02:00+0000",
@@ -1810,8 +1823,8 @@
       "like_count": 4,
       "comments_count": 0,
       "caption": "Volver a ver esa abrazo y sentir otra vez esa locura hermosa que nos hizo gritar a todos 🇦🇷✨ Mirá este momento y reviví cada segundo de la gloria eterna. ¿Cuál fue el partido que más sufriste del Mundial? Reservalo ya por WhatsApp o pasá a buscarlo por Maipú 175, Agencia Albor.\n#lionelmessi #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 124,
-      "views": 139,
+      "reach": 126,
+      "views": 141,
       "saved": 0,
       "shares": 0
     },
@@ -3415,7 +3428,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-12T00:01:36.839Z",
+  "actualizado": "2026-12-12T01:02:14.557Z",
   "aud": {
     "edad": [
       {
