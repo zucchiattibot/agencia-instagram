@@ -71,7 +71,7 @@
     "mxf5y51df5f",
     "mxi4yjlcqsi"
   ],
-  "statsEl": "2026-12-11T23:02:32.192Z",
+  "statsEl": "2026-12-12T00:01:36.839Z",
   "stUltima": {
     "cuando": "2026-12-11T23:01:57.544Z",
     "franja": "20:00",
@@ -79,12 +79,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-11T23:01:40.404Z",
+    "cuando": "2026-12-12T00:01:29.557Z",
     "cola": 77,
     "enRepo": 77,
-    "pendientes": [
-      "20:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -362,7 +360,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-11",

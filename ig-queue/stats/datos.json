@@ -1701,26 +1701,26 @@
     "18115363664583100": {
       "t": "2026-12-11T00:02:37+0000",
       "tipo": "VIDEO",
-      "a": 111,
-      "v": 124
+      "a": 119,
+      "v": 130
     },
     "18148052296588916": {
       "t": "2026-12-11T10:51:31+0000",
       "tipo": "IMAGE",
-      "a": 85,
-      "v": 101
+      "a": 96,
+      "v": 110
     },
     "18079326281760601": {
       "t": "2026-12-11T12:01:37+0000",
       "tipo": "IMAGE",
-      "a": 79,
-      "v": 89
+      "a": 88,
+      "v": 95
     },
     "17959554543032880": {
       "t": "2026-12-11T23:01:47+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 18,
+      "v": 27
     }
   },
   "seguidores": {
@@ -1793,11 +1793,11 @@
     "follows_count": 669,
     "media_count": 707,
     "id": "28888466970748824",
-    "el": "2026-12-11T23:02:26.266Z"
+    "el": "2026-12-12T00:01:30.920Z"
   },
   "res30": {
-    "reach": 1967,
-    "views": 19738,
+    "reach": 1969,
+    "views": 19788,
     "profile_views": 75,
     "accounts_engaged": 54
   },
@@ -1849,7 +1849,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás cuando levantabas la espada gritando esa frase que le ganaba a cualquier tarde aburrida en el living de casa? ⚔️\n\nLos héroes y villanos de Eternia que marcaron una época vuelven en\n una edición de lujo para que los sumes a tu repisa o le des una sorpresa única a alguien que creció con ellos. \n\nCada entrega trae una figura oficial impecable acompañada por un fascículo imperdible con fichas técnicas, bocetos originales y toda la historia secreta del universo Eternia para coleccionar. 📖✨\n\nEl recorrido arranca con He-Man y sigue con personajes icónicos como Skeletor, Prince Adam, Orko, Teela, Beast Man y muchos más que ya podés encargar. \n\nSumá un viaje directo a la infancia o armá el mejor regalo de todos pasando a encargar el tuyo por Maipú 175, Agencia Albor. \n\nComentá PODER y te pasamos toda la info para que no te quedes sin el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#mastersoftheuniverse #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 28,
+      "reach": 29,
       "views": 49,
       "saved": 0,
       "shares": 0
@@ -1862,8 +1862,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Tenés ganas de revivir la emoción de abrir una carta escrita a mano y sellada con lacre? ✉️ Sentí la intriga de descubrir historias secretas y detalles de época que parecen sacados de otra vida. \n\nGuardá la tuya pasándo por Maipú 175, Agencia Albor. \n\n#cartasantiguas #planeta #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 26,
-      "views": 34,
+      "reach": 27,
+      "views": 37,
       "saved": 0,
       "shares": 0
     },
@@ -3415,7 +3415,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-11T23:02:32.192Z",
+  "actualizado": "2026-12-12T00:01:36.839Z",
   "aud": {
     "edad": [
       {
