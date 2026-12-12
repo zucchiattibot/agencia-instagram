@@ -74,7 +74,7 @@
     "mxg8upq2q6z",
     "mxi4yv4swz4"
   ],
-  "statsEl": "2026-12-12T21:01:52.060Z",
+  "statsEl": "2026-12-12T22:01:39.913Z",
   "stUltima": {
     "cuando": "2026-12-12T21:01:44.294Z",
     "franja": "17:45",
@@ -82,12 +82,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-12T21:01:28.590Z",
+    "cuando": "2026-12-12T22:01:31.921Z",
     "cola": 77,
     "enRepo": 77,
-    "pendientes": [
-      "17:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -235,7 +233,8 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
     "franjas": {},
