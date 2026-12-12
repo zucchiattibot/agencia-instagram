@@ -70,7 +70,7 @@
     "mxi4yjlcqsi",
     "mxitz0gdje4"
   ],
-  "statsEl": "2026-12-12T14:01:43.482Z",
+  "statsEl": "2026-12-12T15:01:48.332Z",
   "stUltima": {
     "cuando": "2026-12-12T12:01:50.451Z",
     "franja": "09:00",
@@ -78,13 +78,16 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-12T14:01:35.153Z",
+    "cuando": "2026-12-12T15:01:29.087Z",
     "cola": 77,
     "enRepo": 77,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-12 09:00": "omitida",
+      "2026-12-12 11:15": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -141,11 +144,12 @@
       "mrcmxhv8p7nhy3p80-ig",
       "mrcmxi0skfwr03mhy-ig",
       "mrcmxjd5ef39558ei-ig",
-      "mrcmxhv89jt2x7pwa-ig"
+      "mrcmxhv89jt2x7pwa-ig",
+      "mrcmw3mk2ublpzlot-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-12T01:02:07.465Z",
-      "franja": "22:00",
+      "cuando": "2026-12-12T15:01:39.651Z",
+      "franja": "11:15",
       "ok": 1,
       "fallos": 0
     },
@@ -187,9 +191,12 @@
       "mrcmxhv8p7nhy3p80-ig": "2026-12-10T20:01:42.224Z",
       "mrcmxi0skfwr03mhy-ig": "2026-12-10T22:02:27.742Z",
       "mrcmxjd5ef39558ei-ig": "2026-12-11T20:02:08.430Z",
-      "mrcmxhv89jt2x7pwa-ig": "2026-12-12T01:02:07.464Z"
+      "mrcmxhv89jt2x7pwa-ig": "2026-12-12T01:02:07.464Z",
+      "mrcmw3mk2ublpzlot-ig": "2026-12-12T15:01:39.650Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmw3mk2ublpzlot-ig": "2026-12-12"
+    },
     "carga": {
       "nivel": 1,
       "dia": "2026-12-12",
@@ -199,8 +206,8 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
-    "ultimaProv": "Clarin",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 5 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "ultimaProv": "La nación",
     "prueba": {
       "dia": "2026-12-12",
       "h": "",
@@ -223,8 +230,7 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    ]
   },
   "fdfb": {
     "franjas": {},
@@ -297,7 +303,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwclosdvzhb8ry-fb": "2026-11-12T14:01:42.158Z",
       "mrcmwdo5aespu9d36-fb": "2026-11-12T21:01:37.804Z",
       "mrcmwf0q3t2d9n4ay-fb": "2026-11-13T20:02:08.075Z",
       "mrcmwcics0dh3xbu3-fb": "2026-11-14T00:01:55.249Z",
@@ -352,7 +357,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 16:15.",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 16:15.",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-12",
@@ -640,7 +645,7 @@
   "stPruebaUlt": "2026-11-29",
   "stRepruebaUlt": "2026-11-29",
   "provUlt": {
-    "cuando": "2026-12-11T21:01:37.292Z",
+    "cuando": "2026-12-12T15:01:28.969Z",
     "n": 1
   },
   "stM": {

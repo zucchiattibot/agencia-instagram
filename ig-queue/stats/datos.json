@@ -1719,14 +1719,14 @@
     "17959554543032880": {
       "t": "2026-12-11T23:01:47+0000",
       "tipo": "IMAGE",
-      "a": 91,
-      "v": 97
+      "a": 93,
+      "v": 108
     },
     "18115777676525254": {
       "t": "2026-12-12T12:01:42+0000",
       "tipo": "IMAGE",
-      "a": 23,
-      "v": 34
+      "a": 41,
+      "v": 52
     }
   },
   "seguidores": {
@@ -1798,17 +1798,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 669,
-    "media_count": 708,
+    "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-12T14:01:36.147Z"
+    "el": "2026-12-12T15:01:40.404Z"
   },
   "res30": {
-    "reach": 2041,
-    "views": 19738,
+    "reach": 2044,
+    "views": 19762,
     "profile_views": 76,
     "accounts_engaged": 55
   },
   "posts": [
+    {
+      "id": "18135709033687963",
+      "timestamp": "2026-12-12T15:01:36+0000",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/Dg2k_Q6EWX6/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18028111943713904",
       "timestamp": "2026-12-12T01:02:01+0000",
@@ -1817,8 +1830,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "El olorcito a pan recién horneado te transporta directo a la mesa familiar de los domingos. 🥖 Pasá a buscar el tuyo por Maipú 175, Agencia Albor. ¿Cuál es tu favorito para arrancar el día?\n#panaderia #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 132,
-      "views": 159,
+      "reach": 134,
+      "views": 161,
       "saved": 0,
       "shares": 0
     },
@@ -1870,7 +1883,7 @@
       "comments_count": 0,
       "caption": "¿Te acordás cuando levantabas la espada gritando esa frase que le ganaba a cualquier tarde aburrida en el living de casa? ⚔️\n\nLos héroes y villanos de Eternia que marcaron una época vuelven en\n una edición de lujo para que los sumes a tu repisa o le des una sorpresa única a alguien que creció con ellos. \n\nCada entrega trae una figura oficial impecable acompañada por un fascículo imperdible con fichas técnicas, bocetos originales y toda la historia secreta del universo Eternia para coleccionar. 📖✨\n\nEl recorrido arranca con He-Man y sigue con personajes icónicos como Skeletor, Prince Adam, Orko, Teela, Beast Man y muchos más que ya podés encargar. \n\nSumá un viaje directo a la infancia o armá el mejor regalo de todos pasando a encargar el tuyo por Maipú 175, Agencia Albor. \n\nComentá PODER y te pasamos toda la info para que no te quedes sin el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#mastersoftheuniverse #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 30,
-      "views": 49,
+      "views": 50,
       "saved": 0,
       "shares": 0
     },
@@ -1909,7 +1922,7 @@
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 28,
-      "views": 57,
+      "views": 58,
       "saved": 0,
       "shares": 0
     },
@@ -3435,7 +3448,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-12T14:01:43.482Z",
+  "actualizado": "2026-12-12T15:01:48.332Z",
   "aud": {
     "edad": [
       {
