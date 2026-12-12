@@ -3,7 +3,8 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-12 09:00": "ok",
-    "2026-12-12 15:45": "ok"
+    "2026-12-12 15:45": "ok",
+    "2026-12-12 17:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -70,20 +71,23 @@
     "mxf5y51df5f",
     "mxi4yjlcqsi",
     "mxitz0gdje4",
-    "mxg8upq2q6z"
+    "mxg8upq2q6z",
+    "mxi4yv4swz4"
   ],
-  "statsEl": "2026-12-12T20:01:36.439Z",
+  "statsEl": "2026-12-12T21:01:52.060Z",
   "stUltima": {
-    "cuando": "2026-12-12T19:01:37.924Z",
-    "franja": "15:45",
+    "cuando": "2026-12-12T21:01:44.294Z",
+    "franja": "17:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-12T20:01:27.631Z",
+    "cuando": "2026-12-12T21:01:28.590Z",
     "cola": 77,
     "enRepo": 77,
-    "pendientes": []
+    "pendientes": [
+      "17:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -304,7 +308,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwdo5aespu9d36-fb": "2026-11-12T21:01:37.804Z",
       "mrcmwf0q3t2d9n4ay-fb": "2026-11-13T20:02:08.075Z",
       "mrcmwcics0dh3xbu3-fb": "2026-11-14T00:01:55.249Z",
       "mrcmwcgig6hy2giju-fb": "2026-11-14T11:01:38.125Z",
@@ -389,7 +392,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxg8upq2q6z",
+  "stUltimaId": "mxi4yv4swz4",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
@@ -455,11 +458,13 @@
     "mxf5y51df5f": "2026-12-11T12:01:46.018Z",
     "mxi4yjlcqsi": "2026-12-11T23:01:57.544Z",
     "mxitz0gdje4": "2026-12-12T12:01:50.451Z",
-    "mxg8upq2q6z": "2026-12-12T19:01:37.924Z"
+    "mxg8upq2q6z": "2026-12-12T19:01:37.924Z",
+    "mxi4yv4swz4": "2026-12-12T21:01:44.294Z"
   },
   "stUsadosDia": {
     "mxitz0gdje4": "2026-12-12",
-    "mxg8upq2q6z": "2026-12-12"
+    "mxg8upq2q6z": "2026-12-12",
+    "mxi4yv4swz4": "2026-12-12"
   },
   "autoBase": {
     "feed-fb/config.json": {
