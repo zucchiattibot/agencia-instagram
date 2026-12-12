@@ -70,7 +70,7 @@
     "mxi4yjlcqsi",
     "mxitz0gdje4"
   ],
-  "statsEl": "2026-12-12T15:01:48.332Z",
+  "statsEl": "2026-12-12T16:01:33.673Z",
   "stUltima": {
     "cuando": "2026-12-12T12:01:50.451Z",
     "franja": "09:00",
@@ -78,7 +78,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-12T15:01:29.087Z",
+    "cuando": "2026-12-12T16:01:25.896Z",
     "cola": 77,
     "enRepo": 77,
     "pendientes": []
@@ -206,7 +206,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 5 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "La nación",
     "prueba": {
       "dia": "2026-12-12",
@@ -357,7 +357,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 16:15.",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 21:30 (noche) en lugar de 16:15.",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-12",

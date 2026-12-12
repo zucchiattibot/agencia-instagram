@@ -1719,14 +1719,14 @@
     "17959554543032880": {
       "t": "2026-12-11T23:01:47+0000",
       "tipo": "IMAGE",
-      "a": 93,
-      "v": 108
+      "a": 108,
+      "v": 115
     },
     "18115777676525254": {
       "t": "2026-12-12T12:01:42+0000",
       "tipo": "IMAGE",
-      "a": 41,
-      "v": 52
+      "a": 55,
+      "v": 67
     }
   },
   "seguidores": {
@@ -1800,11 +1800,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-12T15:01:40.404Z"
+    "el": "2026-12-12T16:01:26.853Z"
   },
   "res30": {
     "reach": 2044,
-    "views": 19762,
+    "views": 19802,
     "profile_views": 76,
     "accounts_engaged": 55
   },
@@ -1817,8 +1817,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
-      "reach": 0,
-      "views": 0,
+      "reach": 4,
+      "views": 9,
       "saved": 0,
       "shares": 0
     },
@@ -1882,7 +1882,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás cuando levantabas la espada gritando esa frase que le ganaba a cualquier tarde aburrida en el living de casa? ⚔️\n\nLos héroes y villanos de Eternia que marcaron una época vuelven en\n una edición de lujo para que los sumes a tu repisa o le des una sorpresa única a alguien que creció con ellos. \n\nCada entrega trae una figura oficial impecable acompañada por un fascículo imperdible con fichas técnicas, bocetos originales y toda la historia secreta del universo Eternia para coleccionar. 📖✨\n\nEl recorrido arranca con He-Man y sigue con personajes icónicos como Skeletor, Prince Adam, Orko, Teela, Beast Man y muchos más que ya podés encargar. \n\nSumá un viaje directo a la infancia o armá el mejor regalo de todos pasando a encargar el tuyo por Maipú 175, Agencia Albor. \n\nComentá PODER y te pasamos toda la info para que no te quedes sin el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#mastersoftheuniverse #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 30,
+      "reach": 31,
       "views": 50,
       "saved": 0,
       "shares": 0
@@ -1921,7 +1921,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 28,
+      "reach": 29,
       "views": 58,
       "saved": 0,
       "shares": 0
@@ -1960,8 +1960,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Los que manejaron un Siam Di Tella o viajaron en la rural familiar saborean ese aire celeste de otra época 🚙💨\n\nEncontrala en Maipú 175, Agencia Albor.\n\nComentá VIAJE y te la guardamos.\n\n#siamditella #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 54,
-      "views": 85,
+      "reach": 55,
+      "views": 86,
       "saved": 0,
       "shares": 0
     },
@@ -3448,7 +3448,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-12T15:01:48.332Z",
+  "actualizado": "2026-12-12T16:01:33.673Z",
   "aud": {
     "edad": [
       {
@@ -3512,7 +3512,7 @@
           "18-24",
           "M"
         ],
-        "v": 15
+        "v": 16
       },
       {
         "d": [
@@ -3561,7 +3561,7 @@
           "18-24",
           "U"
         ],
-        "v": 20
+        "v": 19
       },
       {
         "d": [
@@ -3608,6 +3608,12 @@
       },
       {
         "d": [
+          "Suipacha, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -3626,9 +3632,21 @@
       },
       {
         "d": [
+          "Guatire, Miranda (state)"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "San Luis, San Luis"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Lagos, Lagos State"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3640,13 +3658,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 50
-      },
-      {
-        "d": [
-          "Lincoln, Buenos Aires"
-        ],
-        "v": 1
+        "v": 53
       },
       {
         "d": [
@@ -3658,19 +3670,7 @@
         "d": [
           "9 de Julio, Buenos Aires"
         ],
-        "v": 10
-      },
-      {
-        "d": [
-          "Ingeniero Budge, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Colonia San Bartolomé, Córdoba"
-        ],
-        "v": 1
+        "v": 9
       },
       {
         "d": [
@@ -3698,6 +3698,12 @@
       },
       {
         "d": [
+          "Elsmere, Delaware"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Paraná, Entre Rios"
         ],
         "v": 1
@@ -3722,15 +3728,15 @@
       },
       {
         "d": [
-          "Quiroga, Buenos Aires"
+          "Ciudadela, Buenos Aires"
         ],
-        "v": 3
+        "v": 1
       },
       {
         "d": [
-          "General La Madrid, Buenos Aires"
+          "Quiroga, Buenos Aires"
         ],
-        "v": 1
+        "v": 3
       },
       {
         "d": [
@@ -3746,6 +3752,12 @@
       },
       {
         "d": [
+          "Necochea, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Talca, Maule Region"
         ],
         "v": 1
@@ -3755,6 +3767,12 @@
           "Villa de la Quebrada, San Luis"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Remedios de Escalada de San Martín, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3772,13 +3790,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1056
-      },
-      {
-        "d": [
-          "Ituzaingó, Buenos Aires"
-        ],
-        "v": 1
+        "v": 1050
       },
       {
         "d": [
@@ -3794,7 +3806,7 @@
       },
       {
         "d": [
-          "Garín, Buenos Aires"
+          "Los Toldos, Buenos Aires"
         ],
         "v": 1
       },
@@ -3818,18 +3830,6 @@
       },
       {
         "d": [
-          "Quimilí, Santiago del Estero"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Santa Fe, Santa Fe"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "San Carlos de Bolívar, Buenos Aires"
         ],
         "v": 9
@@ -3842,13 +3842,13 @@
       },
       {
         "d": [
-          "Bragado, Buenos Aires"
+          "Chos Malal, Neuquén"
         ],
         "v": 2
       },
       {
         "d": [
-          "Chos Malal, Neuquén"
+          "Bragado, Buenos Aires"
         ],
         "v": 2
       },
@@ -3969,7 +3969,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-11T19:01:44.473Z"
+    "el": "2026-12-12T16:01:31.665Z"
   },
   "dias": {
     "2026-10-11": {
