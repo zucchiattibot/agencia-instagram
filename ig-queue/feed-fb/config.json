@@ -1121,6 +1121,28 @@
       "shas": [
         "bc3314a30b10327d693a97e18b2fa7b4c84301cc"
       ]
+    },
+    {
+      "id": "mrcmvkz30k7sqkjju-fb",
+      "matId": "rcmvkz30k7sqkjju",
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmvkz30k7sqkjju.jpg",
+      "caption": "¿Querés renovar tus lecturas o sumergirte en historias que te atrapan desde la primera página? Deslizá para ver las cuatro opciones imperdibles que tenemos disponibles: desde las aventuras de *Diario de Pilar en Amazonas* 🌳 hastas las reflexiones de *Zensorialmente* de Estanislao Bachrach 🧠, pasando por los consejos de *No comeré más migajas* de Lucía Numer Bellomi ✍️ y la guía espiritual de *Sesión abierta* de Noelia Pace 🔮. Pasá a buscarlos por Agencia Albor, Maipú 175, Carlos Casares, o mandanos un mensaje privado para reservarlos. 📚✨\n\n#estanislaobachrach #noeliapace #carloscasares",
+      "ord": 1792769265427,
+      "prov": "La nación",
+      "medias": [
+        "ig-queue/feed/media/rcmvkz30k7sqkjju.jpg",
+        "ig-queue/feed/media/rcmvkz3deonkqaj8.jpg"
+      ],
+      "matIds": [
+        "rcmvkz30k7sqkjju",
+        "rcmvkz3deonkqaj8"
+      ],
+      "shas": [
+        "d5ac05fc2c11cd86648115875c8bfd30955dfcb1",
+        "8d1673e5d956e37303dd8d17236f3edaaacf7f2e"
+      ]
     }
   ],
   "publicadas": [
