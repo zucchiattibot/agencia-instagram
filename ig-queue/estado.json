@@ -70,7 +70,7 @@
     "mxi4yjlcqsi",
     "mxitz0gdje4"
   ],
-  "statsEl": "2026-12-12T12:01:58.923Z",
+  "statsEl": "2026-12-12T13:01:42.056Z",
   "stUltima": {
     "cuando": "2026-12-12T12:01:50.451Z",
     "franja": "09:00",
@@ -78,12 +78,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-12T12:01:34.655Z",
+    "cuando": "2026-12-12T13:01:33.230Z",
     "cola": 77,
     "enRepo": 77,
-    "pendientes": [
-      "09:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},
