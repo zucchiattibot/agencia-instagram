@@ -1731,38 +1731,38 @@
     "17917790469486180": {
       "t": "2026-12-12T19:01:14+0000",
       "tipo": "VIDEO",
-      "a": 147,
-      "v": 159
+      "a": 152,
+      "v": 162
     },
     "18119449712026490": {
       "t": "2026-12-12T21:01:35+0000",
       "tipo": "IMAGE",
-      "a": 129,
-      "v": 141
+      "a": 135,
+      "v": 149
     },
     "17890466385690714": {
       "t": "2026-12-13T00:00:18+0000",
       "tipo": "VIDEO",
-      "a": 117,
-      "v": 120
+      "a": 121,
+      "v": 128
     },
     "18094071356254826": {
       "t": "2026-12-13T00:02:01+0000",
       "tipo": "VIDEO",
-      "a": 115,
-      "v": 120
+      "a": 119,
+      "v": 126
     },
     "18032711153869975": {
       "t": "2026-12-13T11:01:34+0000",
       "tipo": "IMAGE",
-      "a": 96,
-      "v": 106
+      "a": 104,
+      "v": 114
     },
     "17963742765015507": {
       "t": "2026-12-13T16:01:31+0000",
       "tipo": "IMAGE",
-      "a": 24,
-      "v": 34
+      "a": 43,
+      "v": 53
     }
   },
   "seguidores": {
@@ -1837,11 +1837,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-13T17:01:33.887Z"
+    "el": "2026-12-13T18:01:31.535Z"
   },
   "res30": {
     "reach": 2049,
-    "views": 20070,
+    "views": 20137,
     "profile_views": 75,
     "accounts_engaged": 54
   },
@@ -1854,8 +1854,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
-      "reach": 32,
-      "views": 58,
+      "reach": 34,
+      "views": 59,
       "saved": 0,
       "shares": 0
     },
@@ -1867,8 +1867,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "El olorcito a pan recién horneado te transporta directo a la mesa familiar de los domingos. 🥖 Pasá a buscar el tuyo por Maipú 175, Agencia Albor. ¿Cuál es tu favorito para arrancar el día?\n#panaderia #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 142,
-      "views": 169,
+      "reach": 144,
+      "views": 171,
       "saved": 0,
       "shares": 0
     },
@@ -1906,7 +1906,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cortar hierbas finitas o preparar la cena sin renegar con las herramientas es posible cuando tenés el elemento justo en la mesada de la cocina 🌿\n\nTe esperamos en Maipú 175, Agencia Albor, para que te lleves esta tijera que no puede faltar en tu casa.\n\nComentá TIJERA y te pasamos toda la info para que la reserves antes de que vuele.\n\n#soklingen #utensillosdecocina #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 35,
+      "reach": 36,
       "views": 57,
       "saved": 0,
       "shares": 0
@@ -1946,7 +1946,7 @@
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 27,
-      "views": 68,
+      "views": 69,
       "saved": 0,
       "shares": 0
     },
@@ -3485,7 +3485,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-13T17:01:40.098Z",
+  "actualizado": "2026-12-13T18:01:37.701Z",
   "aud": {
     "edad": [
       {
