@@ -1,7 +1,9 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {},
+  "stFranjas": {
+    "2026-12-13 07:15": "ok"
+  },
   "stUsados": [
     "mvig7p62n3p",
     "mvjo0vz4xbo",
@@ -70,20 +72,23 @@
     "mxg8upq2q6z",
     "mxi4yv4swz4",
     "mxf6ruwjqyc",
-    "mxjebqnrvp4"
+    "mxjebqnrvp4",
+    "mxi4yo3vwyo"
   ],
-  "statsEl": "2026-12-13T10:01:34.838Z",
+  "statsEl": "2026-12-13T11:01:51.520Z",
   "stUltima": {
-    "cuando": "2026-12-13T00:02:40.668Z",
-    "franja": "19:30",
+    "cuando": "2026-12-13T11:01:42.593Z",
+    "franja": "07:15",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-13T10:01:28.951Z",
+    "cuando": "2026-12-13T11:01:27.284Z",
     "cola": 74,
     "enRepo": 74,
-    "pendientes": []
+    "pendientes": [
+      "07:15"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -389,7 +394,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (12:45) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxjebqnrvp4",
+  "stUltimaId": "mxi4yo3vwyo",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
@@ -458,9 +463,12 @@
     "mxg8upq2q6z": "2026-12-12T19:01:37.924Z",
     "mxi4yv4swz4": "2026-12-12T21:01:44.294Z",
     "mxf6ruwjqyc": "2026-12-13T00:00:43.665Z",
-    "mxjebqnrvp4": "2026-12-13T00:02:40.668Z"
+    "mxjebqnrvp4": "2026-12-13T00:02:40.668Z",
+    "mxi4yo3vwyo": "2026-12-13T11:01:42.593Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mxi4yo3vwyo": "2026-12-13"
+  },
   "autoBase": {
     "feed-fb/config.json": {
       "t": "2026-12-02T20:02:31.154Z",
