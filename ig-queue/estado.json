@@ -5,9 +5,7 @@
     "2026-12-12 09:00": "ok",
     "2026-12-12 15:45": "ok",
     "2026-12-12 17:45": "ok",
-    "2026-12-12 19:30": {
-      "intentos": 2
-    },
+    "2026-12-12 19:30": "ok",
     "2026-12-12 20:15": "ok"
   },
   "stUsados": [
@@ -77,22 +75,22 @@
     "mxitz0gdje4",
     "mxg8upq2q6z",
     "mxi4yv4swz4",
-    "mxf6ruwjqyc"
+    "mxf6ruwjqyc",
+    "mxjebqnrvp4"
   ],
   "statsEl": "2026-12-13T00:00:53.737Z",
   "stUltima": {
-    "cuando": "2026-12-13T00:00:43.665Z",
-    "franja": "20:15",
+    "cuando": "2026-12-13T00:02:40.668Z",
+    "franja": "19:30",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-12T23:59:49.789Z",
-    "cola": 77,
-    "enRepo": 77,
+    "cuando": "2026-12-13T00:01:34.080Z",
+    "cola": 74,
+    "enRepo": 74,
     "pendientes": [
-      "19:30",
-      "20:15"
+      "19:30"
     ]
   },
   "fdig": {
@@ -405,7 +403,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxf6ruwjqyc",
+  "stUltimaId": "mxjebqnrvp4",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
@@ -473,13 +471,15 @@
     "mxitz0gdje4": "2026-12-12T12:01:50.451Z",
     "mxg8upq2q6z": "2026-12-12T19:01:37.924Z",
     "mxi4yv4swz4": "2026-12-12T21:01:44.294Z",
-    "mxf6ruwjqyc": "2026-12-13T00:00:43.665Z"
+    "mxf6ruwjqyc": "2026-12-13T00:00:43.665Z",
+    "mxjebqnrvp4": "2026-12-13T00:02:40.668Z"
   },
   "stUsadosDia": {
     "mxitz0gdje4": "2026-12-12",
     "mxg8upq2q6z": "2026-12-12",
     "mxi4yv4swz4": "2026-12-12",
-    "mxf6ruwjqyc": "2026-12-12"
+    "mxf6ruwjqyc": "2026-12-12",
+    "mxjebqnrvp4": "2026-12-12"
   },
   "autoBase": {
     "feed-fb/config.json": {
