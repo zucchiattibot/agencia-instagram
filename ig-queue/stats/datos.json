@@ -1737,38 +1737,38 @@
     "18119449712026490": {
       "t": "2026-12-12T21:01:35+0000",
       "tipo": "IMAGE",
-      "a": 142,
-      "v": 155
+      "a": 147,
+      "v": 160
     },
     "17890466385690714": {
       "t": "2026-12-13T00:00:18+0000",
       "tipo": "VIDEO",
-      "a": 128,
-      "v": 134
+      "a": 132,
+      "v": 141
     },
     "18094071356254826": {
       "t": "2026-12-13T00:02:01+0000",
       "tipo": "VIDEO",
-      "a": 127,
-      "v": 133
+      "a": 130,
+      "v": 138
     },
     "18032711153869975": {
       "t": "2026-12-13T11:01:34+0000",
       "tipo": "IMAGE",
-      "a": 114,
-      "v": 123
+      "a": 119,
+      "v": 126
     },
     "17963742765015507": {
       "t": "2026-12-13T16:01:31+0000",
       "tipo": "IMAGE",
-      "a": 57,
-      "v": 68
+      "a": 67,
+      "v": 80
     },
     "18494249134115809": {
       "t": "2026-12-13T19:01:44+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 20,
+      "v": 27
     }
   },
   "seguidores": {
@@ -1843,11 +1843,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-13T19:01:56.220Z"
+    "el": "2026-12-13T20:01:28.456Z"
   },
   "res30": {
     "reach": 2049,
-    "views": 20192,
+    "views": 20247,
     "profile_views": 75,
     "accounts_engaged": 54
   },
@@ -1860,8 +1860,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
-      "reach": 34,
-      "views": 59,
+      "reach": 35,
+      "views": 60,
       "saved": 0,
       "shares": 0
     },
@@ -1886,8 +1886,8 @@
       "like_count": 4,
       "comments_count": 0,
       "caption": "Volver a ver esa abrazo y sentir otra vez esa locura hermosa que nos hizo gritar a todos 🇦🇷✨ Mirá este momento y reviví cada segundo de la gloria eterna. ¿Cuál fue el partido que más sufriste del Mundial? Reservalo ya por WhatsApp o pasá a buscarlo por Maipú 175, Agencia Albor.\n#lionelmessi #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 132,
-      "views": 148,
+      "reach": 133,
+      "views": 149,
       "saved": 0,
       "shares": 0
     },
@@ -1952,7 +1952,7 @@
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 28,
-      "views": 69,
+      "views": 71,
       "saved": 0,
       "shares": 0
     },
@@ -3491,7 +3491,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-13T19:02:01.923Z",
+  "actualizado": "2026-12-13T20:01:35.018Z",
   "aud": {
     "edad": [
       {

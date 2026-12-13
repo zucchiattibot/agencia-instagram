@@ -79,7 +79,7 @@
     "mxityte79a0",
     "mxi4ye16d8h"
   ],
-  "statsEl": "2026-12-13T19:02:01.923Z",
+  "statsEl": "2026-12-13T20:01:35.018Z",
   "stUltima": {
     "cuando": "2026-12-13T19:01:54.219Z",
     "franja": "15:15",
@@ -87,12 +87,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-13T19:01:37.997Z",
+    "cuando": "2026-12-13T20:01:26.521Z",
     "cola": 74,
     "enRepo": 74,
-    "pendientes": [
-      "15:15"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},
