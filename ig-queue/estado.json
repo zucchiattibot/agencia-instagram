@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-13 07:15": "ok"
+    "2026-12-13 07:15": "ok",
+    "2026-12-13 13:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -73,20 +74,23 @@
     "mxi4yv4swz4",
     "mxf6ruwjqyc",
     "mxjebqnrvp4",
-    "mxi4yo3vwyo"
+    "mxi4yo3vwyo",
+    "mxityte79a0"
   ],
-  "statsEl": "2026-12-13T15:01:43.080Z",
+  "statsEl": "2026-12-13T16:01:44.573Z",
   "stUltima": {
-    "cuando": "2026-12-13T11:01:42.593Z",
-    "franja": "07:15",
+    "cuando": "2026-12-13T16:01:38.207Z",
+    "franja": "13:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-13T15:01:36.901Z",
+    "cuando": "2026-12-13T16:01:25.702Z",
     "cola": 74,
     "enRepo": 74,
-    "pendientes": []
+    "pendientes": [
+      "13:00"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -392,7 +396,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (12:45) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxi4yo3vwyo",
+  "stUltimaId": "mxityte79a0",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
@@ -462,10 +466,12 @@
     "mxi4yv4swz4": "2026-12-12T21:01:44.294Z",
     "mxf6ruwjqyc": "2026-12-13T00:00:43.665Z",
     "mxjebqnrvp4": "2026-12-13T00:02:40.668Z",
-    "mxi4yo3vwyo": "2026-12-13T11:01:42.593Z"
+    "mxi4yo3vwyo": "2026-12-13T11:01:42.593Z",
+    "mxityte79a0": "2026-12-13T16:01:38.207Z"
   },
   "stUsadosDia": {
-    "mxi4yo3vwyo": "2026-12-13"
+    "mxi4yo3vwyo": "2026-12-13",
+    "mxityte79a0": "2026-12-13"
   },
   "autoBase": {
     "feed-fb/config.json": {
@@ -645,7 +651,12 @@
     "de": "19:30",
     "tramo": "mediodía"
   },
-  "stPruebaRec": [],
+  "stPruebaRec": [
+    {
+      "t": "2026-12-13T16:01:38.207Z",
+      "tramo": "mediodía"
+    }
+  ],
   "agendaInicial": {
     "stories/config.json": "ya-tenia",
     "feed-ig/config.json": "ya-tenia",

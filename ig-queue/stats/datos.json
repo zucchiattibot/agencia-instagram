@@ -1731,32 +1731,38 @@
     "17917790469486180": {
       "t": "2026-12-12T19:01:14+0000",
       "tipo": "VIDEO",
-      "a": 137,
-      "v": 148
+      "a": 142,
+      "v": 152
     },
     "18119449712026490": {
       "t": "2026-12-12T21:01:35+0000",
       "tipo": "IMAGE",
-      "a": 118,
-      "v": 132
+      "a": 125,
+      "v": 136
     },
     "17890466385690714": {
       "t": "2026-12-13T00:00:18+0000",
       "tipo": "VIDEO",
-      "a": 106,
-      "v": 112
+      "a": 112,
+      "v": 116
     },
     "18094071356254826": {
       "t": "2026-12-13T00:02:01+0000",
       "tipo": "VIDEO",
-      "a": 103,
-      "v": 112
+      "a": 111,
+      "v": 116
     },
     "18032711153869975": {
       "t": "2026-12-13T11:01:34+0000",
       "tipo": "IMAGE",
-      "a": 81,
-      "v": 91
+      "a": 89,
+      "v": 96
+    },
+    "17963742765015507": {
+      "t": "2026-12-13T16:01:31+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1831,11 +1837,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-13T15:01:38.069Z"
+    "el": "2026-12-13T16:01:39.746Z"
   },
   "res30": {
-    "reach": 2046,
-    "views": 19974,
+    "reach": 2049,
+    "views": 20017,
     "profile_views": 75,
     "accounts_engaged": 54
   },
@@ -1848,8 +1854,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
-      "reach": 31,
-      "views": 57,
+      "reach": 32,
+      "views": 58,
       "saved": 0,
       "shares": 0
     },
@@ -1888,7 +1894,7 @@
       "comments_count": 0,
       "caption": "Para los que todavía guardan la aguja como oro y disfrutan escuchar los discos como antes, tenemos una selección imperdible de vinilos de rock nacional, Madonna y David Bowie 🎶\n\nPasá a elegir el tuyo por Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#vinilosderock #davidbowie #madonna #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 27,
-      "views": 81,
+      "views": 82,
       "saved": 0,
       "shares": 0
     },
@@ -1901,7 +1907,7 @@
       "comments_count": 0,
       "caption": "Cortar hierbas finitas o preparar la cena sin renegar con las herramientas es posible cuando tenés el elemento justo en la mesada de la cocina 🌿\n\nTe esperamos en Maipú 175, Agencia Albor, para que te lleves esta tijera que no puede faltar en tu casa.\n\nComentá TIJERA y te pasamos toda la info para que la reserves antes de que vuele.\n\n#soklingen #utensillosdecocina #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 33,
-      "views": 52,
+      "views": 55,
       "saved": 0,
       "shares": 0
     },
@@ -1965,8 +1971,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cada etapa de la vida tiene su propia banda de sonido, sus recuerdos y esas historias que vale la pena revivir una y otra vez. Te esperamos en Maipú 175, Agencia Albor, para elegir juntos el próximo título que se va a sumar a tu biblioteca. 📚☕\n¿Qué temática no puede faltar en tus estantes?\n#libros #nostalgia #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 21,
-      "views": 32,
+      "reach": 22,
+      "views": 33,
       "saved": 0,
       "shares": 0
     },
@@ -3479,7 +3485,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-13T15:01:43.080Z",
+  "actualizado": "2026-12-13T16:01:44.573Z",
   "aud": {
     "edad": [
       {
