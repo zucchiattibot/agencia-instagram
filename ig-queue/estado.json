@@ -72,7 +72,7 @@
     "mxf6ruwjqyc",
     "mxjebqnrvp4"
   ],
-  "statsEl": "2026-12-13T04:01:37.063Z",
+  "statsEl": "2026-12-13T05:01:40.135Z",
   "stUltima": {
     "cuando": "2026-12-13T00:02:40.668Z",
     "franja": "19:30",
@@ -80,7 +80,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-13T04:01:29.340Z",
+    "cuando": "2026-12-13T05:01:32.199Z",
     "cola": 74,
     "enRepo": 74,
     "pendientes": []
