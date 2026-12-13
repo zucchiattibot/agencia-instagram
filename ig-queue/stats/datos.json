@@ -1725,20 +1725,26 @@
     "18115777676525254": {
       "t": "2026-12-12T12:01:42+0000",
       "tipo": "IMAGE",
-      "a": 108,
-      "v": 121
+      "a": 112,
+      "v": 127
     },
     "17917790469486180": {
       "t": "2026-12-12T19:01:14+0000",
       "tipo": "VIDEO",
-      "a": 60,
-      "v": 65
+      "a": 65,
+      "v": 70
     },
     "18119449712026490": {
       "t": "2026-12-12T21:01:35+0000",
       "tipo": "IMAGE",
-      "a": 33,
-      "v": 38
+      "a": 42,
+      "v": 45
+    },
+    "17890466385690714": {
+      "t": "2026-12-13T00:00:18+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1812,12 +1818,12 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-12T23:02:10.349Z"
+    "el": "2026-12-13T00:00:46.055Z"
   },
   "res30": {
     "reach": 2052,
-    "views": 20051,
-    "profile_views": 76,
+    "views": 20074,
+    "profile_views": 77,
     "accounts_engaged": 55
   },
   "posts": [
@@ -1829,8 +1835,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
-      "reach": 22,
-      "views": 44,
+      "reach": 23,
+      "views": 46,
       "saved": 0,
       "shares": 0
     },
@@ -1881,8 +1887,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cortar hierbas finitas o preparar la cena sin renegar con las herramientas es posible cuando tenés el elemento justo en la mesada de la cocina 🌿\n\nTe esperamos en Maipú 175, Agencia Albor, para que te lleves esta tijera que no puede faltar en tu casa.\n\nComentá TIJERA y te pasamos toda la info para que la reserves antes de que vuele.\n\n#soklingen #utensillosdecocina #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 28,
-      "views": 47,
+      "reach": 29,
+      "views": 48,
       "saved": 0,
       "shares": 0
     },
@@ -1894,7 +1900,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás cuando levantabas la espada gritando esa frase que le ganaba a cualquier tarde aburrida en el living de casa? ⚔️\n\nLos héroes y villanos de Eternia que marcaron una época vuelven en\n una edición de lujo para que los sumes a tu repisa o le des una sorpresa única a alguien que creció con ellos. \n\nCada entrega trae una figura oficial impecable acompañada por un fascículo imperdible con fichas técnicas, bocetos originales y toda la historia secreta del universo Eternia para coleccionar. 📖✨\n\nEl recorrido arranca con He-Man y sigue con personajes icónicos como Skeletor, Prince Adam, Orko, Teela, Beast Man y muchos más que ya podés encargar. \n\nSumá un viaje directo a la infancia o armá el mejor regalo de todos pasando a encargar el tuyo por Maipú 175, Agencia Albor. \n\nComentá PODER y te pasamos toda la info para que no te quedes sin el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#mastersoftheuniverse #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 34,
+      "reach": 35,
       "views": 55,
       "saved": 0,
       "shares": 0
@@ -3460,7 +3466,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-12T23:02:15.265Z",
+  "actualizado": "2026-12-13T00:00:53.737Z",
   "aud": {
     "edad": [
       {
