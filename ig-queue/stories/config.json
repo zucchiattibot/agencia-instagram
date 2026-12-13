@@ -611,13 +611,6 @@
       "tipo": "video",
       "nombre": "coleccionesclarin-2026-12-11.mp4",
       "origen": "rcmxjd5ef39558ei"
-    },
-    {
-      "id": "mxjfv0nx285",
-      "media": "ig-queue/stories/pool-p/mxjfv0nx285.mp4",
-      "tipo": "video",
-      "nombre": "coleccioneslanacion-2026-12-11.mp4",
-      "origen": "rcmxjeygamo3gjlw"
     }
   ],
   "autoNuevas": true,
@@ -783,7 +776,8 @@
     "rcmvqqgjigs4t5n3",
     "rcmwcics0dh3xbu3",
     "rcmxaias08c5hoqo",
-    "rcmx96gkh1g5ui5e"
+    "rcmx96gkh1g5ui5e",
+    "rcmxjeygamo3gjlw"
   ],
   "rotar": {
     "ids": [
@@ -1016,6 +1010,7 @@
     "rcmw4z6257c7gmcn",
     "rcmvqqgjigs4t5n3",
     "rcmxaias08c5hoqo",
-    "rcmx96gkh1g5ui5e"
+    "rcmx96gkh1g5ui5e",
+    "rcmxjeygamo3gjlw"
   ]
 }
