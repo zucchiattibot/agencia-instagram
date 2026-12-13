@@ -1725,32 +1725,32 @@
     "18115777676525254": {
       "t": "2026-12-12T12:01:42+0000",
       "tipo": "IMAGE",
-      "a": 124,
-      "v": 148
+      "a": 129,
+      "v": 149
     },
     "17917790469486180": {
       "t": "2026-12-12T19:01:14+0000",
       "tipo": "VIDEO",
-      "a": 83,
-      "v": 88
+      "a": 87,
+      "v": 92
     },
     "18119449712026490": {
       "t": "2026-12-12T21:01:35+0000",
       "tipo": "IMAGE",
-      "a": 61,
-      "v": 64
+      "a": 67,
+      "v": 76
     },
     "17890466385690714": {
       "t": "2026-12-13T00:00:18+0000",
       "tipo": "VIDEO",
-      "a": 35,
-      "v": 40
+      "a": 42,
+      "v": 49
     },
     "18094071356254826": {
       "t": "2026-12-13T00:02:01+0000",
       "tipo": "VIDEO",
-      "a": 30,
-      "v": 33
+      "a": 41,
+      "v": 43
     }
   },
   "seguidores": {
@@ -1816,7 +1816,8 @@
     "2026-12-09": 1404,
     "2026-12-10": 1404,
     "2026-12-11": 1404,
-    "2026-12-12": 1404
+    "2026-12-12": 1404,
+    "2026-12-13": 1404
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -1824,11 +1825,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-13T02:01:31.100Z"
+    "el": "2026-12-13T03:01:34.110Z"
   },
   "res30": {
-    "reach": 2052,
-    "views": 20201,
+    "reach": 2055,
+    "views": 20248,
     "profile_views": 77,
     "accounts_engaged": 55
   },
@@ -1841,7 +1842,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
-      "reach": 24,
+      "reach": 26,
       "views": 48,
       "saved": 0,
       "shares": 0
@@ -1881,7 +1882,7 @@
       "comments_count": 0,
       "caption": "Para los que todavía guardan la aguja como oro y disfrutan escuchar los discos como antes, tenemos una selección imperdible de vinilos de rock nacional, Madonna y David Bowie 🎶\n\nPasá a elegir el tuyo por Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#vinilosderock #davidbowie #madonna #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 27,
-      "views": 79,
+      "views": 80,
       "saved": 0,
       "shares": 0
     },
@@ -3472,7 +3473,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-13T02:01:37.448Z",
+  "actualizado": "2026-12-13T03:01:39.826Z",
   "aud": {
     "edad": [
       {
@@ -4359,6 +4360,10 @@
     "2026-12-11": {
       "a": 374,
       "v": 837
+    },
+    "2026-12-12": {
+      "a": 180,
+      "v": 579
     }
   }
 }
