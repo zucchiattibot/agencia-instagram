@@ -1743,32 +1743,38 @@
     "17890466385690714": {
       "t": "2026-12-13T00:00:18+0000",
       "tipo": "VIDEO",
-      "a": 132,
-      "v": 141
+      "a": 135,
+      "v": 143
     },
     "18094071356254826": {
       "t": "2026-12-13T00:02:01+0000",
       "tipo": "VIDEO",
-      "a": 130,
-      "v": 138
+      "a": 133,
+      "v": 139
     },
     "18032711153869975": {
       "t": "2026-12-13T11:01:34+0000",
       "tipo": "IMAGE",
-      "a": 119,
-      "v": 126
+      "a": 122,
+      "v": 129
     },
     "17963742765015507": {
       "t": "2026-12-13T16:01:31+0000",
       "tipo": "IMAGE",
-      "a": 67,
-      "v": 80
+      "a": 78,
+      "v": 87
     },
     "18494249134115809": {
       "t": "2026-12-13T19:01:44+0000",
       "tipo": "IMAGE",
-      "a": 20,
-      "v": 27
+      "a": 39,
+      "v": 41
+    },
+    "18061608830657509": {
+      "t": "2026-12-13T21:01:30+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1843,11 +1849,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-13T20:01:28.456Z"
+    "el": "2026-12-13T21:01:41.450Z"
   },
   "res30": {
     "reach": 2049,
-    "views": 20247,
+    "views": 20297,
     "profile_views": 75,
     "accounts_engaged": 54
   },
@@ -1912,8 +1918,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Cortar hierbas finitas o preparar la cena sin renegar con las herramientas es posible cuando tenés el elemento justo en la mesada de la cocina 🌿\n\nTe esperamos en Maipú 175, Agencia Albor, para que te lleves esta tijera que no puede faltar en tu casa.\n\nComentá TIJERA y te pasamos toda la info para que la reserves antes de que vuele.\n\n#soklingen #utensillosdecocina #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 37,
-      "views": 58,
+      "reach": 38,
+      "views": 59,
       "saved": 0,
       "shares": 0
     },
@@ -1952,7 +1958,7 @@
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 28,
-      "views": 71,
+      "views": 73,
       "saved": 0,
       "shares": 0
     },
@@ -1964,8 +1970,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Quién dijo que hacer\n un flan perfecto es cuestión de suerte y no de tener el molde indicado? 🍮 Pasate por Maipú 175, Agencia Albor, llevate la flanera de silicona premium y preparate para desmoldar sin renegar nunca más. \n\nComentá FLAN y te la reservamos en el momento.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 30,
-      "views": 59,
+      "reach": 31,
+      "views": 60,
       "saved": 0,
       "shares": 0
     },
@@ -3491,7 +3497,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-13T20:01:35.018Z",
+  "actualizado": "2026-12-13T21:01:46.716Z",
   "aud": {
     "edad": [
       {
