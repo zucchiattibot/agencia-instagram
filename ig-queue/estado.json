@@ -5,7 +5,8 @@
     "2026-12-13 07:15": "ok",
     "2026-12-13 13:00": "ok",
     "2026-12-13 15:15": "ok",
-    "2026-12-13 17:15": "ok"
+    "2026-12-13 17:15": "ok",
+    "2026-12-13 20:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -79,20 +80,23 @@
     "mxi4yo3vwyo",
     "mxityte79a0",
     "mxi4ye16d8h",
-    "mxf5xxif2wg"
+    "mxf5xxif2wg",
+    "mxfeqlzthp7"
   ],
-  "statsEl": "2026-12-13T22:01:38.283Z",
+  "statsEl": "2026-12-13T23:01:47.738Z",
   "stUltima": {
-    "cuando": "2026-12-13T21:01:39.633Z",
-    "franja": "17:15",
+    "cuando": "2026-12-13T23:01:41.764Z",
+    "franja": "20:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-13T22:01:29.016Z",
+    "cuando": "2026-12-13T23:01:28.691Z",
     "cola": 74,
     "enRepo": 74,
-    "pendientes": []
+    "pendientes": [
+      "20:00"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -164,7 +168,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwclosdvzhb8ry-ig": "2026-11-13T22:01:45.976Z",
       "mrcmwfq9bj2qcprdz-ig": "2026-11-14T14:02:10.091Z",
       "mrcmwezr7g7je100z-ig": "2026-11-15T01:01:59.057Z",
       "mrcmwc3g3lahafrpk-ig": "2026-11-18T01:01:42.577Z",
@@ -240,7 +243,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-13 16:30": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -398,7 +403,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (12:45) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxf5xxif2wg",
+  "stUltimaId": "mxfeqlzthp7",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
@@ -471,13 +476,15 @@
     "mxi4yo3vwyo": "2026-12-13T11:01:42.593Z",
     "mxityte79a0": "2026-12-13T16:01:38.207Z",
     "mxi4ye16d8h": "2026-12-13T19:01:54.219Z",
-    "mxf5xxif2wg": "2026-12-13T21:01:39.633Z"
+    "mxf5xxif2wg": "2026-12-13T21:01:39.633Z",
+    "mxfeqlzthp7": "2026-12-13T23:01:41.764Z"
   },
   "stUsadosDia": {
     "mxi4yo3vwyo": "2026-12-13",
     "mxityte79a0": "2026-12-13",
     "mxi4ye16d8h": "2026-12-13",
-    "mxf5xxif2wg": "2026-12-13"
+    "mxf5xxif2wg": "2026-12-13",
+    "mxfeqlzthp7": "2026-12-13"
   },
   "autoBase": {
     "feed-fb/config.json": {
