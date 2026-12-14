@@ -1755,25 +1755,25 @@
     "18032711153869975": {
       "t": "2026-12-13T11:01:34+0000",
       "tipo": "IMAGE",
-      "a": 162,
-      "v": 180
+      "a": 163,
+      "v": 181
     },
     "17963742765015507": {
       "t": "2026-12-13T16:01:31+0000",
       "tipo": "IMAGE",
-      "a": 124,
+      "a": 126,
       "v": 138
     },
     "18494249134115809": {
       "t": "2026-12-13T19:01:44+0000",
       "tipo": "IMAGE",
-      "a": 110,
-      "v": 113
+      "a": 111,
+      "v": 114
     },
     "18061608830657509": {
       "t": "2026-12-13T21:01:30+0000",
       "tipo": "IMAGE",
-      "a": 95,
+      "a": 96,
       "v": 101
     },
     "17933306550185629": {
@@ -1856,11 +1856,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-14T09:01:37.661Z"
+    "el": "2026-12-14T10:01:27.126Z"
   },
   "res30": {
     "reach": 1892,
-    "views": 20035,
+    "views": 20046,
     "profile_views": 71,
     "accounts_engaged": 50
   },
@@ -1900,7 +1900,7 @@
       "comments_count": 0,
       "caption": "Volver a ver esa abrazo y sentir otra vez esa locura hermosa que nos hizo gritar a todos 🇦🇷✨ Mirá este momento y reviví cada segundo de la gloria eterna. ¿Cuál fue el partido que más sufriste del Mundial? Reservalo ya por WhatsApp o pasá a buscarlo por Maipú 175, Agencia Albor.\n#lionelmessi #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 133,
-      "views": 149,
+      "views": 150,
       "saved": 0,
       "shares": 0
     },
@@ -3504,7 +3504,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-14T09:01:43.077Z",
+  "actualizado": "2026-12-14T10:01:32.403Z",
   "aud": {
     "edad": [
       {
@@ -3658,13 +3658,25 @@
     "ciudades": [
       {
         "d": [
+          "Villa Adelina, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Merlo, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Suipacha, Buenos Aires"
+          "Temuco, Araucanía Region"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Santa Ana, Corrientes"
         ],
         "v": 1
       },
@@ -3688,19 +3700,13 @@
       },
       {
         "d": [
-          "Guatire, Miranda (state)"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "San Luis, San Luis"
         ],
         "v": 2
       },
       {
         "d": [
-          "Lagos, Lagos State"
+          "Junín, Mendoza"
         ],
         "v": 1
       },
@@ -3714,7 +3720,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 53
+        "v": 54
       },
       {
         "d": [
@@ -3727,6 +3733,12 @@
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
+      },
+      {
+        "d": [
+          "Colonia San Bartolomé, Córdoba"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3750,13 +3762,7 @@
         "d": [
           "Buenos Aires, Ciudad Autónoma de Buenos Aires"
         ],
-        "v": 29
-      },
-      {
-        "d": [
-          "Elsmere, Delaware"
-        ],
-        "v": 1
+        "v": 28
       },
       {
         "d": [
@@ -3784,7 +3790,7 @@
       },
       {
         "d": [
-          "Ciudadela, Buenos Aires"
+          "Munro, Buenos Aires"
         ],
         "v": 1
       },
@@ -3796,27 +3802,15 @@
       },
       {
         "d": [
-          "Panama City, Panamá Province"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
           "González Catán, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Necochea, Buenos Aires"
+          "Panama City, Panamá Province"
         ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Talca, Maule Region"
-        ],
-        "v": 1
+        "v": 2
       },
       {
         "d": [
@@ -3826,7 +3820,7 @@
       },
       {
         "d": [
-          "Remedios de Escalada de San Martín, Buenos Aires"
+          "Villa Leloir, Buenos Aires"
         ],
         "v": 1
       },
@@ -3858,13 +3852,7 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 17
-      },
-      {
-        "d": [
-          "Los Toldos, Buenos Aires"
-        ],
-        "v": 1
+        "v": 15
       },
       {
         "d": [
@@ -3913,6 +3901,18 @@
           "Rosario, Santa Fe"
         ],
         "v": 4
+      },
+      {
+        "d": [
+          "San Vicente, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Los Cóndores, Córdoba"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4025,7 +4025,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-13T13:01:41.611Z"
+    "el": "2026-12-14T10:01:30.059Z"
   },
   "dias": {
     "2026-10-11": {
