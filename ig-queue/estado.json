@@ -83,7 +83,7 @@
     "mxf5xxif2wg",
     "mxfeqlzthp7"
   ],
-  "statsEl": "2026-12-13T23:01:47.738Z",
+  "statsEl": "2026-12-14T00:01:38.991Z",
   "stUltima": {
     "cuando": "2026-12-13T23:01:41.764Z",
     "franja": "20:00",
@@ -91,12 +91,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-13T23:01:28.691Z",
+    "cuando": "2026-12-14T00:01:30.041Z",
     "cola": 74,
     "enRepo": 74,
-    "pendientes": [
-      "20:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
