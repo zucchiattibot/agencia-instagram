@@ -1767,32 +1767,32 @@
     "18494249134115809": {
       "t": "2026-12-13T19:01:44+0000",
       "tipo": "IMAGE",
-      "a": 137,
-      "v": 141
+      "a": 140,
+      "v": 146
     },
     "18061608830657509": {
       "t": "2026-12-13T21:01:30+0000",
       "tipo": "IMAGE",
-      "a": 124,
-      "v": 130
+      "a": 125,
+      "v": 131
     },
     "17933306550185629": {
       "t": "2026-12-13T23:01:33+0000",
       "tipo": "IMAGE",
-      "a": 114,
-      "v": 124
+      "a": 115,
+      "v": 125
     },
     "18114373025640030": {
       "t": "2026-12-14T10:57:57+0000",
       "tipo": "IMAGE",
-      "a": 59,
-      "v": 62
+      "a": 64,
+      "v": 68
     },
     "18081873125447127": {
       "t": "2026-12-14T12:55:38+0000",
       "tipo": "IMAGE",
-      "a": 41,
-      "v": 51
+      "a": 49,
+      "v": 59
     }
   },
   "seguidores": {
@@ -1868,11 +1868,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-14T16:01:40.685Z"
+    "el": "2026-12-14T17:01:45.295Z"
   },
   "res30": {
-    "reach": 1897,
-    "views": 20291,
+    "reach": 1900,
+    "views": 20317,
     "profile_views": 71,
     "accounts_engaged": 50
   },
@@ -1886,7 +1886,7 @@
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
       "reach": 39,
-      "views": 66,
+      "views": 67,
       "saved": 0,
       "shares": 0
     },
@@ -1899,7 +1899,7 @@
       "comments_count": 0,
       "caption": "El olorcito a pan recién horneado te transporta directo a la mesa familiar de los domingos. 🥖 Pasá a buscar el tuyo por Maipú 175, Agencia Albor. ¿Cuál es tu favorito para arrancar el día?\n#panaderia #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 145,
-      "views": 172,
+      "views": 173,
       "saved": 0,
       "shares": 0
     },
@@ -1964,7 +1964,7 @@
       "comments_count": 0,
       "caption": "¿Tenés ganas de revivir la emoción de abrir una carta escrita a mano y sellada con lacre? ✉️ Sentí la intriga de descubrir historias secretas y detalles de época que parecen sacados de otra vida. \n\nGuardá la tuya pasándo por Maipú 175, Agencia Albor. \n\n#cartasantiguas #planeta #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 30,
-      "views": 44,
+      "views": 45,
       "saved": 0,
       "shares": 0
     },
@@ -3516,7 +3516,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-14T16:01:48.163Z",
+  "actualizado": "2026-12-14T17:01:50.672Z",
   "aud": {
     "edad": [
       {
