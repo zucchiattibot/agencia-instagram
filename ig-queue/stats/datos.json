@@ -1785,20 +1785,20 @@
     "18114373025640030": {
       "t": "2026-12-14T10:57:57+0000",
       "tipo": "IMAGE",
-      "a": 102,
-      "v": 109
+      "a": 107,
+      "v": 114
     },
     "18081873125447127": {
       "t": "2026-12-14T12:55:38+0000",
       "tipo": "IMAGE",
-      "a": 89,
-      "v": 102
+      "a": 94,
+      "v": 107
     },
     "18444100717181101": {
       "t": "2026-12-14T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 37,
-      "v": 45
+      "a": 49,
+      "v": 55
     }
   },
   "seguidores": {
@@ -1866,21 +1866,21 @@
     "2026-12-11": 1404,
     "2026-12-12": 1404,
     "2026-12-13": 1404,
-    "2026-12-14": 1404
+    "2026-12-14": 1405
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1404,
+    "followers_count": 1405,
     "follows_count": 669,
     "media_count": 710,
     "id": "28888466970748824",
-    "el": "2026-12-14T22:01:37.981Z"
+    "el": "2026-12-14T23:02:02.119Z"
   },
   "res30": {
-    "reach": 1902,
-    "views": 20495,
-    "profile_views": 71,
-    "accounts_engaged": 51
+    "reach": 2022,
+    "views": 20656,
+    "profile_views": 72,
+    "accounts_engaged": 57
   },
   "posts": [
     {
@@ -1888,12 +1888,12 @@
       "timestamp": "2026-12-14T21:02:47+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dg8X4ZOhvV8/",
-      "like_count": 3,
+      "like_count": 5,
       "comments_count": 0,
       "caption": "Aquellos años donde poner un disco en la bandeja era todo un ritual de domingo 🎸 Sentir la voz de Bowie en ese vinilo impecable te devuelve directo a esa época. Maipú 175, Agencia Albor, Maipú 175.\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 5,
-      "views": 46,
-      "saved": 1,
+      "reach": 125,
+      "views": 139,
+      "saved": 2,
       "shares": 0
     },
     {
@@ -1979,11 +1979,11 @@
       "timestamp": "2026-12-10T01:01:57+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgv7Rr0h16X/",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "caption": "¿Tenés ganas de revivir la emoción de abrir una carta escrita a mano y sellada con lacre? ✉️ Sentí la intriga de descubrir historias secretas y detalles de época que parecen sacados de otra vida. \n\nGuardá la tuya pasándo por Maipú 175, Agencia Albor. \n\n#cartasantiguas #planeta #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 30,
-      "views": 45,
+      "views": 46,
       "saved": 0,
       "shares": 0
     },
@@ -3535,7 +3535,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-14T22:01:42.731Z",
+  "actualizado": "2026-12-14T23:02:08.165Z",
   "aud": {
     "edad": [
       {

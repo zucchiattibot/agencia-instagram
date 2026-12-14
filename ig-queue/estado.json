@@ -42,7 +42,7 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-14T22:01:42.731Z",
+  "statsEl": "2026-12-14T23:02:08.165Z",
   "stUltima": {
     "cuando": "2026-12-14T20:02:56.917Z",
     "franja": "17:00",
@@ -50,9 +50,9 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-14T22:01:36.888Z",
-    "cola": 34,
-    "enRepo": 34,
+    "cuando": "2026-12-14T23:01:37.170Z",
+    "cola": 35,
+    "enRepo": 35,
     "pendientes": []
   },
   "fdig": {
@@ -176,7 +176,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 4 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 5 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-14",
@@ -205,7 +205,8 @@
   "fdfb": {
     "franjas": {
       "2026-12-14 08:00": "omitida",
-      "2026-12-14 17:45": "ok"
+      "2026-12-14 17:45": "ok",
+      "2026-12-14 20:00": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
@@ -269,11 +270,12 @@
       "mrcmxhnqivjct8cet-fb",
       "mrcmxjd5ef39558ei-fb",
       "mrcmxhv89jt2x7pwa-fb",
-      "mrcmw86h3db6rewoh-fb"
+      "mrcmw86h3db6rewoh-fb",
+      "mrcmxntj70vted2f4-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-14T21:02:58.883Z",
-      "franja": "17:45",
+      "cuando": "2026-12-14T23:02:01.285Z",
+      "franja": "20:00",
       "ok": 1,
       "fallos": 0
     },
@@ -320,10 +322,12 @@
       "mrcmxhnqivjct8cet-fb": "2026-12-11T02:01:42.359Z",
       "mrcmxjd5ef39558ei-fb": "2026-12-11T23:02:24.751Z",
       "mrcmxhv89jt2x7pwa-fb": "2026-12-12T23:02:09.124Z",
-      "mrcmw86h3db6rewoh-fb": "2026-12-14T21:02:58.882Z"
+      "mrcmw86h3db6rewoh-fb": "2026-12-14T21:02:58.882Z",
+      "mrcmxntj70vted2f4-fb": "2026-12-14T23:02:01.284Z"
     },
     "usadosDia": {
-      "mrcmw86h3db6rewoh-fb": "2026-12-14"
+      "mrcmw86h3db6rewoh-fb": "2026-12-14",
+      "mrcmxntj70vted2f4-fb": "2026-12-14"
     },
     "carga": {
       "nivel": 0,
@@ -332,8 +336,8 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 5 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:15.",
-    "ultimaProv": "Clarín",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 6 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:15.",
+    "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-14",
       "h": "08:00",
