@@ -81,7 +81,7 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-14T12:01:39.735Z",
+  "statsEl": "2026-12-14T13:01:36.479Z",
   "stUltima": {
     "cuando": "2026-12-14T12:55:47.675Z",
     "franja": "09:15",
@@ -89,12 +89,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-14T12:55:30.283Z",
+    "cuando": "2026-12-14T13:01:28.263Z",
     "cola": 74,
     "enRepo": 74,
-    "pendientes": [
-      "09:15"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},
