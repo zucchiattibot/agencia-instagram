@@ -1779,26 +1779,26 @@
     "17933306550185629": {
       "t": "2026-12-13T23:01:33+0000",
       "tipo": "IMAGE",
-      "a": 122,
-      "v": 134
+      "a": 125,
+      "v": 137
     },
     "18114373025640030": {
       "t": "2026-12-14T10:57:57+0000",
       "tipo": "IMAGE",
-      "a": 88,
-      "v": 94
+      "a": 94,
+      "v": 100
     },
     "18081873125447127": {
       "t": "2026-12-14T12:55:38+0000",
       "tipo": "IMAGE",
-      "a": 74,
-      "v": 88
+      "a": 80,
+      "v": 94
     },
     "18444100717181101": {
       "t": "2026-12-14T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 0,
-      "v": 0
+      "a": 17,
+      "v": 22
     }
   },
   "seguidores": {
@@ -1872,17 +1872,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 669,
-    "media_count": 709,
+    "media_count": 710,
     "id": "28888466970748824",
-    "el": "2026-12-14T20:02:59.146Z"
+    "el": "2026-12-14T21:02:59.956Z"
   },
   "res30": {
     "reach": 1902,
-    "views": 20397,
+    "views": 20441,
     "profile_views": 71,
-    "accounts_engaged": 50
+    "accounts_engaged": 51
   },
   "posts": [
+    {
+      "id": "18136203739606385",
+      "timestamp": "2026-12-14T21:02:47+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dg8X4ZOhvV8/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Aquellos años donde poner un disco en la bandeja era todo un ritual de domingo 🎸 Sentir la voz de Bowie en ese vinilo impecable te devuelve directo a esa época. Maipú 175, Agencia Albor, Maipú 175.\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18135709033687963",
       "timestamp": "2026-12-12T15:01:36+0000",
@@ -3522,7 +3535,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-14T20:03:04.672Z",
+  "actualizado": "2026-12-14T21:03:04.768Z",
   "aud": {
     "edad": [
       {
