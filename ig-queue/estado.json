@@ -1,7 +1,9 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {},
+  "stFranjas": {
+    "2026-12-14 07:15": "ok"
+  },
   "stUsados": [
     "mvig7p62n3p",
     "mvjo0vz4xbo",
@@ -75,20 +77,23 @@
     "mxityte79a0",
     "mxi4ye16d8h",
     "mxf5xxif2wg",
-    "mxfeqlzthp7"
+    "mxfeqlzthp7",
+    "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-14T10:01:32.403Z",
+  "statsEl": "2026-12-14T10:58:11.508Z",
   "stUltima": {
-    "cuando": "2026-12-13T23:01:41.764Z",
-    "franja": "20:00",
+    "cuando": "2026-12-14T10:58:04.124Z",
+    "franja": "07:15",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-14T10:01:25.743Z",
+    "cuando": "2026-12-14T10:57:50.295Z",
     "cola": 74,
     "enRepo": 74,
-    "pendientes": []
+    "pendientes": [
+      "07:15"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -384,7 +389,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxfeqlzthp7",
+  "stUltimaId": "mxi4yrphoxi",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
@@ -458,9 +463,12 @@
     "mxityte79a0": "2026-12-13T16:01:38.207Z",
     "mxi4ye16d8h": "2026-12-13T19:01:54.219Z",
     "mxf5xxif2wg": "2026-12-13T21:01:39.633Z",
-    "mxfeqlzthp7": "2026-12-13T23:01:41.764Z"
+    "mxfeqlzthp7": "2026-12-13T23:01:41.764Z",
+    "mxi4yrphoxi": "2026-12-14T10:58:04.124Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mxi4yrphoxi": "2026-12-14"
+  },
   "autoBase": {
     "feed-fb/config.json": {
       "t": "2026-12-02T20:02:31.154Z",
