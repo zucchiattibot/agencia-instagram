@@ -77,7 +77,7 @@
     "mxf5xxif2wg",
     "mxfeqlzthp7"
   ],
-  "statsEl": "2026-12-14T06:02:59.704Z",
+  "statsEl": "2026-12-14T07:01:35.957Z",
   "stUltima": {
     "cuando": "2026-12-13T23:01:41.764Z",
     "franja": "20:00",
@@ -85,7 +85,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-14T06:01:30.936Z",
+    "cuando": "2026-12-14T07:01:29.401Z",
     "cola": 74,
     "enRepo": 74,
     "pendientes": []
@@ -383,7 +383,7 @@
     ],
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
-  "errorStats": "An unexpected error has occurred. Please retry your request later. (código 2) | facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
+  "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "mxfeqlzthp7",
   "stPublicadoEn": {
     "mvjo13ej29y": "2026-11-23T10:38:26.981Z",
