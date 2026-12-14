@@ -1773,26 +1773,32 @@
     "18061608830657509": {
       "t": "2026-12-13T21:01:30+0000",
       "tipo": "IMAGE",
-      "a": 128,
-      "v": 137
+      "a": 132,
+      "v": 140
     },
     "17933306550185629": {
       "t": "2026-12-13T23:01:33+0000",
       "tipo": "IMAGE",
-      "a": 119,
-      "v": 132
+      "a": 122,
+      "v": 134
     },
     "18114373025640030": {
       "t": "2026-12-14T10:57:57+0000",
       "tipo": "IMAGE",
-      "a": 78,
-      "v": 85
+      "a": 88,
+      "v": 94
     },
     "18081873125447127": {
       "t": "2026-12-14T12:55:38+0000",
       "tipo": "IMAGE",
-      "a": 68,
-      "v": 81
+      "a": 74,
+      "v": 88
+    },
+    "18444100717181101": {
+      "t": "2026-12-14T20:02:09+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1868,11 +1874,11 @@
     "follows_count": 669,
     "media_count": 709,
     "id": "28888466970748824",
-    "el": "2026-12-14T19:01:32.915Z"
+    "el": "2026-12-14T20:02:59.146Z"
   },
   "res30": {
-    "reach": 1900,
-    "views": 20368,
+    "reach": 1902,
+    "views": 20397,
     "profile_views": 71,
     "accounts_engaged": 50
   },
@@ -1950,8 +1956,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te acordás cuando levantabas la espada gritando esa frase que le ganaba a cualquier tarde aburrida en el living de casa? ⚔️\n\nLos héroes y villanos de Eternia que marcaron una época vuelven en\n una edición de lujo para que los sumes a tu repisa o le des una sorpresa única a alguien que creció con ellos. \n\nCada entrega trae una figura oficial impecable acompañada por un fascículo imperdible con fichas técnicas, bocetos originales y toda la historia secreta del universo Eternia para coleccionar. 📖✨\n\nEl recorrido arranca con He-Man y sigue con personajes icónicos como Skeletor, Prince Adam, Orko, Teela, Beast Man y muchos más que ya podés encargar. \n\nSumá un viaje directo a la infancia o armá el mejor regalo de todos pasando a encargar el tuyo por Maipú 175, Agencia Albor. \n\nComentá PODER y te pasamos toda la info para que no te quedes sin el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#mastersoftheuniverse #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 37,
-      "views": 62,
+      "reach": 38,
+      "views": 63,
       "saved": 0,
       "shares": 0
     },
@@ -3516,7 +3522,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-14T19:01:38.258Z",
+  "actualizado": "2026-12-14T20:03:04.672Z",
   "aud": {
     "edad": [
       {
