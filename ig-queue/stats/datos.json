@@ -1779,26 +1779,26 @@
     "17933306550185629": {
       "t": "2026-12-13T23:01:33+0000",
       "tipo": "IMAGE",
-      "a": 125,
-      "v": 137
+      "a": 130,
+      "v": 143
     },
     "18114373025640030": {
       "t": "2026-12-14T10:57:57+0000",
       "tipo": "IMAGE",
-      "a": 94,
-      "v": 100
+      "a": 102,
+      "v": 109
     },
     "18081873125447127": {
       "t": "2026-12-14T12:55:38+0000",
       "tipo": "IMAGE",
-      "a": 80,
-      "v": 94
+      "a": 89,
+      "v": 102
     },
     "18444100717181101": {
       "t": "2026-12-14T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 17,
-      "v": 22
+      "a": 37,
+      "v": 45
     }
   },
   "seguidores": {
@@ -1874,11 +1874,11 @@
     "follows_count": 669,
     "media_count": 710,
     "id": "28888466970748824",
-    "el": "2026-12-14T21:02:59.956Z"
+    "el": "2026-12-14T22:01:37.981Z"
   },
   "res30": {
     "reach": 1902,
-    "views": 20441,
+    "views": 20495,
     "profile_views": 71,
     "accounts_engaged": 51
   },
@@ -1888,12 +1888,12 @@
       "timestamp": "2026-12-14T21:02:47+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dg8X4ZOhvV8/",
-      "like_count": 0,
+      "like_count": 3,
       "comments_count": 0,
       "caption": "Aquellos años donde poner un disco en la bandeja era todo un ritual de domingo 🎸 Sentir la voz de Bowie en ese vinilo impecable te devuelve directo a esa época. Maipú 175, Agencia Albor, Maipú 175.\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
-      "saved": 0,
+      "reach": 5,
+      "views": 46,
+      "saved": 1,
       "shares": 0
     },
     {
@@ -3535,7 +3535,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-14T21:03:04.768Z",
+  "actualizado": "2026-12-14T22:01:42.731Z",
   "aud": {
     "edad": [
       {
