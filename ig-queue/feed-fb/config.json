@@ -1108,6 +1108,34 @@
       "shas": [
         "a23fea2f29ba2ef41807811770b7b6da7f204a55"
       ]
+    },
+    {
+      "id": "mrcmxokcdfbntyea2-fb",
+      "matId": "rcmxokcdfbntyea2",
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmxokcdfbntyea2.jpg",
+      "caption": "¿Todavía dando vueltas con\n los regalos de Navidad? 🎄 Deslizá el carrusel y mirá todo lo que tenemos para elegir: el vinilo de The Rolling Stones para los fanáticos del rock, el set de ollas y cacerolas ideales para renovar la cocina, y las tiernas figuras de Hello Kitty que enamoran a grandes y chicos. Pasá a buscarlos por Maipú 175, Agencia Albor.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1797330874112,
+      "prov": "Clarin",
+      "medias": [
+        "ig-queue/feed/media/rcmxokcdfbntyea2.jpg",
+        "ig-queue/feed/media/rcmxokcmuekfyd4h.jpg",
+        "ig-queue/feed/media/rcmxokcz4wve9e5z.jpg",
+        "ig-queue/feed/media/rcmxokd9cmja7rfc.jpg"
+      ],
+      "matIds": [
+        "rcmxokcdfbntyea2",
+        "rcmxokcmuekfyd4h",
+        "rcmxokcz4wve9e5z",
+        "rcmxokd9cmja7rfc"
+      ],
+      "shas": [
+        "614aa80cd038aeb81f8cedf03bb0315cb1396f9e",
+        "1f5eee536a7351e61bbe099768b0270ee86aa402",
+        "7c958afec920ea7f5d64f64fe4e296e9e89781cd",
+        "2cfafe484d47f142789290a65ef0f0e0de591255"
+      ]
     }
   ],
   "publicadas": [
@@ -1183,8 +1211,7 @@
     "rcmvkz2tgsn2keeu",
     "rcmvk22hky3wautu",
     "rcmvjhi1vvlousc8",
-    "rcmvci9gcg9fb3h3",
-    "rcmxokd9cmja7rfc"
+    "rcmvci9gcg9fb3h3"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
