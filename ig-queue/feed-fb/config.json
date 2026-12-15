@@ -1108,6 +1108,43 @@
       "shas": [
         "e199cc823e3dabd8b6f8c271ec6ec6779eda67d0"
       ]
+    },
+    {
+      "id": "mrcmxot6rqjpm1x66-fb",
+      "matId": "rcmxot6rqjpm1x66",
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmxot6rqjpm1x66.jpg",
+      "caption": "Sumá ese sonido único al living de tu casa con los vinilos que tenemos disponibles: desde los clásicos eternos de David Bowie y The Rolling Stones hasta lo mejor del rock nacional de Charly García, Serú Girán, Los Redondos, La Renga y Attaque 77. Deslizá para ver todas las placas, elegí la tuya y escribinos por mensaje privado para coordinar el envío. Te esperamos en Maipú 175, Agencia Albor\n, Agencia Albor.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1797345770053,
+      "prov": "La Nacion",
+      "medias": [
+        "ig-queue/feed/media/rcmxot6rqjpm1x66.jpg",
+        "ig-queue/feed/media/rcmxot6w2vclpxiy.jpg",
+        "ig-queue/feed/media/rcmxot718fnpw8ug.jpg",
+        "ig-queue/feed/media/rcmxot76s0vmafso.jpg",
+        "ig-queue/feed/media/rcmxot7ccgsygk4h.jpg",
+        "ig-queue/feed/media/rcmxot7l8wontr0u.jpg",
+        "ig-queue/feed/media/rcmxot7usgcvmqzs.jpg"
+      ],
+      "matIds": [
+        "rcmxot6rqjpm1x66",
+        "rcmxot6w2vclpxiy",
+        "rcmxot718fnpw8ug",
+        "rcmxot76s0vmafso",
+        "rcmxot7ccgsygk4h",
+        "rcmxot7l8wontr0u",
+        "rcmxot7usgcvmqzs"
+      ],
+      "shas": [
+        "073a8fffa6b2e2e2ad29b16d113f8f83fc438503",
+        "a9ef07c0b2f5ca694a7806c7f74dda0af2df5d9b",
+        "0a0571efbfd884072464f86042b1d9e7df0c50c6",
+        "a7860abff44c2aa07ef5ee9a587a3bd0a35bd085",
+        "a1033ba020ca4da3818adfc67a37911bb5fee875",
+        "339f98704ce95ed8af96d5f0a8b16ff1fe1b045c",
+        "6a96694feac2437d6be7f1124a495f6f1aecb123"
+      ]
     }
   ],
   "publicadas": [
