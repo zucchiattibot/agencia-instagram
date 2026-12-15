@@ -1011,32 +1011,6 @@
       "shas": [
         "a23fea2f29ba2ef41807811770b7b6da7f204a55"
       ]
-    },
-    {
-      "id": "mrcmxf4rct9q53m2o-ig",
-      "matId": "rcmxf4rct9q53m2o",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxf4rct9q53m2o.jpg",
-      "caption": "Las fiestas están a la vuelta de la esquina y resolver los regalitos de toda la familia a veces cuesta. Pensar en un detalle especial que sorprenda y perdure es clave, y las propuestas de Clarín tienen esa magia justa para estas fechas. Encontrá todas las opciones disponibles en Maipú 175, Agencia Albor. Comentá QUIERO y charlamos sobre la que más te guste para tu arbolito.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#coleccionesclarin #regalosnavideños #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1796726172349,
-      "prov": "Clarin",
-      "shas": [
-        "1f04a40633f94e9c284fa771bc154d492975f214"
-      ]
-    },
-    {
-      "id": "mrcmxes01r9b84b58-ig",
-      "matId": "rcmxes01r9b84b58",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxes01r9b84b58.jpg",
-      "caption": "Cada diciembre se repite la misma duda con los arbolitos. 🎄 A veces un buen libro, una lectura atrapante o un objeto coleccionable de primera calidad resuelven el problema en segundos y dejan a todos contentos. Te esperamos en Maipú 175, Agencia Albor, para armar ese presente que sorprende de verdad.\n\nEscribinos por WhatsApp y reservá tu ejemplar.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccionables #carloscasares #navidad\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1796726185290,
-      "prov": "Clarin",
-      "shas": [
-        "9d22c3fa6bd2dfda03c8ce78783d46b912438c17"
-      ]
     }
   ],
   "publicadas": [
@@ -1123,7 +1097,9 @@
     "rcmxokcdfbntyea2",
     "rcmxokcmuekfyd4h",
     "rcmxokcz4wve9e5z",
-    "rcmxokd9cmja7rfc"
+    "rcmxokd9cmja7rfc",
+    "rcmxf4rct9q53m2o",
+    "rcmxes01r9b84b58"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
@@ -1164,6 +1140,8 @@
     "rcmxokcdfbntyea2",
     "rcmxokcmuekfyd4h",
     "rcmxokcz4wve9e5z",
-    "rcmxokd9cmja7rfc"
+    "rcmxokd9cmja7rfc",
+    "rcmxf4rct9q53m2o",
+    "rcmxes01r9b84b58"
   ]
 }
