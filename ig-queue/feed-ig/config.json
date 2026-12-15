@@ -585,19 +585,6 @@
       ]
     },
     {
-      "id": "mrcmwvadjsia7ldj2-ig",
-      "matId": "rcmwvadjsia7ldj2",
-      "tipo": "video",
-      "fmt": "reel",
-      "media": "ig-queue/feed/media/rcmwvadjsia7ldj2.mp4",
-      "caption": "Hacerse un mimo a la tarde es más fácil cuando tenés estas magdalenas de avena, coco y dulce de leche esperándote en casa. Pasá a buscarlas por Maipú 175, Agencia Albor 🥥☕\n#carloscasares #avena #dulcedeleche\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1794575307875,
-      "prov": "Clarin",
-      "shas": [
-        "2fddadc0c36afdd67fefa91ccea5a55c26e8665b"
-      ]
-    },
-    {
       "id": "mrcmwvad6ymlh8u5z-ig",
       "matId": "rcmwvad6ymlh8u5z",
       "tipo": "image",
@@ -1112,7 +1099,8 @@
     "rcmxokcz4wve9e5z",
     "rcmxokd9cmja7rfc",
     "rcmxf4rct9q53m2o",
-    "rcmxes01r9b84b58"
+    "rcmxes01r9b84b58",
+    "rcmwvadjsia7ldj2"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
@@ -1155,6 +1143,7 @@
     "rcmxokcz4wve9e5z",
     "rcmxokd9cmja7rfc",
     "rcmxf4rct9q53m2o",
-    "rcmxes01r9b84b58"
+    "rcmxes01r9b84b58",
+    "rcmwvadjsia7ldj2"
   ]
 }
