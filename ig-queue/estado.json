@@ -1,7 +1,9 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {},
+  "stFranjas": {
+    "2026-12-15 08:00": "ok"
+  },
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -24,9 +26,7 @@
     "mxb2woxyktm",
     "mxajsupbmxt",
     "mxajt1qbftd",
-    "mxf5ycbxezr",
     "mxhv8la2vmm",
-    "mxf5y51df5f",
     "mxi4yjlcqsi",
     "mxitz0gdje4",
     "mxi4yv4swz4",
@@ -38,18 +38,20 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-15T10:01:52.149Z",
+  "statsEl": "2026-12-15T11:03:14.998Z",
   "stUltima": {
-    "cuando": "2026-12-15T00:02:41.944Z",
-    "franja": "20:15",
+    "cuando": "2026-12-15T11:03:05.751Z",
+    "franja": "08:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-15T10:01:44.237Z",
-    "cola": 35,
-    "enRepo": 35,
-    "pendientes": []
+    "cuando": "2026-12-15T11:01:37.233Z",
+    "cola": 33,
+    "enRepo": 33,
+    "pendientes": [
+      "08:00"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -103,10 +105,8 @@
       "cmxaidk9z-ig",
       "mrcmxajt9pfm82sw8-ig",
       "mrcmxew3nkvf6g9w2-ig",
-      "cmxf4xxn7-ig",
       "mrcmxg8m5dgask5nc-ig",
       "mrcmxhnqivjct8cet-ig",
-      "mrcmxhv8p7nhy3p80-ig",
       "mrcmxi0skfwr03mhy-ig",
       "mrcmxjd5ef39558ei-ig",
       "mrcmxhv89jt2x7pwa-ig",
@@ -147,10 +147,8 @@
       "cmxaidk9z-ig": "2026-12-05T15:02:09.346Z",
       "mrcmxajt9pfm82sw8-ig": "2026-12-07T00:02:21.201Z",
       "mrcmxew3nkvf6g9w2-ig": "2026-12-08T18:01:40.807Z",
-      "cmxf4xxn7-ig": "2026-12-08T23:03:20.205Z",
       "mrcmxg8m5dgask5nc-ig": "2026-12-10T01:02:03.952Z",
       "mrcmxhnqivjct8cet-ig": "2026-12-10T17:01:52.108Z",
-      "mrcmxhv8p7nhy3p80-ig": "2026-12-10T20:01:42.224Z",
       "mrcmxi0skfwr03mhy-ig": "2026-12-10T22:02:27.742Z",
       "mrcmxjd5ef39558ei-ig": "2026-12-11T20:02:08.430Z",
       "mrcmxhv89jt2x7pwa-ig": "2026-12-12T01:02:07.464Z",
@@ -348,7 +346,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwyclsje1kk",
+  "stUltimaId": "mx0k3s7ppe6",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -362,7 +360,7 @@
     "mvig7p62n3p": "2026-12-08T11:02:29.444Z",
     "mwyclsje1kk": "2026-12-15T00:02:41.944Z",
     "mx0hs9bkzh0": "2026-12-08T20:02:51.923Z",
-    "mx0k3s7ppe6": "2026-12-01T11:02:42.862Z",
+    "mx0k3s7ppe6": "2026-12-15T11:03:05.751Z",
     "mx884h9usby": "2026-12-04T23:01:49.275Z",
     "mxak271po1y": "2026-12-05T18:02:24.472Z",
     "mx9amflejyy": "2026-12-09T21:02:26.756Z",
@@ -371,9 +369,7 @@
     "mxb2woxyktm": "2026-12-06T23:01:48.032Z",
     "mxajsupbmxt": "2026-12-07T00:01:48.646Z",
     "mxajt1qbftd": "2026-12-07T11:01:54.930Z",
-    "mxf5ycbxezr": "2026-12-10T20:58:44.295Z",
     "mxhv8la2vmm": "2026-12-11T00:03:05.387Z",
-    "mxf5y51df5f": "2026-12-11T12:01:46.018Z",
     "mxi4yjlcqsi": "2026-12-11T23:01:57.544Z",
     "mxitz0gdje4": "2026-12-12T12:01:50.451Z",
     "mxi4yv4swz4": "2026-12-12T21:01:44.294Z",
@@ -385,7 +381,9 @@
     "mxfeqlzthp7": "2026-12-13T23:01:41.764Z",
     "mxi4yrphoxi": "2026-12-14T10:58:04.124Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mx0k3s7ppe6": "2026-12-15"
+  },
   "autoBase": {
     "feed-fb/config.json": {
       "t": "2026-12-02T20:02:31.154Z",
