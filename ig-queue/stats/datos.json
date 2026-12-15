@@ -1797,26 +1797,26 @@
     "18444100717181101": {
       "t": "2026-12-14T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 133,
-      "v": 143
+      "a": 137,
+      "v": 146
     },
     "18042757430654914": {
       "t": "2026-12-15T00:02:05+0000",
       "tipo": "VIDEO",
-      "a": 116,
-      "v": 126
+      "a": 120,
+      "v": 130
     },
     "18086036732549621": {
       "t": "2026-12-15T11:02:32+0000",
       "tipo": "VIDEO",
-      "a": 64,
-      "v": 78
+      "a": 73,
+      "v": 82
     },
     "18204083812383248": {
       "t": "2026-12-15T12:02:22+0000",
       "tipo": "VIDEO",
-      "a": 52,
-      "v": 57
+      "a": 61,
+      "v": 65
     }
   },
   "seguidores": {
@@ -1891,17 +1891,30 @@
     "username": "agenciaalbor",
     "followers_count": 1406,
     "follows_count": 668,
-    "media_count": 711,
+    "media_count": 712,
     "id": "28888466970748824",
-    "el": "2026-12-15T17:01:50.671Z"
+    "el": "2026-12-15T18:02:29.551Z"
   },
   "res30": {
     "reach": 2055,
-    "views": 20750,
+    "views": 20778,
     "profile_views": 73,
     "accounts_engaged": 58
   },
   "posts": [
+    {
+      "id": "18239064085323014",
+      "timestamp": "2026-12-15T18:02:22+0000",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dg-oD6_iRkB/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Hay domingos que piden a gritos un buen disco girando en la bandeja. 🎸 Descubrí los vinilos de rock de acá y de afuera que vinieron en este carrusel y llevate\n tu preferido.\n\nTe esperamos en Maipú 175, Agencia Albor, para armar tu pedido.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#therollingstones #rockargentino #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "17921964384541911",
       "timestamp": "2026-12-15T02:02:09+0000",
@@ -1910,8 +1923,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 30,
-      "views": 36,
+      "reach": 31,
+      "views": 37,
       "saved": 0,
       "shares": 0
     },
@@ -3567,7 +3580,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-15T17:01:56.129Z",
+  "actualizado": "2026-12-15T18:02:35.053Z",
   "aud": {
     "edad": [
       {
