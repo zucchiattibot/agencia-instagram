@@ -1797,26 +1797,26 @@
     "18444100717181101": {
       "t": "2026-12-14T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 122,
-      "v": 131
+      "a": 125,
+      "v": 134
     },
     "18042757430654914": {
       "t": "2026-12-15T00:02:05+0000",
       "tipo": "VIDEO",
-      "a": 103,
-      "v": 112
+      "a": 107,
+      "v": 117
     },
     "18086036732549621": {
       "t": "2026-12-15T11:02:32+0000",
       "tipo": "VIDEO",
-      "a": 37,
-      "v": 47
+      "a": 47,
+      "v": 58
     },
     "18204083812383248": {
       "t": "2026-12-15T12:02:22+0000",
       "tipo": "VIDEO",
-      "a": 21,
-      "v": 24
+      "a": 32,
+      "v": 35
     }
   },
   "seguidores": {
@@ -1885,19 +1885,19 @@
     "2026-12-12": 1404,
     "2026-12-13": 1404,
     "2026-12-14": 1405,
-    "2026-12-15": 1405
+    "2026-12-15": 1406
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1405,
-    "follows_count": 669,
+    "followers_count": 1406,
+    "follows_count": 668,
     "media_count": 711,
     "id": "28888466970748824",
-    "el": "2026-12-15T14:01:35.510Z"
+    "el": "2026-12-15T15:01:53.484Z"
   },
   "res30": {
     "reach": 2049,
-    "views": 20650,
+    "views": 20687,
     "profile_views": 73,
     "accounts_engaged": 58
   },
@@ -1910,8 +1910,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 25,
-      "views": 29,
+      "reach": 27,
+      "views": 31,
       "saved": 0,
       "shares": 0
     },
@@ -1936,8 +1936,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
-      "reach": 41,
-      "views": 68,
+      "reach": 42,
+      "views": 69,
       "saved": 0,
       "shares": 0
     },
@@ -2027,8 +2027,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 29,
-      "views": 77,
+      "reach": 30,
+      "views": 78,
       "saved": 0,
       "shares": 0
     },
@@ -3567,7 +3567,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-15T14:01:41.489Z",
+  "actualizado": "2026-12-15T15:01:58.319Z",
   "aud": {
     "edad": [
       {

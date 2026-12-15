@@ -39,7 +39,7 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-15T14:01:41.489Z",
+  "statsEl": "2026-12-15T15:01:58.319Z",
   "stUltima": {
     "cuando": "2026-12-15T12:02:49.450Z",
     "franja": "09:00",
@@ -47,7 +47,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-15T14:01:33.360Z",
+    "cuando": "2026-12-15T15:01:39.213Z",
     "cola": 33,
     "enRepo": 33,
     "pendientes": []
@@ -165,7 +165,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 4 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 5 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "RBa",
     "prueba": {
       "dia": "2026-12-15",
@@ -192,7 +192,9 @@
     ]
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-15 12:00": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -256,16 +258,16 @@
       "mrcmxjd5ef39558ei-fb",
       "mrcmxhv89jt2x7pwa-fb",
       "mrcmw86h3db6rewoh-fb",
-      "mrcmxntj70vted2f4-fb"
+      "mrcmxntj70vted2f4-fb",
+      "cmxotcdfy-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-14T23:02:01.285Z",
-      "franja": "20:00",
+      "cuando": "2026-12-15T15:01:52.429Z",
+      "franja": "12:00",
       "ok": 1,
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwc3g3lahafrpk-fb": "2026-11-15T15:01:28.189Z",
       "mrcmwcicymcarkzuz-fb": "2026-11-16T13:59:40.998Z",
       "mrcmwba3w8i3doj45-fb": "2026-11-16T20:02:12.898Z",
       "mrcmwfq9bj2qcprdz-fb": "2026-11-17T00:01:36.169Z",
@@ -308,9 +310,12 @@
       "mrcmxjd5ef39558ei-fb": "2026-12-11T23:02:24.751Z",
       "mrcmxhv89jt2x7pwa-fb": "2026-12-12T23:02:09.124Z",
       "mrcmw86h3db6rewoh-fb": "2026-12-14T21:02:58.882Z",
-      "mrcmxntj70vted2f4-fb": "2026-12-14T23:02:01.284Z"
+      "mrcmxntj70vted2f4-fb": "2026-12-14T23:02:01.284Z",
+      "cmxotcdfy-fb": "2026-12-15T15:01:52.428Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "cmxotcdfy-fb": "2026-12-15"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-15",
@@ -318,7 +323,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 5 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 6 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-15",
