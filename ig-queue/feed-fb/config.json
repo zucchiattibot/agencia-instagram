@@ -1071,19 +1071,6 @@
       ]
     },
     {
-      "id": "mrcmw86h3db6rewoh-fb",
-      "matId": "rcmw86h3db6rewoh",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmw86h3db6rewoh.jpg",
-      "caption": "Si el molde se te pega hasta el humor, es momento de renovar la cocina con este set pensado para lucirte en cada preparación, desde un budín bien húmedo hasta un pan casero crocante. 🥖\n\nPasate por Maipú 175, Agencia Albor, Maipú 175, y charlemos sobre cómo reservar tu colección antes de que se agote. \n\n💬 Mandanos un mensaje privado y te contamos todos los detalles.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#soklingen #cocinafacil #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1794168833480,
-      "prov": "Clarín",
-      "shas": [
-        "9785868ae5aaead9aaa84856b778ffbaa358ef0a"
-      ]
-    },
-    {
       "id": "mrcmxntj70vted2f4-fb",
       "matId": "rcmxntj70vted2f4",
       "tipo": "video",
@@ -1165,17 +1152,21 @@
       ]
     },
     {
-      "id": "mrcmxp2lnev8nxyqm-fb",
+      "id": "cmxp5wbkx-fb",
       "matId": "rcmxp2lnev8nxyqm",
+      "matIds": [
+        "rcmxp2lnev8nxyqm",
+        "rcmw86h3db6rewoh"
+      ],
       "tipo": "image",
       "fmt": "feed",
       "media": "ig-queue/feed/media/rcmxp2lnev8nxyqm.jpg",
+      "medias": [
+        "ig-queue/feed/media/rcmxp2lnev8nxyqm.jpg",
+        "ig-queue/feed/media/rcmw86h3db6rewoh.jpg"
+      ],
       "caption": "La budinera de silicona premium de la entrega N°7 ya está disponible para que tus preparaciones salgan perfectas y sin pegarse. 🍮\n\nPasá a buscarla por Maipú 175, Agencia Albor, Carlos Casares, o escribinos por mensaje privado para reservarla.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#SuperRepostería #soklingen #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797366959988,
-      "prov": "Clarin",
-      "shas": [
-        "546e99295b74a07923b8b1fa0bd3ee941b7095ba"
-      ]
+      "ord": 1797366959988
     }
   ],
   "publicadas": [
