@@ -1791,23 +1791,29 @@
     "18081873125447127": {
       "t": "2026-12-14T12:55:38+0000",
       "tipo": "IMAGE",
-      "a": 137,
-      "v": 159
+      "a": 139,
+      "v": 167
     },
     "18444100717181101": {
       "t": "2026-12-14T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 110,
-      "v": 116
+      "a": 111,
+      "v": 121
     },
     "18042757430654914": {
       "t": "2026-12-15T00:02:05+0000",
       "tipo": "VIDEO",
-      "a": 91,
-      "v": 100
+      "a": 94,
+      "v": 104
     },
     "18086036732549621": {
       "t": "2026-12-15T11:02:32+0000",
+      "tipo": "VIDEO",
+      "a": 19,
+      "v": 28
+    },
+    "18204083812383248": {
+      "t": "2026-12-15T12:02:22+0000",
       "tipo": "VIDEO",
       "a": 0,
       "v": 0
@@ -1887,11 +1893,11 @@
     "follows_count": 669,
     "media_count": 711,
     "id": "28888466970748824",
-    "el": "2026-12-15T11:03:07.398Z"
+    "el": "2026-12-15T12:02:51.233Z"
   },
   "res30": {
     "reach": 2046,
-    "views": 20535,
+    "views": 20571,
     "profile_views": 73,
     "accounts_engaged": 58
   },
@@ -1930,7 +1936,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
-      "reach": 40,
+      "reach": 41,
       "views": 68,
       "saved": 0,
       "shares": 0
@@ -3561,7 +3567,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-15T11:03:14.998Z",
+  "actualizado": "2026-12-15T12:02:57.892Z",
   "aud": {
     "edad": [
       {
