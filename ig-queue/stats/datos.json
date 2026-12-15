@@ -1803,26 +1803,26 @@
     "18042757430654914": {
       "t": "2026-12-15T00:02:05+0000",
       "tipo": "VIDEO",
-      "a": 125,
-      "v": 136
+      "a": 127,
+      "v": 137
     },
     "18086036732549621": {
       "t": "2026-12-15T11:02:32+0000",
       "tipo": "VIDEO",
-      "a": 81,
-      "v": 92
+      "a": 83,
+      "v": 93
     },
     "18204083812383248": {
       "t": "2026-12-15T12:02:22+0000",
       "tipo": "VIDEO",
-      "a": 73,
-      "v": 75
+      "a": 77,
+      "v": 81
     },
     "18146863261612261": {
       "t": "2026-12-15T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 0,
-      "v": 0
+      "a": 12,
+      "v": 23
     }
   },
   "seguidores": {
@@ -1891,19 +1891,19 @@
     "2026-12-12": 1404,
     "2026-12-13": 1404,
     "2026-12-14": 1405,
-    "2026-12-15": 1406
+    "2026-12-15": 1405
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1406,
+    "followers_count": 1405,
     "follows_count": 668,
     "media_count": 712,
     "id": "28888466970748824",
-    "el": "2026-12-15T20:02:43.390Z"
+    "el": "2026-12-15T21:01:55.106Z"
   },
   "res30": {
     "reach": 2057,
-    "views": 20823,
+    "views": 20855,
     "profile_views": 73,
     "accounts_engaged": 58
   },
@@ -1916,8 +1916,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Hay domingos que piden a gritos un buen disco girando en la bandeja. 🎸 Descubrí los vinilos de rock de acá y de afuera que vinieron en este carrusel y llevate\n tu preferido.\n\nTe esperamos en Maipú 175, Agencia Albor, para armar tu pedido.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#therollingstones #rockargentino #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 5,
-      "views": 10,
+      "reach": 8,
+      "views": 16,
       "saved": 0,
       "shares": 0
     },
@@ -3586,7 +3586,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-15T20:02:48.665Z",
+  "actualizado": "2026-12-15T21:02:01.418Z",
   "aud": {
     "edad": [
       {

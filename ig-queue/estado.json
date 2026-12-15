@@ -40,7 +40,7 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-15T20:02:48.665Z",
+  "statsEl": "2026-12-15T21:02:01.418Z",
   "stUltima": {
     "cuando": "2026-12-15T20:02:42.242Z",
     "franja": "16:30",
@@ -48,12 +48,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-15T20:01:42.038Z",
-    "cola": 42,
-    "enRepo": 41,
-    "pendientes": [
-      "16:30"
-    ]
+    "cuando": "2026-12-15T21:01:45.823Z",
+    "cola": 43,
+    "enRepo": 42,
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -174,7 +172,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 5 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 6 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "RBa",
     "prueba": {
       "dia": "2026-12-15",
@@ -202,7 +200,8 @@
   },
   "fdfb": {
     "franjas": {
-      "2026-12-15 12:00": "ok"
+      "2026-12-15 12:00": "ok",
+      "2026-12-15 18:00": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
@@ -266,13 +265,13 @@
       "mrcmxhnqivjct8cet-fb",
       "mrcmxjd5ef39558ei-fb",
       "mrcmxhv89jt2x7pwa-fb",
-      "mrcmw86h3db6rewoh-fb",
       "mrcmxntj70vted2f4-fb",
-      "cmxotcdfy-fb"
+      "cmxotcdfy-fb",
+      "cmxp5wbkx-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-15T15:01:52.429Z",
-      "franja": "12:00",
+      "cuando": "2026-12-15T21:01:53.154Z",
+      "franja": "18:00",
       "ok": 1,
       "fallos": 0
     },
@@ -318,12 +317,13 @@
       "mrcmxhnqivjct8cet-fb": "2026-12-11T02:01:42.359Z",
       "mrcmxjd5ef39558ei-fb": "2026-12-11T23:02:24.751Z",
       "mrcmxhv89jt2x7pwa-fb": "2026-12-12T23:02:09.124Z",
-      "mrcmw86h3db6rewoh-fb": "2026-12-14T21:02:58.882Z",
       "mrcmxntj70vted2f4-fb": "2026-12-14T23:02:01.284Z",
-      "cmxotcdfy-fb": "2026-12-15T15:01:52.428Z"
+      "cmxotcdfy-fb": "2026-12-15T15:01:52.428Z",
+      "cmxp5wbkx-fb": "2026-12-15T21:01:53.154Z"
     },
     "usadosDia": {
-      "cmxotcdfy-fb": "2026-12-15"
+      "cmxotcdfy-fb": "2026-12-15",
+      "cmxp5wbkx-fb": "2026-12-15"
     },
     "carga": {
       "nivel": 0,
@@ -332,7 +332,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 7 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 8 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-15",
@@ -586,8 +586,8 @@
   "stPruebaUlt": "2026-12-13",
   "stRepruebaUlt": "2026-12-13",
   "provUlt": {
-    "cuando": "2026-12-15T19:01:41.613Z",
-    "n": 1
+    "cuando": "2026-12-15T21:01:45.537Z",
+    "n": 2
   },
   "stM": {
     "rot": 8,
