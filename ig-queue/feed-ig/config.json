@@ -859,27 +859,6 @@
       ]
     },
     {
-      "id": "cmxf4xxn7-ig",
-      "matId": "rcmxf4r0vhkkp5q2",
-      "matIds": [
-        "rcmxf4r0vhkkp5q2",
-        "rcmxes01r9b84b58",
-        "rcmxf4r6qcmaa1u4",
-        "rcmxf4rct9q53m2o"
-      ],
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxf4r0vhkkp5q2.jpg",
-      "medias": [
-        "ig-queue/feed/media/rcmxf4r0vhkkp5q2.jpg",
-        "ig-queue/feed/media/rcmxes01r9b84b58.jpg",
-        "ig-queue/feed/media/rcmxf4r6qcmaa1u4.jpg",
-        "ig-queue/feed/media/rcmxf4rct9q53m2o.jpg"
-      ],
-      "caption": "Las mejores sorpresas del arbolito te están esperando en este carrusel: figuras coleccionables, estatuillas y sorpresas para todos los gustos 🌟 Pasá a reservar tu obsequio por Maipú 175, Agencia Albor.\n\n#coleccionables #sanrio #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1796760690087
-    },
-    {
       "id": "mrcmxf6qx70ruyb0p-ig",
       "matId": "rcmxf6qx70ruyb0p",
       "tipo": "video",
@@ -1153,7 +1132,8 @@
     "rcmvkz2tgsn2keeu",
     "rcmvk22hky3wautu",
     "rcmvjhi1vvlousc8",
-    "rcmvci9gcg9fb3h3"
+    "rcmvci9gcg9fb3h3",
+    "rcmxf4r6qcmaa1u4"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
