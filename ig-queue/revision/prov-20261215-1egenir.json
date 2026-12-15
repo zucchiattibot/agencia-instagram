@@ -1,0 +1,17 @@
+{
+  "id": "prov-20261215-1egenir",
+  "prov": "coleccionesclarin",
+  "nombre": "Clarin",
+  "caption": "",
+  "permalink": "https://www.instagram.com/p/Dg-ShQbuZjm",
+  "ts": "2026-12-15T14:54:06.000Z",
+  "tipo": "image",
+  "medias": [
+    {
+      "ruta": "ig-queue/media/prov-20261215-1egenir-1.webp",
+      "video": false
+    }
+  ],
+  "creado": "2026-12-15T16:01:42.311Z",
+  "estado": "revisar"
+}

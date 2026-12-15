@@ -1797,26 +1797,26 @@
     "18444100717181101": {
       "t": "2026-12-14T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 125,
-      "v": 134
+      "a": 128,
+      "v": 137
     },
     "18042757430654914": {
       "t": "2026-12-15T00:02:05+0000",
       "tipo": "VIDEO",
-      "a": 107,
-      "v": 117
+      "a": 111,
+      "v": 121
     },
     "18086036732549621": {
       "t": "2026-12-15T11:02:32+0000",
       "tipo": "VIDEO",
-      "a": 47,
-      "v": 58
+      "a": 57,
+      "v": 68
     },
     "18204083812383248": {
       "t": "2026-12-15T12:02:22+0000",
       "tipo": "VIDEO",
-      "a": 32,
-      "v": 35
+      "a": 43,
+      "v": 48
     }
   },
   "seguidores": {
@@ -1893,11 +1893,11 @@
     "follows_count": 668,
     "media_count": 711,
     "id": "28888466970748824",
-    "el": "2026-12-15T15:01:53.484Z"
+    "el": "2026-12-15T16:01:45.481Z"
   },
   "res30": {
-    "reach": 2049,
-    "views": 20687,
+    "reach": 2052,
+    "views": 20717,
     "profile_views": 73,
     "accounts_engaged": 58
   },
@@ -1910,8 +1910,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 27,
-      "views": 31,
+      "reach": 28,
+      "views": 33,
       "saved": 0,
       "shares": 0
     },
@@ -1937,7 +1937,7 @@
       "comments_count": 0,
       "caption": "Arrancá el año armando la colección de Snoopy y Charlie Brown 🐾 Deslizá para ver las figuras de la entrega 1 con fascículo y la práctica asadera de silicona plegable para la cocina. Pasá a reservar lo tuyo por Agencia Albor, Maipú 175, Carlos Casares.\n\n#snoopy #charliebrown #carloscasares #peanuts",
       "reach": 42,
-      "views": 69,
+      "views": 70,
       "saved": 0,
       "shares": 0
     },
@@ -3567,7 +3567,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-15T15:01:58.319Z",
+  "actualizado": "2026-12-15T16:01:50.619Z",
   "aud": {
     "edad": [
       {
