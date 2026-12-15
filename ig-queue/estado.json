@@ -40,7 +40,7 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-15T22:01:49.846Z",
+  "statsEl": "2026-12-15T23:01:44.776Z",
   "stUltima": {
     "cuando": "2026-12-15T20:02:42.242Z",
     "franja": "16:30",
@@ -48,7 +48,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-15T22:01:41.106Z",
+    "cuando": "2026-12-15T23:01:35.597Z",
     "cola": 43,
     "enRepo": 42,
     "pendientes": []
@@ -201,7 +201,8 @@
   "fdfb": {
     "franjas": {
       "2026-12-15 12:00": "ok",
-      "2026-12-15 18:00": "ok"
+      "2026-12-15 18:00": "ok",
+      "2026-12-15 20:00": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
@@ -267,11 +268,12 @@
       "mrcmxhv89jt2x7pwa-fb",
       "mrcmxntj70vted2f4-fb",
       "cmxotcdfy-fb",
-      "cmxp5wbkx-fb"
+      "cmxp5wbkx-fb",
+      "mrcmxosmpp7ndghrm-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-15T21:01:53.154Z",
-      "franja": "18:00",
+      "cuando": "2026-12-15T23:01:39.855Z",
+      "franja": "20:00",
       "ok": 1,
       "fallos": 0
     },
@@ -319,11 +321,13 @@
       "mrcmxhv89jt2x7pwa-fb": "2026-12-12T23:02:09.124Z",
       "mrcmxntj70vted2f4-fb": "2026-12-14T23:02:01.284Z",
       "cmxotcdfy-fb": "2026-12-15T15:01:52.428Z",
-      "cmxp5wbkx-fb": "2026-12-15T21:01:53.154Z"
+      "cmxp5wbkx-fb": "2026-12-15T21:01:53.154Z",
+      "mrcmxosmpp7ndghrm-fb": "2026-12-15T23:01:39.854Z"
     },
     "usadosDia": {
       "cmxotcdfy-fb": "2026-12-15",
-      "cmxp5wbkx-fb": "2026-12-15"
+      "cmxp5wbkx-fb": "2026-12-15",
+      "mrcmxosmpp7ndghrm-fb": "2026-12-15"
     },
     "carga": {
       "nivel": 0,
