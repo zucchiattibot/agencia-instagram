@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-14 07:15": "ok",
     "2026-12-14 09:15": "ok",
-    "2026-12-14 17:00": "ok"
+    "2026-12-14 17:00": "ok",
+    "2026-12-14 20:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -42,18 +43,20 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-14T23:02:08.165Z",
+  "statsEl": "2026-12-15T00:02:47.439Z",
   "stUltima": {
-    "cuando": "2026-12-14T20:02:56.917Z",
-    "franja": "17:00",
+    "cuando": "2026-12-15T00:02:41.944Z",
+    "franja": "20:15",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-14T23:01:37.170Z",
+    "cuando": "2026-12-15T00:01:38.444Z",
     "cola": 35,
     "enRepo": 35,
-    "pendientes": []
+    "pendientes": [
+      "20:15"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -336,7 +339,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 6 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:15.",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 5 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:15.",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-14",
@@ -363,7 +366,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwmsskmj1ie",
+  "stUltimaId": "mwyclsje1kk",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -375,7 +378,7 @@
     "mwl7b5s6o4e": "2026-12-07T23:02:26.908Z",
     "mwmsskmj1ie": "2026-12-14T20:02:56.917Z",
     "mvig7p62n3p": "2026-12-08T11:02:29.444Z",
-    "mwyclsje1kk": "2026-11-27T11:02:40.640Z",
+    "mwyclsje1kk": "2026-12-15T00:02:41.944Z",
     "mx0hs9bkzh0": "2026-12-08T20:02:51.923Z",
     "mx0k3s7ppe6": "2026-12-01T11:02:42.862Z",
     "mx884h9usby": "2026-12-04T23:01:49.275Z",
@@ -403,7 +406,8 @@
   "stUsadosDia": {
     "mxi4yrphoxi": "2026-12-14",
     "mwl7a6ds58r": "2026-12-14",
-    "mwmsskmj1ie": "2026-12-14"
+    "mwmsskmj1ie": "2026-12-14",
+    "mwyclsje1kk": "2026-12-14"
   },
   "autoBase": {
     "feed-fb/config.json": {
