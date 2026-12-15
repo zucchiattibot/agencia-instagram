@@ -1785,26 +1785,26 @@
     "18114373025640030": {
       "t": "2026-12-14T10:57:57+0000",
       "tipo": "IMAGE",
-      "a": 145,
-      "v": 157
+      "a": 147,
+      "v": 159
     },
     "18081873125447127": {
       "t": "2026-12-14T12:55:38+0000",
       "tipo": "IMAGE",
-      "a": 126,
-      "v": 146
+      "a": 128,
+      "v": 147
     },
     "18444100717181101": {
       "t": "2026-12-14T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 97,
-      "v": 105
+      "a": 100,
+      "v": 106
     },
     "18042757430654914": {
       "t": "2026-12-15T00:02:05+0000",
       "tipo": "VIDEO",
-      "a": 73,
-      "v": 81
+      "a": 75,
+      "v": 84
     }
   },
   "seguidores": {
@@ -1881,11 +1881,11 @@
     "follows_count": 669,
     "media_count": 711,
     "id": "28888466970748824",
-    "el": "2026-12-15T04:01:41.001Z"
+    "el": "2026-12-15T05:01:32.922Z"
   },
   "res30": {
-    "reach": 2049,
-    "views": 20962,
+    "reach": 2052,
+    "views": 20977,
     "profile_views": 73,
     "accounts_engaged": 58
   },
@@ -1898,8 +1898,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 16,
-      "views": 20,
+      "reach": 20,
+      "views": 24,
       "saved": 0,
       "shares": 0
     },
@@ -1911,8 +1911,8 @@
       "like_count": 5,
       "comments_count": 0,
       "caption": "Aquellos años donde poner un disco en la bandeja era todo un ritual de domingo 🎸 Sentir la voz de Bowie en ese vinilo impecable te devuelve directo a esa época. Maipú 175, Agencia Albor, Maipú 175.\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 130,
-      "views": 145,
+      "reach": 131,
+      "views": 146,
       "saved": 2,
       "shares": 0
     },
@@ -3555,7 +3555,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-15T04:01:48.816Z",
+  "actualizado": "2026-12-15T05:01:39.432Z",
   "aud": {
     "edad": [
       {
