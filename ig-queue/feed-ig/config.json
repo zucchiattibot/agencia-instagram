@@ -1045,6 +1045,34 @@
       "shas": [
         "a23fea2f29ba2ef41807811770b7b6da7f204a55"
       ]
+    },
+    {
+      "id": "mrcmxokcdfbntyea2-ig",
+      "matId": "rcmxokcdfbntyea2",
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmxokcdfbntyea2.jpg",
+      "caption": "¿Ya sabés qué regalar en estas fiestas? 🎄 Desliza las fotos y descubrí las opciones de Clarín para sorprender: desde el vinilo de The\n Rolling Stones 🎸 y el set de ollas antiadherentes, hasta los tiernos muñecos de Hello Kitty y los juegos magnéticos para los chicos. Hacé tu pedido en Maipú 175, Agencia Albor.\n\n#therollingstones #hellokitty #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1797330864671,
+      "prov": "Clarin",
+      "medias": [
+        "ig-queue/feed/media/rcmxokcdfbntyea2.jpg",
+        "ig-queue/feed/media/rcmxokcmuekfyd4h.jpg",
+        "ig-queue/feed/media/rcmxokcz4wve9e5z.jpg",
+        "ig-queue/feed/media/rcmxokd9cmja7rfc.jpg"
+      ],
+      "matIds": [
+        "rcmxokcdfbntyea2",
+        "rcmxokcmuekfyd4h",
+        "rcmxokcz4wve9e5z",
+        "rcmxokd9cmja7rfc"
+      ],
+      "shas": [
+        "614aa80cd038aeb81f8cedf03bb0315cb1396f9e",
+        "1f5eee536a7351e61bbe099768b0270ee86aa402",
+        "7c958afec920ea7f5d64f64fe4e296e9e89781cd",
+        "2cfafe484d47f142789290a65ef0f0e0de591255"
+      ]
     }
   ],
   "publicadas": [
