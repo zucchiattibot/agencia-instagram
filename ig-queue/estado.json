@@ -43,7 +43,7 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-15T01:01:41.454Z",
+  "statsEl": "2026-12-15T02:02:22.022Z",
   "stUltima": {
     "cuando": "2026-12-15T00:02:41.944Z",
     "franja": "20:15",
@@ -51,7 +51,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-15T01:01:35.626Z",
+    "cuando": "2026-12-15T02:01:33.268Z",
     "cola": 35,
     "enRepo": 35,
     "pendientes": []
@@ -59,7 +59,8 @@
   "fdig": {
     "franjas": {
       "2026-12-14 09:00": "omitida",
-      "2026-12-14 17:15": "ok"
+      "2026-12-14 17:15": "ok",
+      "2026-12-14 22:15": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -119,16 +120,16 @@
       "mrcmxjd5ef39558ei-ig",
       "mrcmxhv89jt2x7pwa-ig",
       "mrcmw3mk2ublpzlot-ig",
-      "mrcmxjeygamo3gjlw-ig"
+      "mrcmxjeygamo3gjlw-ig",
+      "mrcmxf6qx70ruyb0p-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-14T21:02:53.507Z",
-      "franja": "17:15",
+      "cuando": "2026-12-15T02:02:15.765Z",
+      "franja": "22:15",
       "ok": 1,
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwezr7g7je100z-ig": "2026-11-15T01:01:59.057Z",
       "mrcmwc3g3lahafrpk-ig": "2026-11-18T01:01:42.577Z",
       "mrcmwmsjcnlpm9o6y-ig": "2026-11-19T17:02:13.634Z",
       "cmwp18t7a-ig": "2026-11-20T16:01:53.559Z",
@@ -163,10 +164,12 @@
       "mrcmxjd5ef39558ei-ig": "2026-12-11T20:02:08.430Z",
       "mrcmxhv89jt2x7pwa-ig": "2026-12-12T01:02:07.464Z",
       "mrcmw3mk2ublpzlot-ig": "2026-12-12T15:01:39.650Z",
-      "mrcmxjeygamo3gjlw-ig": "2026-12-14T21:02:53.506Z"
+      "mrcmxjeygamo3gjlw-ig": "2026-12-14T21:02:53.506Z",
+      "mrcmxf6qx70ruyb0p-ig": "2026-12-15T02:02:15.764Z"
     },
     "usadosDia": {
-      "mrcmxjeygamo3gjlw-ig": "2026-12-14"
+      "mrcmxjeygamo3gjlw-ig": "2026-12-14",
+      "mrcmxf6qx70ruyb0p-ig": "2026-12-14"
     },
     "carga": {
       "nivel": 1,
@@ -178,7 +181,7 @@
       "cambio": "2026-11-29"
     },
     "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 5 esperando (las estadísticas no justifican cambiar la cantidad).",
-    "ultimaProv": "La Nacion",
+    "ultimaProv": "RBa",
     "prueba": {
       "dia": "2026-12-14",
       "h": "",
