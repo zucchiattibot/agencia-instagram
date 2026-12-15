@@ -974,19 +974,6 @@
       ]
     },
     {
-      "id": "mrcmw86h3db6rewoh-ig",
-      "matId": "rcmw86h3db6rewoh",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmw86h3db6rewoh.jpg",
-      "caption": "¿Hacer tortas, budines y panes caseros sin que se te pegue nada ahora es posible? 🍰 Con este set de moldes de repostería vas a lucirte en cada preparación, sea dulce o salada. Pasá a buscarlos por Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#superreposteria #reposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1794168824160,
-      "prov": "Clarín",
-      "shas": [
-        "9785868ae5aaead9aaa84856b778ffbaa358ef0a"
-      ]
-    },
-    {
       "id": "mrcmxntj70vted2f4-ig",
       "matId": "rcmxntj70vted2f4",
       "tipo": "video",
@@ -1055,19 +1042,6 @@
       ]
     },
     {
-      "id": "mrcmxp2lnev8nxyqm-ig",
-      "matId": "rcmxp2lnev8nxyqm",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxp2lnev8nxyqm.jpg",
-      "caption": "¿Te imaginás desmoldar tus budines sin que se rompan y limpiar el molde en segundos? 🍰 Con la budinera de silicona premium de Super Repostería te olvidás de que se peguen y el bizcocho sale entero. \n\nYa está disponible la entrega N°7 a solo $14.999,90. Pasá a buscar la tuya por Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#soklingen #budinera #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797366923832,
-      "prov": "Clarin",
-      "shas": [
-        "546e99295b74a07923b8b1fa0bd3ee941b7095ba"
-      ]
-    },
-    {
       "id": "mrcmxp2kzn3n2x05c-ig",
       "matId": "rcmxp2kzn3n2x05c",
       "tipo": "video",
@@ -1079,6 +1053,23 @@
       "shas": [
         "0cd3686a5976af6c6fd98c4c3b23fc217b8c950b"
       ]
+    },
+    {
+      "id": "cmxp5wbkx-ig",
+      "matId": "rcmxp2lnev8nxyqm",
+      "matIds": [
+        "rcmxp2lnev8nxyqm",
+        "rcmw86h3db6rewoh"
+      ],
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmxp2lnev8nxyqm.jpg",
+      "medias": [
+        "ig-queue/feed/media/rcmxp2lnev8nxyqm.jpg",
+        "ig-queue/feed/media/rcmw86h3db6rewoh.jpg"
+      ],
+      "caption": "¿Te imaginás desmoldar tus budines sin que se rompan y limpiar el molde en segundos? 🍰 Con la budinera de silicona premium de Super Repostería te olvidás de que se peguen y el bizcocho sale entero. \n\nYa está disponible la entrega N°7 a solo $14.999,90. Pasá a buscar la tuya por Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#soklingen #budinera #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1797366923832
     }
   ],
   "publicadas": [
