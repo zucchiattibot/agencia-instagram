@@ -39,7 +39,7 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-15T18:02:35.053Z",
+  "statsEl": "2026-12-15T19:01:51.062Z",
   "stUltima": {
     "cuando": "2026-12-15T12:02:49.450Z",
     "franja": "09:00",
@@ -47,7 +47,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-15T18:01:32.560Z",
+    "cuando": "2026-12-15T19:01:41.848Z",
     "cola": 41,
     "enRepo": 41,
     "pendientes": []
@@ -171,7 +171,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 5 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 4 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "RBa",
     "prueba": {
       "dia": "2026-12-15",
@@ -582,8 +582,8 @@
   "stPruebaUlt": "2026-12-13",
   "stRepruebaUlt": "2026-12-13",
   "provUlt": {
-    "cuando": "2026-12-15T16:01:43.406Z",
-    "n": 3
+    "cuando": "2026-12-15T19:01:41.613Z",
+    "n": 1
   },
   "stM": {
     "rot": 8,
