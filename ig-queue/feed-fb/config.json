@@ -669,19 +669,6 @@
       ]
     },
     {
-      "id": "mrcmwvadjsia7ldj2-fb",
-      "matId": "rcmwvadjsia7ldj2",
-      "tipo": "video",
-      "fmt": "reel",
-      "media": "ig-queue/feed/media/rcmwvadjsia7ldj2.mp4",
-      "caption": "¿Qué tal unas magdalenas caseras de avena con coco y dulce de leche para arrancar la tarde de la mejor manera? 🥥 Te esperamos por Maipú 175, Agencia Albor para charlar un rato y llevártelas. Escribinos un mensaje privado si querés reservar las tuyas antes de que se terminen.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1794575307875,
-      "prov": "Clarin",
-      "shas": [
-        "2fddadc0c36afdd67fefa91ccea5a55c26e8665b"
-      ]
-    },
-    {
       "id": "mrcmwvad6ymlh8u5z-fb",
       "matId": "rcmwvad6ymlh8u5z",
       "tipo": "image",
@@ -1108,19 +1095,6 @@
       "shas": [
         "a23fea2f29ba2ef41807811770b7b6da7f204a55"
       ]
-    },
-    {
-      "id": "mrcmxosmpp7ndghrm-fb",
-      "matId": "rcmxosmpp7ndghrm",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxosmpp7ndghrm.jpg",
-      "caption": "Para los que ya van por la edición número 6 y esperan cada entrega de esta gran colección, ya está disponible \"La abadía de Northanger\" en Maipú 175, Agencia Albor. Una historia imperdible de Jane Austen con esos cantos ilustrados que quedan hermosos en la biblioteca. Pasá a buscar la tuya o mandanos un mensaje por WhatsApp para encargarla.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797344746160,
-      "prov": "La Nacion",
-      "shas": [
-        "e199cc823e3dabd8b6f8c271ec6ec6779eda67d0"
-      ]
     }
   ],
   "publicadas": [
@@ -1200,7 +1174,8 @@
     "rcmxokcdfbntyea2",
     "rcmxokcmuekfyd4h",
     "rcmxokcz4wve9e5z",
-    "rcmxokd9cmja7rfc"
+    "rcmxokd9cmja7rfc",
+    "rcmwvadjsia7ldj2"
   ],
   "borradas": [
     "rcmw0u98qf4qv2l4",
@@ -1241,6 +1216,7 @@
     "rcmxokcdfbntyea2",
     "rcmxokcmuekfyd4h",
     "rcmxokcz4wve9e5z",
-    "rcmxokd9cmja7rfc"
+    "rcmxokd9cmja7rfc",
+    "rcmwvadjsia7ldj2"
   ]
 }
