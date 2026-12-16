@@ -1809,20 +1809,20 @@
     "18086036732549621": {
       "t": "2026-12-15T11:02:32+0000",
       "tipo": "VIDEO",
-      "a": 91,
-      "v": 100
+      "a": 92,
+      "v": 101
     },
     "18204083812383248": {
       "t": "2026-12-15T12:02:22+0000",
       "tipo": "VIDEO",
-      "a": 84,
-      "v": 87
+      "a": 85,
+      "v": 88
     },
     "18146863261612261": {
       "t": "2026-12-15T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 36,
-      "v": 39
+      "a": 39,
+      "v": 43
     }
   },
   "seguidores": {
@@ -1897,17 +1897,30 @@
     "username": "agenciaalbor",
     "followers_count": 1405,
     "follows_count": 668,
-    "media_count": 712,
+    "media_count": 713,
     "id": "28888466970748824",
-    "el": "2026-12-16T00:01:42.057Z"
+    "el": "2026-12-16T01:02:09.740Z"
   },
   "res30": {
     "reach": 2060,
-    "views": 20916,
+    "views": 20923,
     "profile_views": 73,
     "accounts_engaged": 58
   },
   "posts": [
+    {
+      "id": "18008080053009767",
+      "timestamp": "2026-12-16T01:01:59+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dg_YC89BTlS/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18239064085323014",
       "timestamp": "2026-12-15T18:02:22+0000",
@@ -1916,8 +1929,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Hay domingos que piden a gritos un buen disco girando en la bandeja. 🎸 Descubrí los vinilos de rock de acá y de afuera que vinieron en este carrusel y llevate\n tu preferido.\n\nTe esperamos en Maipú 175, Agencia Albor, para armar tu pedido.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#therollingstones #rockargentino #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 12,
-      "views": 28,
+      "reach": 13,
+      "views": 30,
       "saved": 0,
       "shares": 0
     },
@@ -3586,7 +3599,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-16T00:01:48.393Z",
+  "actualizado": "2026-12-16T01:02:15.347Z",
   "aud": {
     "edad": [
       {
