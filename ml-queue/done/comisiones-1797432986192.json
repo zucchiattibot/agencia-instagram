@@ -1,0 +1,188 @@
+{
+  "ok": true,
+  "pedido": 1797432986192,
+  "cat": "MLA1174",
+  "filas": [
+    {
+      "lt": "gold_special",
+      "precio": 14999,
+      "fee": 3354.86
+    },
+    {
+      "lt": "gold_special",
+      "precio": 15000,
+      "fee": 4765
+    },
+    {
+      "lt": "gold_special",
+      "precio": 23999,
+      "fee": 5979.86
+    },
+    {
+      "lt": "gold_special",
+      "precio": 24000,
+      "fee": 6560
+    },
+    {
+      "lt": "gold_special",
+      "precio": 27650,
+      "fee": 7052.75
+    },
+    {
+      "lt": "gold_special",
+      "precio": 32999,
+      "fee": 7774.86
+    },
+    {
+      "lt": "gold_special",
+      "precio": 33000,
+      "fee": 4455
+    },
+    {
+      "lt": "gold_special",
+      "precio": 41470,
+      "fee": 5598.45
+    },
+    {
+      "lt": "gold_special",
+      "precio": 49999,
+      "fee": 6749.86
+    },
+    {
+      "lt": "gold_special",
+      "precio": 50000,
+      "fee": 6750
+    },
+    {
+      "lt": "gold_special",
+      "precio": 55290,
+      "fee": 7464.15
+    },
+    {
+      "lt": "gold_special",
+      "precio": 69120,
+      "fee": 9331.2
+    },
+    {
+      "lt": "gold_special",
+      "precio": 88470,
+      "fee": 11943.45
+    },
+    {
+      "lt": "gold_special",
+      "precio": 110590,
+      "fee": 14929.65
+    },
+    {
+      "lt": "gold_special",
+      "precio": 143760,
+      "fee": 19407.6
+    },
+    {
+      "lt": "gold_special",
+      "precio": 193530,
+      "fee": 26126.55
+    },
+    {
+      "lt": "gold_special",
+      "precio": 276470,
+      "fee": 37323.45
+    },
+    {
+      "lt": "gold_special",
+      "precio": 442350,
+      "fee": 59717.25
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 14999,
+      "fee": 5289.73
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 15000,
+      "fee": 6700
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 23999,
+      "fee": 9075.73
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 24000,
+      "fee": 9656
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 27650,
+      "fee": 10619.6
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 32999,
+      "fee": 12031.73
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 33000,
+      "fee": 8712
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 41470,
+      "fee": 10948.08
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 49999,
+      "fee": 13199.73
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 50000,
+      "fee": 13200
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 55290,
+      "fee": 14596.56
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 69120,
+      "fee": 18247.68
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 88470,
+      "fee": 23356.08
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 110590,
+      "fee": 29195.76
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 143760,
+      "fee": 37952.64
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 193530,
+      "fee": 51091.92
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 276470,
+      "fee": 72988.08
+    },
+    {
+      "lt": "gold_pro",
+      "precio": 442350,
+      "fee": 116780.4
+    }
+  ],
+  "error": null
+}
