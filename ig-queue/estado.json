@@ -40,7 +40,7 @@
     "mxfeqlzthp7",
     "mxi4yrphoxi"
   ],
-  "statsEl": "2026-12-16T01:02:15.347Z",
+  "statsEl": "2026-12-16T02:01:34.941Z",
   "stUltima": {
     "cuando": "2026-12-15T20:02:42.242Z",
     "franja": "16:30",
@@ -48,7 +48,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-16T01:01:30.579Z",
+    "cuando": "2026-12-16T02:01:29.485Z",
     "cola": 43,
     "enRepo": 42,
     "pendientes": []
@@ -176,7 +176,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-11-29"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 6 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 5 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-15",
