@@ -1827,8 +1827,14 @@
     "18124744991000711": {
       "t": "2026-12-16T11:28:53+0000",
       "tipo": "VIDEO",
-      "a": 69,
-      "v": 75
+      "a": 75,
+      "v": 82
+    },
+    "17986731645003630": {
+      "t": "2026-12-16T20:52:53+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 4
     }
   },
   "seguidores": {
@@ -1906,11 +1912,11 @@
     "follows_count": 668,
     "media_count": 715,
     "id": "28888466970748824",
-    "el": "2026-12-16T20:01:47.019Z"
+    "el": "2026-12-16T21:01:39.348Z"
   },
   "res30": {
     "reach": 2170,
-    "views": 20909,
+    "views": 20923,
     "profile_views": 72,
     "accounts_engaged": 60
   },
@@ -1923,8 +1929,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 8,
-      "views": 8,
+      "reach": 9,
+      "views": 10,
       "saved": 0,
       "shares": 0
     },
@@ -1936,8 +1942,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te imaginás desmoldar tus budines sin que se rompan y limpiar el molde en segundos? 🍰 Con la budinera de silicona premium de Super Repostería te olvidás de que se peguen y el bizcocho sale entero. \n\nYa está disponible la entrega N°7 a solo $14.999,90. Pasá a buscar la tuya por Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#soklingen #budinera #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 10,
-      "views": 19,
+      "reach": 11,
+      "views": 21,
       "saved": 0,
       "shares": 0
     },
@@ -1949,8 +1955,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 131,
-      "views": 153,
+      "reach": 133,
+      "views": 156,
       "saved": 0,
       "shares": 1
     },
@@ -1963,7 +1969,7 @@
       "comments_count": 0,
       "caption": "Hay domingos que piden a gritos un buen disco girando en la bandeja. 🎸 Descubrí los vinilos de rock de acá y de afuera que vinieron en este carrusel y llevate\n tu preferido.\n\nTe esperamos en Maipú 175, Agencia Albor, para armar tu pedido.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#therollingstones #rockargentino #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 20,
-      "views": 49,
+      "views": 52,
       "saved": 0,
       "shares": 0
     },
@@ -3632,7 +3638,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-16T20:01:54.940Z",
+  "actualizado": "2026-12-16T21:01:45.051Z",
   "aud": {
     "edad": [
       {

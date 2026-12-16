@@ -42,7 +42,7 @@
     "mxnue4vfpc6",
     "mxov37kni2g"
   ],
-  "statsEl": "2026-12-16T20:01:54.940Z",
+  "statsEl": "2026-12-16T21:01:45.051Z",
   "stUltima": {
     "cuando": "2026-12-16T20:53:01.463Z",
     "franja": "17:45",
@@ -50,12 +50,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-16T20:52:46.718Z",
+    "cuando": "2026-12-16T21:01:38.396Z",
     "cola": 45,
     "enRepo": 44,
-    "pendientes": [
-      "17:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
