@@ -40,7 +40,7 @@
     "mxi4yrphoxi",
     "mxnue4vfpc6"
   ],
-  "statsEl": "2026-12-16T14:58:57.124Z",
+  "statsEl": "2026-12-16T16:02:13.703Z",
   "stUltima": {
     "cuando": "2026-12-16T13:03:08.623Z",
     "franja": "09:00",
@@ -48,14 +48,15 @@
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-16T14:58:48.647Z",
+    "cuando": "2026-12-16T16:01:33.568Z",
     "cola": 45,
     "enRepo": 44,
     "pendientes": []
   },
   "fdig": {
     "franjas": {
-      "2026-12-16 09:00": "ok"
+      "2026-12-16 09:00": "ok",
+      "2026-12-16 12:30": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -117,11 +118,12 @@
       "mrcmxf6qx70ruyb0p-ig",
       "cmxotcdfy-ig",
       "mrcmxp2kzn3n2x05c-ig",
-      "cmxp5wbkx-ig"
+      "cmxp5wbkx-ig",
+      "mrcmwycl0uusquads-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-16T12:02:26.082Z",
-      "franja": "09:00",
+      "cuando": "2026-12-16T16:02:07.368Z",
+      "franja": "12:30",
       "ok": 1,
       "fallos": 0
     },
@@ -162,10 +164,12 @@
       "mrcmxf6qx70ruyb0p-ig": "2026-12-15T02:02:15.764Z",
       "cmxotcdfy-ig": "2026-12-15T18:02:28.166Z",
       "mrcmxp2kzn3n2x05c-ig": "2026-12-16T01:02:08.231Z",
-      "cmxp5wbkx-ig": "2026-12-16T12:02:26.081Z"
+      "cmxp5wbkx-ig": "2026-12-16T12:02:26.081Z",
+      "mrcmwycl0uusquads-ig": "2026-12-16T16:02:07.368Z"
     },
     "usadosDia": {
-      "cmxp5wbkx-ig": "2026-12-16"
+      "cmxp5wbkx-ig": "2026-12-16",
+      "mrcmwycl0uusquads-ig": "2026-12-16"
     },
     "carga": {
       "nivel": 2,
@@ -178,7 +182,7 @@
       "cambio": "2026-12-16"
     },
     "infoCarga": "3 salidas hoy (2 sumadas por estadísticas), separadas al menos 2 h; 5 esperando (hay material acumulado y publicar más no baja el alcance por publicación (103%)).",
-    "ultimaProv": "Clarin",
+    "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-16",
       "h": "",
@@ -596,7 +600,7 @@
   "stPruebaUlt": "2026-12-13",
   "stRepruebaUlt": "2026-12-13",
   "provUlt": {
-    "cuando": "2026-12-16T14:58:48.395Z",
+    "cuando": "2026-12-16T16:01:33.515Z",
     "n": 1
   },
   "stM": {
