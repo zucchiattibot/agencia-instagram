@@ -1821,14 +1821,14 @@
     "18146863261612261": {
       "t": "2026-12-15T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 100,
-      "v": 110
+      "a": 104,
+      "v": 115
     },
     "18124744991000711": {
       "t": "2026-12-16T11:28:53+0000",
       "tipo": "VIDEO",
-      "a": 56,
-      "v": 63
+      "a": 63,
+      "v": 69
     }
   },
   "seguidores": {
@@ -1906,11 +1906,11 @@
     "follows_count": 668,
     "media_count": 715,
     "id": "28888466970748824",
-    "el": "2026-12-16T18:01:35.547Z"
+    "el": "2026-12-16T19:01:33.329Z"
   },
   "res30": {
     "reach": 2170,
-    "views": 20881,
+    "views": 20894,
     "profile_views": 72,
     "accounts_engaged": 60
   },
@@ -1949,7 +1949,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 130,
+      "reach": 131,
       "views": 153,
       "saved": 0,
       "shares": 1
@@ -3632,7 +3632,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-16T18:01:40.552Z",
+  "actualizado": "2026-12-16T19:01:38.573Z",
   "aud": {
     "edad": [
       {
