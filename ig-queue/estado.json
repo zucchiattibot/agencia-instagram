@@ -4,7 +4,7 @@
   "stFranjas": {
     "2026-12-16 07:30": "ok",
     "2026-12-16 09:00": {
-      "intentos": 1
+      "intentos": 2
     }
   },
   "stUsados": [
@@ -44,13 +44,13 @@
   ],
   "statsEl": "2026-12-16T12:02:34.443Z",
   "stUltima": {
-    "cuando": "2026-12-16T12:02:03.513Z",
+    "cuando": "2026-12-16T12:21:23.801Z",
     "franja": "09:00",
     "ok": 0,
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-16T12:01:35.707Z",
+    "cuando": "2026-12-16T12:20:35.469Z",
     "cola": 45,
     "enRepo": 44,
     "pendientes": [
@@ -181,7 +181,7 @@
       "motivo": "hay material acumulado y publicar más no baja el alcance por publicación (103%)",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "3 salidas hoy (2 sumadas por estadísticas), separadas al menos 2 h; 5 esperando (hay material acumulado y publicar más no baja el alcance por publicación (103%)).",
+    "infoCarga": "3 salidas hoy (2 sumadas por estadísticas), separadas al menos 2 h; 4 esperando (hay material acumulado y publicar más no baja el alcance por publicación (103%)).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-16",
