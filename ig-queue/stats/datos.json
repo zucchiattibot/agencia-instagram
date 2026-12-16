@@ -1809,20 +1809,20 @@
     "18086036732549621": {
       "t": "2026-12-15T11:02:32+0000",
       "tipo": "VIDEO",
-      "a": 96,
-      "v": 105
+      "a": 101,
+      "v": 112
     },
     "18204083812383248": {
       "t": "2026-12-15T12:02:22+0000",
       "tipo": "VIDEO",
-      "a": 87,
-      "v": 90
+      "a": 91,
+      "v": 95
     },
     "18146863261612261": {
       "t": "2026-12-15T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 45,
-      "v": 51
+      "a": 55,
+      "v": 61
     }
   },
   "seguidores": {
@@ -1891,7 +1891,8 @@
     "2026-12-12": 1404,
     "2026-12-13": 1404,
     "2026-12-14": 1405,
-    "2026-12-15": 1405
+    "2026-12-15": 1405,
+    "2026-12-16": 1405
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -1899,13 +1900,13 @@
     "follows_count": 668,
     "media_count": 713,
     "id": "28888466970748824",
-    "el": "2026-12-16T02:01:30.537Z"
+    "el": "2026-12-16T03:01:35.040Z"
   },
   "res30": {
-    "reach": 2113,
-    "views": 21024,
+    "reach": 2178,
+    "views": 21114,
     "profile_views": 74,
-    "accounts_engaged": 59
+    "accounts_engaged": 60
   },
   "posts": [
     {
@@ -1913,13 +1914,13 @@
       "timestamp": "2026-12-16T01:01:59+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dg_YC89BTlS/",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 61,
-      "views": 105,
+      "reach": 123,
+      "views": 149,
       "saved": 0,
-      "shares": 0
+      "shares": 1
     },
     {
       "id": "18239064085323014",
@@ -1942,7 +1943,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 36,
+      "reach": 37,
       "views": 43,
       "saved": 0,
       "shares": 0
@@ -1956,7 +1957,7 @@
       "comments_count": 0,
       "caption": "Aquellos años donde poner un disco en la bandeja era todo un ritual de domingo 🎸 Sentir la voz de Bowie en ese vinilo impecable te devuelve directo a esa época. Maipú 175, Agencia Albor, Maipú 175.\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 134,
-      "views": 150,
+      "views": 151,
       "saved": 2,
       "shares": 0
     },
@@ -1995,7 +1996,7 @@
       "comments_count": 0,
       "caption": "Volver a ver esa abrazo y sentir otra vez esa locura hermosa que nos hizo gritar a todos 🇦🇷✨ Mirá este momento y reviví cada segundo de la gloria eterna. ¿Cuál fue el partido que más sufriste del Mundial? Reservalo ya por WhatsApp o pasá a buscarlo por Maipú 175, Agencia Albor.\n#lionelmessi #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 137,
-      "views": 153,
+      "views": 154,
       "saved": 0,
       "shares": 0
     },
@@ -3599,7 +3600,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-16T02:01:34.941Z",
+  "actualizado": "2026-12-16T03:01:42.566Z",
   "aud": {
     "edad": [
       {
@@ -3677,28 +3678,28 @@
           "35-44",
           "M"
         ],
-        "v": 152
+        "v": 151
       },
       {
         "d": [
           "45-54",
           "M"
         ],
-        "v": 140
+        "v": 143
       },
       {
         "d": [
           "55-64",
           "M"
         ],
-        "v": 67
+        "v": 66
       },
       {
         "d": [
           "65+",
           "M"
         ],
-        "v": 24
+        "v": 25
       },
       {
         "d": [
@@ -3759,6 +3760,12 @@
       },
       {
         "d": [
+          "Santiago de Cali, Valle del Cauca"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Merlo, Buenos Aires"
         ],
         "v": 2
@@ -3766,12 +3773,6 @@
       {
         "d": [
           "Temuco, Araucanía Region"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Santa Ana, Corrientes"
         ],
         "v": 1
       },
@@ -3801,12 +3802,6 @@
       },
       {
         "d": [
-          "Junín, Mendoza"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Junín, Buenos Aires"
         ],
         "v": 2
@@ -3815,7 +3810,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 54
+        "v": 55
       },
       {
         "d": [
@@ -3831,7 +3826,7 @@
       },
       {
         "d": [
-          "Colonia San Bartolomé, Córdoba"
+          "Bogotá, Distrito Especial"
         ],
         "v": 1
       },
@@ -3843,6 +3838,12 @@
       },
       {
         "d": [
+          "La Carlota, Córdoba"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Las Toscas, Buenos Aires"
         ],
         "v": 3
@@ -3851,13 +3852,19 @@
         "d": [
           "Mar del Plata, Buenos Aires"
         ],
-        "v": 5
+        "v": 6
       },
       {
         "d": [
           "Buenos Aires, Ciudad Autónoma de Buenos Aires"
         ],
         "v": 28
+      },
+      {
+        "d": [
+          "Babahoyo, Los Ríos Province"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3881,13 +3888,7 @@
         "d": [
           "Moctezuma, Buenos Aires"
         ],
-        "v": 17
-      },
-      {
-        "d": [
-          "Munro, Buenos Aires"
-        ],
-        "v": 1
+        "v": 18
       },
       {
         "d": [
@@ -3915,12 +3916,6 @@
       },
       {
         "d": [
-          "Villa Leloir, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "San Miguel de Tucumán, Tucuman"
         ],
         "v": 2
@@ -3935,7 +3930,13 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1050
+        "v": 1049
+      },
+      {
+        "d": [
+          "Cañuelas, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3947,13 +3948,25 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 15
+        "v": 16
       },
       {
         "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
-        "v": 4
+        "v": 5
+      },
+      {
+        "d": [
+          "San Clemente del Tuyú, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Salliqueló, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3981,13 +3994,13 @@
       },
       {
         "d": [
-          "Chos Malal, Neuquén"
+          "Bragado, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Bragado, Buenos Aires"
+          "Chos Malal, Neuquén"
         ],
         "v": 2
       },
@@ -3996,18 +4009,6 @@
           "Rosario, Santa Fe"
         ],
         "v": 4
-      },
-      {
-        "d": [
-          "San Vicente, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Los Cóndores, Córdoba"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4045,7 +4046,7 @@
         "d": [
           "CL"
         ],
-        "v": 6
+        "v": 7
       },
       {
         "d": [
@@ -4069,7 +4070,7 @@
         "d": [
           "ES"
         ],
-        "v": 2
+        "v": 3
       },
       {
         "d": [
@@ -4120,7 +4121,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-15T06:01:39.250Z"
+    "el": "2026-12-16T03:01:40.059Z"
   },
   "dias": {
     "2026-10-11": {
@@ -4498,6 +4499,10 @@
     "2026-12-14": {
       "a": 298,
       "v": 824
+    },
+    "2026-12-15": {
+      "a": 272,
+      "v": 613
     }
   }
 }
