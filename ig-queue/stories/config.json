@@ -380,6 +380,20 @@
       "tipo": "video",
       "nombre": "coleccionesclarin-2026-12-15.mp4",
       "origen": "rcmxp2lgf6iq3113"
+    },
+    {
+      "id": "mxpzpytsmnj",
+      "media": "ig-queue/stories/pool-p/mxpzpytsmnj.jpg",
+      "tipo": "image",
+      "nombre": "coleccionesclarin-2026-12-15.webp",
+      "origen": "rcmxp2lnev8nxyqm"
+    },
+    {
+      "id": "mxpzq9ieq3o",
+      "media": "ig-queue/stories/pool-p/mxpzq9ieq3o.jpg",
+      "tipo": "image",
+      "nombre": "1000945153.jpg",
+      "origen": "rcmxosmpp7ndghrm"
     }
   ],
   "autoNuevas": true,
