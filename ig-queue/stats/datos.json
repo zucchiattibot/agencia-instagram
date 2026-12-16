@@ -1815,14 +1815,14 @@
     "18204083812383248": {
       "t": "2026-12-15T12:02:22+0000",
       "tipo": "VIDEO",
-      "a": 98,
-      "v": 102
+      "a": 100,
+      "v": 106
     },
     "18146863261612261": {
       "t": "2026-12-15T20:02:09+0000",
       "tipo": "VIDEO",
-      "a": 67,
-      "v": 72
+      "a": 69,
+      "v": 76
     }
   },
   "seguidores": {
@@ -1900,13 +1900,13 @@
     "follows_count": 668,
     "media_count": 713,
     "id": "28888466970748824",
-    "el": "2026-12-16T10:01:38.038Z"
+    "el": "2026-12-16T11:03:43.609Z"
   },
   "res30": {
-    "reach": 2158,
-    "views": 20732,
+    "reach": 2161,
+    "views": 20747,
     "profile_views": 72,
-    "accounts_engaged": 59
+    "accounts_engaged": 60
   },
   "posts": [
     {
@@ -1917,8 +1917,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 128,
-      "views": 151,
+      "reach": 129,
+      "views": 152,
       "saved": 0,
       "shares": 1
     },
@@ -1930,8 +1930,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Hay domingos que piden a gritos un buen disco girando en la bandeja. 🎸 Descubrí los vinilos de rock de acá y de afuera que vinieron en este carrusel y llevate\n tu preferido.\n\nTe esperamos en Maipú 175, Agencia Albor, para armar tu pedido.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#therollingstones #rockargentino #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 17,
-      "views": 43,
+      "reach": 18,
+      "views": 45,
       "saved": 0,
       "shares": 0
     },
@@ -1943,8 +1943,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 37,
-      "views": 43,
+      "reach": 39,
+      "views": 45,
       "saved": 0,
       "shares": 0
     },
@@ -3600,7 +3600,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-16T10:01:43.096Z",
+  "actualizado": "2026-12-16T11:03:48.027Z",
   "aud": {
     "edad": [
       {
