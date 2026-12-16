@@ -2,9 +2,7 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-16 07:30": {
-      "intentos": 1
-    }
+    "2026-12-16 07:30": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -38,17 +36,18 @@
     "mxityte79a0",
     "mxi4ye16d8h",
     "mxfeqlzthp7",
-    "mxi4yrphoxi"
+    "mxi4yrphoxi",
+    "mxnue4vfpc6"
   ],
   "statsEl": "2026-12-16T11:03:48.027Z",
   "stUltima": {
-    "cuando": "2026-12-16T11:03:11.803Z",
+    "cuando": "2026-12-16T11:29:30.686Z",
     "franja": "07:30",
-    "ok": 0,
-    "fallos": 1
+    "ok": 1,
+    "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-16T11:01:42.240Z",
+    "cuando": "2026-12-16T11:28:25.224Z",
     "cola": 45,
     "enRepo": 44,
     "pendientes": [
@@ -335,7 +334,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 6 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:00.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 5 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:00.",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-16",
@@ -367,7 +366,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwfq9hkkpel",
+  "stUltimaId": "mxnue4vfpc6",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -400,9 +399,12 @@
     "mxityte79a0": "2026-12-13T16:01:38.207Z",
     "mxi4ye16d8h": "2026-12-13T19:01:54.219Z",
     "mxfeqlzthp7": "2026-12-13T23:01:41.764Z",
-    "mxi4yrphoxi": "2026-12-14T10:58:04.124Z"
+    "mxi4yrphoxi": "2026-12-14T10:58:04.124Z",
+    "mxnue4vfpc6": "2026-12-16T11:29:30.686Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mxnue4vfpc6": "2026-12-16"
+  },
   "autoBase": {
     "feed-fb/config.json": {
       "t": "2026-12-02T20:02:31.154Z",
@@ -625,6 +627,5 @@
     "n": 104,
     "revisado": "2026-12-09T21:02:33.776Z"
   },
-  "stVueltas": 3,
-  "stError": "Create media fail, please try to re-create media (código -1)"
+  "stVueltas": 3
 }
