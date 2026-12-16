@@ -40,7 +40,7 @@
     "mxi4yrphoxi",
     "mxnue4vfpc6"
   ],
-  "statsEl": "2026-12-16T16:02:13.703Z",
+  "statsEl": "2026-12-16T17:01:47.010Z",
   "stUltima": {
     "cuando": "2026-12-16T13:03:08.623Z",
     "franja": "09:00",
@@ -48,7 +48,7 @@
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-16T16:01:33.568Z",
+    "cuando": "2026-12-16T17:01:40.037Z",
     "cola": 45,
     "enRepo": 44,
     "pendientes": []
@@ -181,7 +181,7 @@
       "motivo": "hay material acumulado y publicar más no baja el alcance por publicación (103%)",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "3 salidas hoy (2 sumadas por estadísticas), separadas al menos 2 h; 5 esperando (hay material acumulado y publicar más no baja el alcance por publicación (103%)).",
+    "infoCarga": "3 salidas hoy (2 sumadas por estadísticas), separadas al menos 2 h; 4 esperando (hay material acumulado y publicar más no baja el alcance por publicación (103%)).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-16",
