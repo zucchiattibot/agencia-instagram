@@ -3,9 +3,7 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-16 07:30": "ok",
-    "2026-12-16 09:00": {
-      "intentos": 2
-    }
+    "2026-12-16 09:00": "fallida"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -42,15 +40,15 @@
     "mxi4yrphoxi",
     "mxnue4vfpc6"
   ],
-  "statsEl": "2026-12-16T12:02:34.443Z",
+  "statsEl": "2026-12-16T13:03:15.121Z",
   "stUltima": {
-    "cuando": "2026-12-16T12:21:23.801Z",
+    "cuando": "2026-12-16T13:03:08.623Z",
     "franja": "09:00",
     "ok": 0,
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-16T12:20:35.469Z",
+    "cuando": "2026-12-16T13:01:47.986Z",
     "cola": 45,
     "enRepo": 44,
     "pendientes": [
