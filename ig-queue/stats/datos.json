@@ -1827,14 +1827,20 @@
     "18124744991000711": {
       "t": "2026-12-16T11:28:53+0000",
       "tipo": "VIDEO",
-      "a": 80,
-      "v": 88
+      "a": 85,
+      "v": 92
     },
     "17986731645003630": {
       "t": "2026-12-16T20:52:53+0000",
       "tipo": "IMAGE",
-      "a": 16,
-      "v": 18
+      "a": 24,
+      "v": 29
+    },
+    "18112909049207351": {
+      "t": "2026-12-16T23:01:41+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1912,11 +1918,11 @@
     "follows_count": 668,
     "media_count": 715,
     "id": "28888466970748824",
-    "el": "2026-12-16T22:01:47.616Z"
+    "el": "2026-12-16T23:01:50.559Z"
   },
   "res30": {
-    "reach": 2175,
-    "views": 20955,
+    "reach": 2178,
+    "views": 20970,
     "profile_views": 72,
     "accounts_engaged": 60
   },
@@ -1929,8 +1935,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 11,
-      "views": 12,
+      "reach": 13,
+      "views": 15,
       "saved": 0,
       "shares": 0
     },
@@ -1955,8 +1961,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 135,
-      "views": 161,
+      "reach": 136,
+      "views": 162,
       "saved": 0,
       "shares": 1
     },
@@ -3638,7 +3644,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-16T22:01:53.335Z",
+  "actualizado": "2026-12-16T23:01:57.693Z",
   "aud": {
     "edad": [
       {
@@ -3660,28 +3666,28 @@
           "25-34",
           "F"
         ],
-        "v": 118
+        "v": 116
       },
       {
         "d": [
           "35-44",
           "F"
         ],
-        "v": 265
+        "v": 266
       },
       {
         "d": [
           "45-54",
           "F"
         ],
-        "v": 194
+        "v": 193
       },
       {
         "d": [
           "55-64",
           "F"
         ],
-        "v": 101
+        "v": 102
       },
       {
         "d": [
@@ -3792,18 +3798,6 @@
     "ciudades": [
       {
         "d": [
-          "Villa Adelina, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Santiago de Cali, Valle del Cauca"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Merlo, Buenos Aires"
         ],
         "v": 2
@@ -3840,6 +3834,12 @@
       },
       {
         "d": [
+          "Osogbo, Osun State"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Junín, Buenos Aires"
         ],
         "v": 2
@@ -3864,21 +3864,9 @@
       },
       {
         "d": [
-          "Bogotá, Distrito Especial"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Luján, Buenos Aires"
         ],
         "v": 4
-      },
-      {
-        "d": [
-          "La Carlota, Córdoba"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -3900,18 +3888,6 @@
       },
       {
         "d": [
-          "Babahoyo, Los Ríos Province"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Paraná, Entre Rios"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "General Belgrano, Buenos Aires"
         ],
         "v": 2
@@ -3927,6 +3903,12 @@
           "Moctezuma, Buenos Aires"
         ],
         "v": 18
+      },
+      {
+        "d": [
+          "Murphy, Santa Fe"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3954,9 +3936,27 @@
       },
       {
         "d": [
+          "Villa de Mayo, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "San Miguel de Tucumán, Tucuman"
         ],
-        "v": 2
+        "v": 1
+      },
+      {
+        "d": [
+          "Aarhus, Central Denmark Region"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Manuel Ocampo, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -3972,7 +3972,7 @@
       },
       {
         "d": [
-          "Cañuelas, Buenos Aires"
+          "Ituzaingó, Buenos Aires"
         ],
         "v": 1
       },
@@ -3996,12 +3996,6 @@
       },
       {
         "d": [
-          "San Clemente del Tuyú, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Salliqueló, Buenos Aires"
         ],
         "v": 1
@@ -4011,6 +4005,12 @@
           "Lanús, Buenos Aires"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Patricios, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4032,13 +4032,13 @@
       },
       {
         "d": [
-          "Bragado, Buenos Aires"
+          "Chos Malal, Neuquén"
         ],
         "v": 2
       },
       {
         "d": [
-          "Chos Malal, Neuquén"
+          "Bragado, Buenos Aires"
         ],
         "v": 2
       },
@@ -4047,6 +4047,12 @@
           "Rosario, Santa Fe"
         ],
         "v": 4
+      },
+      {
+        "d": [
+          "General Daniel Cerri, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4132,7 +4138,7 @@
         "d": [
           "AR"
         ],
-        "v": 1346
+        "v": 1345
       },
       {
         "d": [
@@ -4159,7 +4165,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-16T03:01:40.059Z"
+    "el": "2026-12-16T23:01:56.567Z"
   },
   "dias": {
     "2026-10-11": {
