@@ -2,7 +2,10 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-16 07:30": "ok"
+    "2026-12-16 07:30": "ok",
+    "2026-12-16 09:00": {
+      "intentos": 1
+    }
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -39,23 +42,25 @@
     "mxi4yrphoxi",
     "mxnue4vfpc6"
   ],
-  "statsEl": "2026-12-16T11:03:48.027Z",
+  "statsEl": "2026-12-16T12:02:34.443Z",
   "stUltima": {
-    "cuando": "2026-12-16T11:29:30.686Z",
-    "franja": "07:30",
-    "ok": 1,
-    "fallos": 0
+    "cuando": "2026-12-16T12:02:03.513Z",
+    "franja": "09:00",
+    "ok": 0,
+    "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-16T11:28:25.224Z",
+    "cuando": "2026-12-16T12:01:35.707Z",
     "cola": 45,
     "enRepo": 44,
     "pendientes": [
-      "07:30"
+      "09:00"
     ]
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-16 09:00": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -115,11 +120,12 @@
       "mrcmxjeygamo3gjlw-ig",
       "mrcmxf6qx70ruyb0p-ig",
       "cmxotcdfy-ig",
-      "mrcmxp2kzn3n2x05c-ig"
+      "mrcmxp2kzn3n2x05c-ig",
+      "cmxp5wbkx-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-16T01:02:08.232Z",
-      "franja": "21:45",
+      "cuando": "2026-12-16T12:02:26.082Z",
+      "franja": "09:00",
       "ok": 1,
       "fallos": 0
     },
@@ -159,9 +165,12 @@
       "mrcmxjeygamo3gjlw-ig": "2026-12-14T21:02:53.506Z",
       "mrcmxf6qx70ruyb0p-ig": "2026-12-15T02:02:15.764Z",
       "cmxotcdfy-ig": "2026-12-15T18:02:28.166Z",
-      "mrcmxp2kzn3n2x05c-ig": "2026-12-16T01:02:08.231Z"
+      "mrcmxp2kzn3n2x05c-ig": "2026-12-16T01:02:08.231Z",
+      "cmxp5wbkx-ig": "2026-12-16T12:02:26.081Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "cmxp5wbkx-ig": "2026-12-16"
+    },
     "carga": {
       "nivel": 2,
       "dia": "2026-12-16",
@@ -627,5 +636,6 @@
     "n": 104,
     "revisado": "2026-12-09T21:02:33.776Z"
   },
-  "stVueltas": 3
+  "stVueltas": 3,
+  "stError": "Create media fail, please try to re-create media (código -1)"
 }
