@@ -40,7 +40,7 @@
     "mxi4yrphoxi",
     "mxnue4vfpc6"
   ],
-  "statsEl": "2026-12-16T13:03:15.121Z",
+  "statsEl": "2026-12-16T14:01:53.074Z",
   "stUltima": {
     "cuando": "2026-12-16T13:03:08.623Z",
     "franja": "09:00",
@@ -48,12 +48,10 @@
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-16T13:01:47.986Z",
+    "cuando": "2026-12-16T14:01:45.861Z",
     "cola": 45,
     "enRepo": 44,
-    "pendientes": [
-      "09:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -284,7 +282,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwcicymcarkzuz-fb": "2026-11-16T13:59:40.998Z",
       "mrcmwba3w8i3doj45-fb": "2026-11-16T20:02:12.898Z",
       "mrcmwfq9bj2qcprdz-fb": "2026-11-17T00:01:36.169Z",
       "mrcmwl20941lmiwo4-fb": "2026-11-17T23:02:37.377Z",
