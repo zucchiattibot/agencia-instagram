@@ -44,7 +44,7 @@
     "mxov37kni2g",
     "mxov0lkcxrt"
   ],
-  "statsEl": "2026-12-17T00:01:45.805Z",
+  "statsEl": "2026-12-17T01:01:51.835Z",
   "stUltima": {
     "cuando": "2026-12-16T23:01:49.073Z",
     "franja": "19:45",
@@ -52,7 +52,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-17T00:01:39.222Z",
+    "cuando": "2026-12-17T01:01:35.668Z",
     "cola": 45,
     "enRepo": 44,
     "pendientes": []
@@ -60,7 +60,8 @@
   "fdig": {
     "franjas": {
       "2026-12-16 09:00": "ok",
-      "2026-12-16 12:30": "ok"
+      "2026-12-16 12:30": "ok",
+      "2026-12-16 22:00": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -123,11 +124,12 @@
       "cmxotcdfy-ig",
       "mrcmxp2kzn3n2x05c-ig",
       "cmxp5wbkx-ig",
-      "mrcmwycl0uusquads-ig"
+      "mrcmwycl0uusquads-ig",
+      "mrcmxq8ibncmbvp61-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-16T16:02:07.368Z",
-      "franja": "12:30",
+      "cuando": "2026-12-17T01:01:46.251Z",
+      "franja": "22:00",
       "ok": 1,
       "fallos": 0
     },
@@ -169,11 +171,13 @@
       "cmxotcdfy-ig": "2026-12-15T18:02:28.166Z",
       "mrcmxp2kzn3n2x05c-ig": "2026-12-16T01:02:08.231Z",
       "cmxp5wbkx-ig": "2026-12-16T12:02:26.081Z",
-      "mrcmwycl0uusquads-ig": "2026-12-16T16:02:07.368Z"
+      "mrcmwycl0uusquads-ig": "2026-12-16T16:02:07.368Z",
+      "mrcmxq8ibncmbvp61-ig": "2026-12-17T01:01:46.250Z"
     },
     "usadosDia": {
       "cmxp5wbkx-ig": "2026-12-16",
-      "mrcmwycl0uusquads-ig": "2026-12-16"
+      "mrcmwycl0uusquads-ig": "2026-12-16",
+      "mrcmxq8ibncmbvp61-ig": "2026-12-16"
     },
     "carga": {
       "nivel": 2,
@@ -186,7 +190,7 @@
       "cambio": "2026-12-16"
     },
     "infoCarga": "3 salidas hoy (2 sumadas por estadísticas), separadas al menos 2 h; 4 esperando (hay material acumulado y publicar más no baja el alcance por publicación (103%)).",
-    "ultimaProv": "La Nacion",
+    "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-16",
       "h": "",
