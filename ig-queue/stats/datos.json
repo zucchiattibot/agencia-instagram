@@ -1827,20 +1827,20 @@
     "18124744991000711": {
       "t": "2026-12-16T11:28:53+0000",
       "tipo": "VIDEO",
-      "a": 112,
-      "v": 121
+      "a": 113,
+      "v": 122
     },
     "17986731645003630": {
       "t": "2026-12-16T20:52:53+0000",
       "tipo": "IMAGE",
       "a": 84,
-      "v": 88
+      "v": 89
     },
     "18112909049207351": {
       "t": "2026-12-16T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 66,
-      "v": 71
+      "a": 67,
+      "v": 72
     }
   },
   "seguidores": {
@@ -1919,13 +1919,13 @@
     "follows_count": 668,
     "media_count": 716,
     "id": "28888466970748824",
-    "el": "2026-12-17T07:01:36.290Z"
+    "el": "2026-12-17T08:01:54.625Z"
   },
   "res30": {
-    "reach": 2234,
-    "views": 21254,
-    "profile_views": 73,
-    "accounts_engaged": 61
+    "reach": 2225,
+    "views": 20525,
+    "profile_views": 71,
+    "accounts_engaged": 60
   },
   "posts": [
     {
@@ -1949,8 +1949,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 85,
-      "views": 121,
+      "reach": 107,
+      "views": 127,
       "saved": 0,
       "shares": 0
     },
@@ -3658,7 +3658,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-17T07:01:41.335Z",
+  "actualizado": "2026-12-17T08:01:59.896Z",
   "aud": {
     "edad": [
       {
