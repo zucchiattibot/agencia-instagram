@@ -44,7 +44,7 @@
     "mxov37kni2g",
     "mxov0lkcxrt"
   ],
-  "statsEl": "2026-12-16T23:01:57.693Z",
+  "statsEl": "2026-12-17T00:01:45.805Z",
   "stUltima": {
     "cuando": "2026-12-16T23:01:49.073Z",
     "franja": "19:45",
@@ -52,12 +52,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-16T23:01:35.084Z",
+    "cuando": "2026-12-17T00:01:39.222Z",
     "cola": 45,
     "enRepo": 44,
-    "pendientes": [
-      "19:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -292,7 +290,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwfq9bj2qcprdz-fb": "2026-11-17T00:01:36.169Z",
       "mrcmwl20941lmiwo4-fb": "2026-11-17T23:02:37.377Z",
       "mrcmw0067ism3yzn9-fb": "2026-11-18T11:01:51.896Z",
       "mrcmth3k4sai3f0yo-fb": "2026-11-19T23:57:01.559Z",

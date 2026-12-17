@@ -1827,20 +1827,20 @@
     "18124744991000711": {
       "t": "2026-12-16T11:28:53+0000",
       "tipo": "VIDEO",
-      "a": 85,
-      "v": 92
+      "a": 88,
+      "v": 97
     },
     "17986731645003630": {
       "t": "2026-12-16T20:52:53+0000",
       "tipo": "IMAGE",
-      "a": 24,
-      "v": 29
+      "a": 38,
+      "v": 44
     },
     "18112909049207351": {
       "t": "2026-12-16T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 17,
+      "v": 20
     }
   },
   "seguidores": {
@@ -1918,12 +1918,12 @@
     "follows_count": 668,
     "media_count": 715,
     "id": "28888466970748824",
-    "el": "2026-12-16T23:01:50.559Z"
+    "el": "2026-12-17T00:01:40.626Z"
   },
   "res30": {
-    "reach": 2178,
-    "views": 20970,
-    "profile_views": 72,
+    "reach": 2184,
+    "views": 21013,
+    "profile_views": 73,
     "accounts_engaged": 60
   },
   "posts": [
@@ -1935,8 +1935,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 13,
-      "views": 15,
+      "reach": 16,
+      "views": 16,
       "saved": 0,
       "shares": 0
     },
@@ -1949,7 +1949,7 @@
       "comments_count": 0,
       "caption": "¿Te imaginás desmoldar tus budines sin que se rompan y limpiar el molde en segundos? 🍰 Con la budinera de silicona premium de Super Repostería te olvidás de que se peguen y el bizcocho sale entero. \n\nYa está disponible la entrega N°7 a solo $14.999,90. Pasá a buscar la tuya por Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#soklingen #budinera #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 12,
-      "views": 21,
+      "views": 22,
       "saved": 0,
       "shares": 0
     },
@@ -3644,7 +3644,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-16T23:01:57.693Z",
+  "actualizado": "2026-12-17T00:01:45.805Z",
   "aud": {
     "edad": [
       {
