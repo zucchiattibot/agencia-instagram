@@ -1834,13 +1834,13 @@
       "t": "2026-12-16T20:52:53+0000",
       "tipo": "IMAGE",
       "a": 126,
-      "v": 134
+      "v": 135
     },
     "18112909049207351": {
       "t": "2026-12-16T23:01:41+0000",
       "tipo": "IMAGE",
       "a": 109,
-      "v": 120
+      "v": 121
     }
   },
   "seguidores": {
@@ -1919,13 +1919,13 @@
     "follows_count": 668,
     "media_count": 718,
     "id": "28888466970748824",
-    "el": "2026-12-17T17:02:29.661Z"
+    "el": "2026-12-17T18:01:43.817Z"
   },
   "res30": {
-    "reach": 2228,
-    "views": 20674,
-    "profile_views": 72,
-    "accounts_engaged": 61
+    "reach": 2282,
+    "views": 20712,
+    "profile_views": 73,
+    "accounts_engaged": 77
   },
   "posts": [
     {
@@ -1933,12 +1933,12 @@
       "timestamp": "2026-12-17T17:02:22+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhDqtsIBxwq/",
-      "like_count": 0,
+      "like_count": 16,
       "comments_count": 0,
       "caption": "Ideal para ese regalo especial que estabas buscando para los que aman este universo tierno. Encontralo en Maipú 175, Agencia Albor. ¿A quién se lo vas a regalar? 🎀\n#hellokitty #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
-      "saved": 0,
+      "reach": 85,
+      "views": 103,
+      "saved": 1,
       "shares": 0
     },
     {
@@ -3684,7 +3684,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-17T17:02:35.840Z",
+  "actualizado": "2026-12-17T18:01:49.117Z",
   "aud": {
     "edad": [
       {

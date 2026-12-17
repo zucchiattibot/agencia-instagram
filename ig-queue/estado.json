@@ -39,7 +39,7 @@
     "mxov37kni2g",
     "mxov0lkcxrt"
   ],
-  "statsEl": "2026-12-17T17:02:35.840Z",
+  "statsEl": "2026-12-17T18:01:49.117Z",
   "stUltima": {
     "cuando": "2026-12-16T23:01:49.073Z",
     "franja": "19:45",
@@ -47,7 +47,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-17T17:01:36.425Z",
+    "cuando": "2026-12-17T18:01:42.942Z",
     "cola": 46,
     "enRepo": 45,
     "pendientes": []
@@ -185,7 +185,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-17",
