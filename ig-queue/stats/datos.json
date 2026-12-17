@@ -1827,20 +1827,20 @@
     "18124744991000711": {
       "t": "2026-12-16T11:28:53+0000",
       "tipo": "VIDEO",
-      "a": 104,
-      "v": 112
+      "a": 109,
+      "v": 118
     },
     "17986731645003630": {
       "t": "2026-12-16T20:52:53+0000",
       "tipo": "IMAGE",
-      "a": 70,
-      "v": 74
+      "a": 77,
+      "v": 85
     },
     "18112909049207351": {
       "t": "2026-12-16T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 53,
-      "v": 58
+      "a": 57,
+      "v": 67
     }
   },
   "seguidores": {
@@ -1919,13 +1919,13 @@
     "follows_count": 668,
     "media_count": 716,
     "id": "28888466970748824",
-    "el": "2026-12-17T03:01:36.636Z"
+    "el": "2026-12-17T04:01:33.657Z"
   },
   "res30": {
-    "reach": 2187,
-    "views": 21137,
+    "reach": 2196,
+    "views": 21172,
     "profile_views": 73,
-    "accounts_engaged": 60
+    "accounts_engaged": 61
   },
   "posts": [
     {
@@ -1936,8 +1936,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Para tener siempre a mano la campaña de una levantada épica que quedó en la historia del Millo 🏆\nPasá a buscarlo por Maipú 175, Agencia Albor.\n\n#elmasgrande #revistaole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 8,
-      "views": 15,
+      "reach": 11,
+      "views": 18,
       "saved": 0,
       "shares": 0
     },
@@ -1949,8 +1949,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 24,
-      "views": 27,
+      "reach": 36,
+      "views": 41,
       "saved": 0,
       "shares": 0
     },
@@ -3658,7 +3658,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-17T03:01:42.909Z",
+  "actualizado": "2026-12-17T04:01:38.393Z",
   "aud": {
     "edad": [
       {
