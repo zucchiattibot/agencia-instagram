@@ -1,7 +1,9 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {},
+  "stFranjas": {
+    "2026-12-17 17:15": "ok"
+  },
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -37,20 +39,23 @@
     "mxi4yrphoxi",
     "mxnue4vfpc6",
     "mxov37kni2g",
-    "mxov0lkcxrt"
+    "mxov0lkcxrt",
+    "mxov0xys5v0"
   ],
-  "statsEl": "2026-12-17T20:01:47.255Z",
+  "statsEl": "2026-12-17T21:02:20.190Z",
   "stUltima": {
-    "cuando": "2026-12-16T23:01:49.073Z",
-    "franja": "19:45",
+    "cuando": "2026-12-17T21:02:06.539Z",
+    "franja": "17:15",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-17T20:01:37.783Z",
+    "cuando": "2026-12-17T21:01:50.887Z",
     "cola": 46,
     "enRepo": 45,
-    "pendientes": []
+    "pendientes": [
+      "17:15"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -185,7 +190,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 3 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-17",
@@ -213,7 +218,8 @@
   },
   "fdfb": {
     "franjas": {
-      "2026-12-17 12:30": "ok"
+      "2026-12-17 12:30": "ok",
+      "2026-12-17 17:15": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
@@ -282,11 +288,12 @@
       "cmxp5wbkx-fb",
       "mrcmxosmpp7ndghrm-fb",
       "mrcmxp2kzn3n2x05c-fb",
-      "mrcmxq8ibncmbvp61-fb"
+      "mrcmxq8ibncmbvp61-fb",
+      "mrcmxrxr4576qy21w-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-17T15:32:36.445Z",
-      "franja": "12:30",
+      "cuando": "2026-12-17T21:02:11.722Z",
+      "franja": "17:15",
       "ok": 1,
       "fallos": 0
     },
@@ -334,10 +341,12 @@
       "cmxp5wbkx-fb": "2026-12-15T21:01:53.154Z",
       "mrcmxosmpp7ndghrm-fb": "2026-12-15T23:01:39.854Z",
       "mrcmxp2kzn3n2x05c-fb": "2026-12-16T11:03:43.014Z",
-      "mrcmxq8ibncmbvp61-fb": "2026-12-17T15:32:36.444Z"
+      "mrcmxq8ibncmbvp61-fb": "2026-12-17T15:32:36.444Z",
+      "mrcmxrxr4576qy21w-fb": "2026-12-17T21:02:11.722Z"
     },
     "usadosDia": {
-      "mrcmxq8ibncmbvp61-fb": "2026-12-17"
+      "mrcmxq8ibncmbvp61-fb": "2026-12-17",
+      "mrcmxrxr4576qy21w-fb": "2026-12-17"
     },
     "carga": {
       "nivel": 0,
@@ -346,8 +355,8 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 5 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de cantidad hoy: una salida menos (20:15) para comparar el alcance por publicación.",
-    "ultimaProv": "Clarin",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 7 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de cantidad hoy: una salida menos (20:15) para comparar el alcance por publicación.",
+    "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-17",
       "h": "",
@@ -380,7 +389,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (20:15) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxov0lkcxrt",
+  "stUltimaId": "mxov0xys5v0",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -416,9 +425,12 @@
     "mxi4yrphoxi": "2026-12-14T10:58:04.124Z",
     "mxnue4vfpc6": "2026-12-16T11:29:30.686Z",
     "mxov37kni2g": "2026-12-16T20:53:01.463Z",
-    "mxov0lkcxrt": "2026-12-16T23:01:49.073Z"
+    "mxov0lkcxrt": "2026-12-16T23:01:49.073Z",
+    "mxov0xys5v0": "2026-12-17T21:02:06.539Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mxov0xys5v0": "2026-12-17"
+  },
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-12-09T21:02:33.776Z",
