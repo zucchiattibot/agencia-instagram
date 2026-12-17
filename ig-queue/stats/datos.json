@@ -1833,14 +1833,14 @@
     "17986731645003630": {
       "t": "2026-12-16T20:52:53+0000",
       "tipo": "IMAGE",
-      "a": 114,
-      "v": 123
+      "a": 118,
+      "v": 126
     },
     "18112909049207351": {
       "t": "2026-12-16T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 96,
-      "v": 105
+      "a": 101,
+      "v": 112
     }
   },
   "seguidores": {
@@ -1911,21 +1911,21 @@
     "2026-12-14": 1405,
     "2026-12-15": 1405,
     "2026-12-16": 1405,
-    "2026-12-17": 1405
+    "2026-12-17": 1404
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1405,
+    "followers_count": 1404,
     "follows_count": 668,
     "media_count": 717,
     "id": "28888466970748824",
-    "el": "2026-12-17T13:01:42.473Z"
+    "el": "2026-12-17T14:01:40.386Z"
   },
   "res30": {
     "reach": 2228,
-    "views": 20618,
+    "views": 20635,
     "profile_views": 72,
-    "accounts_engaged": 60
+    "accounts_engaged": 61
   },
   "posts": [
     {
@@ -1936,10 +1936,10 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Por fin una tardecita libre para meterse en un mundo donde no mandan los audios de diez minutos ni el grupo de WhatsApp del consorcio. ☕ Con\n los cantos ilustrados que trae esta edición, la lectura se disfruta el doble. Pasá a buscar La abadía de Northanger por Maipú 175, Agencia Albor. Comentá ABADÍA y te la guardamos.\n#janeausten #lecturas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 3,
+      "views": 6,
       "saved": 0,
-      "shares": 0
+      "shares": 1
     },
     {
       "id": "18143683414627744",
@@ -1950,7 +1950,7 @@
       "comments_count": 0,
       "caption": "Para tener siempre a mano la campaña de una levantada épica que quedó en la historia del Millo 🏆\nPasá a buscarlo por Maipú 175, Agencia Albor.\n\n#elmasgrande #revistaole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 14,
-      "views": 21,
+      "views": 22,
       "saved": 0,
       "shares": 0
     },
@@ -3671,7 +3671,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-17T13:01:50.112Z",
+  "actualizado": "2026-12-17T14:01:46.611Z",
   "aud": {
     "edad": [
       {
