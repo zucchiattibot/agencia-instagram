@@ -1,13 +1,22 @@
 {
   "reglas": [
     {
-      "id": "amwcneiwak1",
+      "id": "amxrzpfciyx",
       "moneda": "BTC",
       "dir": "down",
-      "precio": 74000,
+      "precio": 45000,
       "rev": 1,
       "activa": true,
-      "creada": "2026-11-11T21:45:47.818Z"
+      "creada": "2026-12-17T20:06:26.802Z"
+    },
+    {
+      "id": "amxrzpn376x",
+      "moneda": "BTC",
+      "dir": "up",
+      "precio": 47000,
+      "rev": 1,
+      "activa": true,
+      "creada": "2026-12-17T20:06:36.835Z"
     }
   ]
 }
