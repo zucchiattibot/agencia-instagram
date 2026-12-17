@@ -39,7 +39,7 @@
     "mxov37kni2g",
     "mxov0lkcxrt"
   ],
-  "statsEl": "2026-12-17T04:01:38.393Z",
+  "statsEl": "2026-12-17T05:01:48.266Z",
   "stUltima": {
     "cuando": "2026-12-16T23:01:49.073Z",
     "franja": "19:45",
@@ -47,7 +47,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-17T04:01:32.671Z",
+    "cuando": "2026-12-17T05:01:42.628Z",
     "cola": 46,
     "enRepo": 45,
     "pendientes": []
