@@ -1833,14 +1833,14 @@
     "17986731645003630": {
       "t": "2026-12-16T20:52:53+0000",
       "tipo": "IMAGE",
-      "a": 126,
-      "v": 135
+      "a": 128,
+      "v": 137
     },
     "18112909049207351": {
       "t": "2026-12-16T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 109,
-      "v": 121
+      "a": 110,
+      "v": 122
     }
   },
   "seguidores": {
@@ -1919,13 +1919,13 @@
     "follows_count": 668,
     "media_count": 718,
     "id": "28888466970748824",
-    "el": "2026-12-17T18:01:43.817Z"
+    "el": "2026-12-17T19:01:43.569Z"
   },
   "res30": {
-    "reach": 2282,
-    "views": 20712,
+    "reach": 2310,
+    "views": 20803,
     "profile_views": 73,
-    "accounts_engaged": 77
+    "accounts_engaged": 80
   },
   "posts": [
     {
@@ -1933,11 +1933,11 @@
       "timestamp": "2026-12-17T17:02:22+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhDqtsIBxwq/",
-      "like_count": 16,
+      "like_count": 17,
       "comments_count": 0,
       "caption": "Ideal para ese regalo especial que estabas buscando para los que aman este universo tierno. Encontralo en Maipú 175, Agencia Albor. ¿A quién se lo vas a regalar? 🎀\n#hellokitty #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 85,
-      "views": 103,
+      "reach": 112,
+      "views": 125,
       "saved": 1,
       "shares": 0
     },
@@ -1975,8 +1975,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 109,
-      "views": 131,
+      "reach": 110,
+      "views": 132,
       "saved": 0,
       "shares": 0
     },
@@ -3684,7 +3684,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-17T18:01:49.117Z",
+  "actualizado": "2026-12-17T19:01:50.086Z",
   "aud": {
     "edad": [
       {
