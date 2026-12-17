@@ -1833,14 +1833,14 @@
     "17986731645003630": {
       "t": "2026-12-16T20:52:53+0000",
       "tipo": "IMAGE",
-      "a": 96,
-      "v": 102
+      "a": 105,
+      "v": 113
     },
     "18112909049207351": {
       "t": "2026-12-16T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 81,
-      "v": 89
+      "a": 90,
+      "v": 99
     }
   },
   "seguidores": {
@@ -1917,17 +1917,30 @@
     "username": "agenciaalbor",
     "followers_count": 1405,
     "follows_count": 668,
-    "media_count": 716,
+    "media_count": 717,
     "id": "28888466970748824",
-    "el": "2026-12-17T11:01:38.965Z"
+    "el": "2026-12-17T12:02:01.634Z"
   },
   "res30": {
     "reach": 2228,
-    "views": 20572,
-    "profile_views": 71,
+    "views": 20601,
+    "profile_views": 72,
     "accounts_engaged": 60
   },
   "posts": [
+    {
+      "id": "17960498790279636",
+      "timestamp": "2026-12-17T12:01:56+0000",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DhDIZoZkcq9/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Por fin una tardecita libre para meterse en un mundo donde no mandan los audios de diez minutos ni el grupo de WhatsApp del consorcio. ☕ Con\n los cantos ilustrados que trae esta edición, la lectura se disfruta el doble. Pasá a buscar La abadía de Northanger por Maipú 175, Agencia Albor. Comentá ABADÍA y te la guardamos.\n#janeausten #lecturas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18143683414627744",
       "timestamp": "2026-12-17T01:01:43+0000",
@@ -1937,7 +1950,7 @@
       "comments_count": 0,
       "caption": "Para tener siempre a mano la campaña de una levantada épica que quedó en la historia del Millo 🏆\nPasá a buscarlo por Maipú 175, Agencia Albor.\n\n#elmasgrande #revistaole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 13,
-      "views": 20,
+      "views": 21,
       "saved": 0,
       "shares": 0
     },
@@ -1950,7 +1963,7 @@
       "comments_count": 0,
       "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 109,
-      "views": 130,
+      "views": 131,
       "saved": 0,
       "shares": 0
     },
@@ -3658,7 +3671,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-17T11:01:45.271Z",
+  "actualizado": "2026-12-17T12:02:08.883Z",
   "aud": {
     "edad": [
       {
