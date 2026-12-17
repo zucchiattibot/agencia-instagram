@@ -1827,20 +1827,20 @@
     "18124744991000711": {
       "t": "2026-12-16T11:28:53+0000",
       "tipo": "VIDEO",
-      "a": 99,
-      "v": 108
+      "a": 104,
+      "v": 112
     },
     "17986731645003630": {
       "t": "2026-12-16T20:52:53+0000",
       "tipo": "IMAGE",
-      "a": 58,
-      "v": 65
+      "a": 70,
+      "v": 74
     },
     "18112909049207351": {
       "t": "2026-12-16T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 41,
-      "v": 52
+      "a": 53,
+      "v": 58
     }
   },
   "seguidores": {
@@ -1910,7 +1910,8 @@
     "2026-12-13": 1404,
     "2026-12-14": 1405,
     "2026-12-15": 1405,
-    "2026-12-16": 1405
+    "2026-12-16": 1405,
+    "2026-12-17": 1405
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -1918,11 +1919,11 @@
     "follows_count": 668,
     "media_count": 716,
     "id": "28888466970748824",
-    "el": "2026-12-17T02:01:40.536Z"
+    "el": "2026-12-17T03:01:36.636Z"
   },
   "res30": {
     "reach": 2187,
-    "views": 21087,
+    "views": 21137,
     "profile_views": 73,
     "accounts_engaged": 60
   },
@@ -1935,8 +1936,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Para tener siempre a mano la campaña de una levantada épica que quedó en la historia del Millo 🏆\nPasá a buscarlo por Maipú 175, Agencia Albor.\n\n#elmasgrande #revistaole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 3,
-      "views": 6,
+      "reach": 8,
+      "views": 15,
       "saved": 0,
       "shares": 0
     },
@@ -1945,11 +1946,11 @@
       "timestamp": "2026-12-16T16:02:00+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhA_C_PAedX/",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 19,
-      "views": 22,
+      "reach": 24,
+      "views": 27,
       "saved": 0,
       "shares": 0
     },
@@ -1962,7 +1963,7 @@
       "comments_count": 0,
       "caption": "¿Te imaginás desmoldar tus budines sin que se rompan y limpiar el molde en segundos? 🍰 Con la budinera de silicona premium de Super Repostería te olvidás de que se peguen y el bizcocho sale entero. \n\nYa está disponible la entrega N°7 a solo $14.999,90. Pasá a buscar la tuya por Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#soklingen #budinera #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 14,
-      "views": 26,
+      "views": 29,
       "saved": 0,
       "shares": 0
     },
@@ -1975,7 +1976,7 @@
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 138,
-      "views": 163,
+      "views": 164,
       "saved": 0,
       "shares": 1
     },
@@ -1987,8 +1988,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Hay domingos que piden a gritos un buen disco girando en la bandeja. 🎸 Descubrí los vinilos de rock de acá y de afuera que vinieron en este carrusel y llevate\n tu preferido.\n\nTe esperamos en Maipú 175, Agencia Albor, para armar tu pedido.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#therollingstones #rockargentino #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 21,
-      "views": 53,
+      "reach": 22,
+      "views": 56,
       "saved": 0,
       "shares": 0
     },
@@ -3657,7 +3658,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-17T02:01:49.068Z",
+  "actualizado": "2026-12-17T03:01:42.909Z",
   "aud": {
     "edad": [
       {
@@ -4560,6 +4561,10 @@
     "2026-12-15": {
       "a": 272,
       "v": 613
+    },
+    "2026-12-16": {
+      "a": 164,
+      "v": 415
     }
   }
 }
