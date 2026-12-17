@@ -1839,14 +1839,14 @@
     "18112909049207351": {
       "t": "2026-12-16T23:01:41+0000",
       "tipo": "IMAGE",
-      "a": 120,
-      "v": 132
+      "a": 124,
+      "v": 138
     },
     "18115407803241422": {
       "t": "2026-12-17T21:01:57+0000",
       "tipo": "IMAGE",
-      "a": 12,
-      "v": 16
+      "a": 27,
+      "v": 38
     }
   },
   "seguidores": {
@@ -1925,11 +1925,11 @@
     "follows_count": 668,
     "media_count": 719,
     "id": "28888466970748824",
-    "el": "2026-12-17T22:01:59.045Z"
+    "el": "2026-12-17T23:01:40.803Z"
   },
   "res30": {
     "reach": 2319,
-    "views": 20854,
+    "views": 20884,
     "profile_views": 73,
     "accounts_engaged": 80
   },
@@ -1942,8 +1942,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Escuchaste alguna vez ese sonido único girando en la bandeja? 🎶 Para los que llevan el rock en la sangre, tener los discos originales es otra cosa. Pasá a buscar la entrega N°2 por Maipú 175, Agencia Albor. Comentá DISCO si querés que te guardemos el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 4,
+      "views": 7,
       "saved": 0,
       "shares": 0
     },
@@ -1955,8 +1955,8 @@
       "like_count": 17,
       "comments_count": 0,
       "caption": "Ideal para ese regalo especial que estabas buscando para los que aman este universo tierno. Encontralo en Maipú 175, Agencia Albor. ¿A quién se lo vas a regalar? 🎀\n#hellokitty #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 119,
-      "views": 132,
+      "reach": 120,
+      "views": 133,
       "saved": 1,
       "shares": 2
     },
@@ -2020,8 +2020,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 138,
-      "views": 164,
+      "reach": 139,
+      "views": 165,
       "saved": 0,
       "shares": 1
     },
@@ -3703,7 +3703,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-17T22:02:08.271Z",
+  "actualizado": "2026-12-17T23:01:48.076Z",
   "aud": {
     "edad": [
       {
