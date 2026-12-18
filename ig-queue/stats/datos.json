@@ -1845,14 +1845,20 @@
     "18115407803241422": {
       "t": "2026-12-17T21:01:57+0000",
       "tipo": "IMAGE",
-      "a": 88,
-      "v": 92
+      "a": 98,
+      "v": 109
     },
     "18179480323460310": {
       "t": "2026-12-18T00:01:43+0000",
       "tipo": "IMAGE",
-      "a": 65,
-      "v": 71
+      "a": 77,
+      "v": 87
+    },
+    "18450091969177692": {
+      "t": "2026-12-18T11:01:48+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1932,11 +1938,11 @@
     "follows_count": 668,
     "media_count": 718,
     "id": "28888466970748824",
-    "el": "2026-12-18T10:01:37.403Z"
+    "el": "2026-12-18T11:01:58.559Z"
   },
   "res30": {
     "reach": 2038,
-    "views": 20259,
+    "views": 20292,
     "profile_views": 75,
     "accounts_engaged": 81
   },
@@ -1962,8 +1968,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Escuchaste alguna vez ese sonido único girando en la bandeja? 🎶 Para los que llevan el rock en la sangre, tener los discos originales es otra cosa. Pasá a buscar la entrega N°2 por Maipú 175, Agencia Albor. Comentá DISCO si querés que te guardemos el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 14,
-      "views": 22,
+      "reach": 15,
+      "views": 23,
       "saved": 0,
       "shares": 0
     },
@@ -3723,7 +3729,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-18T10:01:43.655Z",
+  "actualizado": "2026-12-18T11:02:05.835Z",
   "aud": {
     "edad": [
       {
