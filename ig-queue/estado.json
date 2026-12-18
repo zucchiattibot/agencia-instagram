@@ -46,7 +46,7 @@
     "mxpzpytsmnj",
     "mxov0clutlc"
   ],
-  "statsEl": "2026-12-18T17:02:17.330Z",
+  "statsEl": "2026-12-18T18:01:51.140Z",
   "stUltima": {
     "cuando": "2026-12-18T12:01:51.797Z",
     "franja": "09:00",
@@ -54,7 +54,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-18T17:01:38.508Z",
+    "cuando": "2026-12-18T18:01:40.536Z",
     "cola": 48,
     "enRepo": 47,
     "pendientes": []
@@ -199,7 +199,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-18",
