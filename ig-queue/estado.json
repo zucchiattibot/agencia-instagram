@@ -1,10 +1,7 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {
-    "2026-12-17 17:15": "ok",
-    "2026-12-17 20:30": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -44,7 +41,7 @@
     "mxov0xys5v0",
     "mxov2j7gs2r"
   ],
-  "statsEl": "2026-12-18T02:01:39.968Z",
+  "statsEl": "2026-12-18T03:01:42.659Z",
   "stUltima": {
     "cuando": "2026-12-18T00:01:51.724Z",
     "franja": "20:30",
@@ -52,18 +49,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-18T02:01:33.559Z",
+    "cuando": "2026-12-18T03:01:35.932Z",
     "cola": 46,
     "enRepo": 45,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-17 09:00": "ok",
-      "2026-12-17 13:45": "ok",
-      "2026-12-17 19:00": "ok",
-      "2026-12-17 21:00": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -182,25 +174,20 @@
       "mrcmxrxr4576qy21w-ig": "2026-12-17T22:01:58.033Z",
       "mrcmxntj70vted2f4-ig": "2026-12-18T00:02:24.415Z"
     },
-    "usadosDia": {
-      "mrcmxosmpp7ndghrm-ig": "2026-12-17",
-      "mrcmxp2lgf6iq3113-ig": "2026-12-17",
-      "mrcmxrxr4576qy21w-ig": "2026-12-17",
-      "mrcmxntj70vted2f4-ig": "2026-12-17"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-17",
+      "dia": "2026-12-18",
       "extras": [
         "09:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
     "ultimaProv": "La Nacion",
     "prueba": {
-      "dia": "2026-12-17",
+      "dia": "2026-12-18",
       "h": "",
       "de": "",
       "tramo": ""
@@ -224,10 +211,7 @@
     ]
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-17 12:30": "ok",
-      "2026-12-17 17:15": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -350,24 +334,21 @@
       "mrcmxq8ibncmbvp61-fb": "2026-12-17T15:32:36.444Z",
       "mrcmxrxr4576qy21w-fb": "2026-12-17T21:02:11.722Z"
     },
-    "usadosDia": {
-      "mrcmxq8ibncmbvp61-fb": "2026-12-17",
-      "mrcmxrxr4576qy21w-fb": "2026-12-17"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-17",
+      "dia": "2026-12-18",
       "extras": [],
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 6 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de cantidad hoy: una salida menos (20:15) para comparar el alcance por publicación.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 6 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 10:30 (mañana) en lugar de 19:45.",
     "ultimaProv": "La Nacion",
     "prueba": {
-      "dia": "2026-12-17",
-      "h": "",
-      "de": "",
-      "tramo": ""
+      "dia": "2026-12-18",
+      "h": "10:30",
+      "de": "19:45",
+      "tramo": "mañana"
     },
     "pruebaRec": [
       {
@@ -375,7 +356,7 @@
         "tramo": "primera mañana"
       }
     ],
-    "pruebaUlt": "2026-12-16",
+    "pruebaUlt": "2026-12-18",
     "menos": {
       "dia": "2026-12-17",
       "ult": "2026-12-17",
@@ -391,8 +372,7 @@
       "2026-12-05",
       "2026-12-13",
       "2026-12-17"
-    ],
-    "infoMenos": "Prueba de cantidad hoy: una salida menos (20:15) para comparar el alcance por publicación."
+    ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "mxov2j7gs2r",
@@ -435,10 +415,7 @@
     "mxov0xys5v0": "2026-12-17T21:02:06.539Z",
     "mxov2j7gs2r": "2026-12-18T00:01:51.724Z"
   },
-  "stUsadosDia": {
-    "mxov0xys5v0": "2026-12-17",
-    "mxov2j7gs2r": "2026-12-17"
-  },
+  "stUsadosDia": {},
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-12-09T21:02:33.776Z",
@@ -532,7 +509,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-09T21:02:33.776Z",
   "stPrueba": {
-    "dia": "2026-12-17",
+    "dia": "2026-12-18",
     "h": "",
     "de": "",
     "tramo": ""
