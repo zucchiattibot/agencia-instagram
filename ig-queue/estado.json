@@ -46,7 +46,7 @@
     "mxpzpytsmnj",
     "mxov0clutlc"
   ],
-  "statsEl": "2026-12-18T13:01:41.601Z",
+  "statsEl": "2026-12-18T14:02:11.276Z",
   "stUltima": {
     "cuando": "2026-12-18T12:01:51.797Z",
     "franja": "09:00",
@@ -54,7 +54,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-18T13:01:32.737Z",
+    "cuando": "2026-12-18T14:01:55.979Z",
     "cola": 48,
     "enRepo": 47,
     "pendientes": []
@@ -222,7 +222,9 @@
     ]
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-18 10:30": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -291,11 +293,12 @@
       "mrcmxosmpp7ndghrm-fb",
       "mrcmxp2kzn3n2x05c-fb",
       "mrcmxq8ibncmbvp61-fb",
-      "mrcmxrxr4576qy21w-fb"
+      "mrcmxrxr4576qy21w-fb",
+      "cmxszrrzh-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-17T21:02:11.722Z",
-      "franja": "17:15",
+      "cuando": "2026-12-18T14:02:02.504Z",
+      "franja": "10:30",
       "ok": 1,
       "fallos": 0
     },
@@ -342,9 +345,12 @@
       "mrcmxosmpp7ndghrm-fb": "2026-12-15T23:01:39.854Z",
       "mrcmxp2kzn3n2x05c-fb": "2026-12-16T11:03:43.014Z",
       "mrcmxq8ibncmbvp61-fb": "2026-12-17T15:32:36.444Z",
-      "mrcmxrxr4576qy21w-fb": "2026-12-17T21:02:11.722Z"
+      "mrcmxrxr4576qy21w-fb": "2026-12-17T21:02:11.722Z",
+      "cmxszrrzh-fb": "2026-12-18T14:02:02.503Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "cmxszrrzh-fb": "2026-12-18"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-18",
@@ -364,6 +370,10 @@
       {
         "t": "2026-12-16T11:03:43.015Z",
         "tramo": "primera mañana"
+      },
+      {
+        "t": "2026-12-18T14:02:02.504Z",
+        "tramo": "mañana"
       }
     ],
     "pruebaUlt": "2026-12-18",

@@ -1845,26 +1845,26 @@
     "18115407803241422": {
       "t": "2026-12-17T21:01:57+0000",
       "tipo": "IMAGE",
-      "a": 119,
-      "v": 125
+      "a": 124,
+      "v": 132
     },
     "18179480323460310": {
       "t": "2026-12-18T00:01:43+0000",
       "tipo": "IMAGE",
-      "a": 96,
-      "v": 106
+      "a": 103,
+      "v": 111
     },
     "18450091969177692": {
       "t": "2026-12-18T11:01:48+0000",
       "tipo": "IMAGE",
-      "a": 37,
-      "v": 45
+      "a": 46,
+      "v": 59
     },
     "18140128681737018": {
       "t": "2026-12-18T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 11,
-      "v": 19
+      "a": 24,
+      "v": 27
     }
   },
   "seguidores": {
@@ -1936,19 +1936,19 @@
     "2026-12-15": 1405,
     "2026-12-16": 1405,
     "2026-12-17": 1404,
-    "2026-12-18": 1404
+    "2026-12-18": 1403
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1404,
-    "follows_count": 668,
+    "followers_count": 1403,
+    "follows_count": 667,
     "media_count": 719,
     "id": "28888466970748824",
-    "el": "2026-12-18T13:01:34.559Z"
+    "el": "2026-12-18T14:02:04.121Z"
   },
   "res30": {
     "reach": 2038,
-    "views": 20421,
+    "views": 20462,
     "profile_views": 77,
     "accounts_engaged": 81
   },
@@ -1961,8 +1961,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Llegó el momento de armar el kart con tus propias manos y seguir completando esta colección que desafía el ingenio 🏎️💨\n\nLa entrega N°3 de Meccano Masters ya está disponible y trae 49 piezas metálicas reales para que construyas un modelo increíble paso a paso 🔩✨\n\nCada fascículo viene con las instrucciones exactas y curiosidades sobre el vehículo, ideal para pasar horas entretenidos y estimular la creatividad en casa 📖🛠️\n\nRecordá que uniendo los distintos vehículos de la serie vas a poder armar modelos exclusivos como un cohete o un submarino 🚀🌊\n\nPasá a buscar tu ejemplar por Maipú 175, Agencia Albor, o mandanos un mensaje para reservarlo antes de que se agote 🛒💬\n\n#MeccanoMasters #juguetesdidacticos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 5,
-      "views": 13,
+      "reach": 7,
+      "views": 16,
       "saved": 0,
       "shares": 0
     },
@@ -1975,7 +1975,7 @@
       "comments_count": 0,
       "caption": "¿Pensando en un presente especial para ese fanático de la buena música que cumple años? 🎁 Escuchar los grandes temas en este formato es un viaje directo a otra época. Pasá a buscarlo por Maipú 175, Agencia Albor, Maipú 175, Agencia Albor y sorprendelo.\n#davidbowie #regalosoriginales #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 24,
-      "views": 12,
+      "views": 13,
       "saved": 0,
       "shares": 0
     },
@@ -3748,7 +3748,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-18T13:01:41.601Z",
+  "actualizado": "2026-12-18T14:02:11.276Z",
   "aud": {
     "edad": [
       {
