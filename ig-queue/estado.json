@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-18 07:15": "ok",
     "2026-12-18 09:00": "ok",
-    "2026-12-18 16:45": "ok"
+    "2026-12-18 16:45": "ok",
+    "2026-12-18 20:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -46,20 +47,23 @@
     "mxov2j7gs2r",
     "mxpzpytsmnj",
     "mxov0clutlc",
-    "mxov3yapiri"
+    "mxov3yapiri",
+    "mxsulzyhu84"
   ],
-  "statsEl": "2026-12-18T22:01:52.301Z",
+  "statsEl": "2026-12-18T23:01:59.287Z",
   "stUltima": {
-    "cuando": "2026-12-18T20:02:23.271Z",
-    "franja": "16:45",
+    "cuando": "2026-12-18T23:01:52.427Z",
+    "franja": "20:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-18T22:01:31.553Z",
+    "cuando": "2026-12-18T23:01:38.651Z",
     "cola": 48,
     "enRepo": 47,
-    "pendientes": []
+    "pendientes": [
+      "20:00"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -205,7 +209,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-18",
@@ -405,7 +409,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxov3yapiri",
+  "stUltimaId": "mxsulzyhu84",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -446,12 +450,14 @@
     "mxov2j7gs2r": "2026-12-18T00:01:51.724Z",
     "mxpzpytsmnj": "2026-12-18T11:01:56.833Z",
     "mxov0clutlc": "2026-12-18T12:01:51.797Z",
-    "mxov3yapiri": "2026-12-18T20:02:23.271Z"
+    "mxov3yapiri": "2026-12-18T20:02:23.271Z",
+    "mxsulzyhu84": "2026-12-18T23:01:52.427Z"
   },
   "stUsadosDia": {
     "mxpzpytsmnj": "2026-12-18",
     "mxov0clutlc": "2026-12-18",
-    "mxov3yapiri": "2026-12-18"
+    "mxov3yapiri": "2026-12-18",
+    "mxsulzyhu84": "2026-12-18"
   },
   "autoBase": {
     "feed-ig/config.json": {
