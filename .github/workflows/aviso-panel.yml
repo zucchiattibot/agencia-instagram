@@ -1,4 +1,4 @@
-# ag-relevo v1
+# ag-relevo v2
 name: Aviso del panel
 on:
   workflow_dispatch:
@@ -27,7 +27,9 @@ jobs:
             x.setAuthTag(d.subarray(-16));
             const body = Buffer.concat([x.update(d.subarray(0, -16)), x.final()]).toString();
             for (let n = 1; n <= 4; n++) {
-              const r = await fetch('https://ntfy.sh/', { method: 'POST', body });
+              const r = await fetch('https://ntfy.sh/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body });
+              const rt = await r.text().catch(() => '');
+              console.log('Aviso de ' + Buffer.byteLength(body) + ' bytes; ntfy respondio ' + r.status + ' ' + rt.slice(0, 300));
               if (r.ok) return console.log('Enviado');
               console.log('ntfy respondio ' + r.status);
               await new Promise(f => setTimeout(f, n * 15000));
