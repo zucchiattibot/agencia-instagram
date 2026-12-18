@@ -48,7 +48,7 @@
     "mxov0clutlc",
     "mxov3yapiri"
   ],
-  "statsEl": "2026-12-18T21:01:42.173Z",
+  "statsEl": "2026-12-18T22:01:52.301Z",
   "stUltima": {
     "cuando": "2026-12-18T20:02:23.271Z",
     "franja": "16:45",
@@ -56,7 +56,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-18T21:01:33.396Z",
+    "cuando": "2026-12-18T22:01:31.553Z",
     "cola": 48,
     "enRepo": 47,
     "pendientes": []
@@ -64,7 +64,8 @@
   "fdig": {
     "franjas": {
       "2026-12-18 09:00": "ok",
-      "2026-12-18 13:15": "ok"
+      "2026-12-18 13:15": "ok",
+      "2026-12-18 18:45": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -134,11 +135,12 @@
       "mrcmxrxr4576qy21w-ig",
       "mrcmxntj70vted2f4-ig",
       "mrcmxrxr82nxpv7xu-ig",
-      "cmxszrrzh-ig"
+      "cmxszrrzh-ig",
+      "mrcmxtbgydby6x59i-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-18T17:02:07.005Z",
-      "franja": "13:15",
+      "cuando": "2026-12-18T22:01:42.616Z",
+      "franja": "18:45",
       "ok": 1,
       "fallos": 0
     },
@@ -186,11 +188,13 @@
       "mrcmxrxr4576qy21w-ig": "2026-12-17T22:01:58.033Z",
       "mrcmxntj70vted2f4-ig": "2026-12-18T00:02:24.415Z",
       "mrcmxrxr82nxpv7xu-ig": "2026-12-18T12:02:01.568Z",
-      "cmxszrrzh-ig": "2026-12-18T17:02:07.003Z"
+      "cmxszrrzh-ig": "2026-12-18T17:02:07.003Z",
+      "mrcmxtbgydby6x59i-ig": "2026-12-18T22:01:42.615Z"
     },
     "usadosDia": {
       "mrcmxrxr82nxpv7xu-ig": "2026-12-18",
-      "cmxszrrzh-ig": "2026-12-18"
+      "cmxszrrzh-ig": "2026-12-18",
+      "mrcmxtbgydby6x59i-ig": "2026-12-18"
     },
     "carga": {
       "nivel": 1,
@@ -202,7 +206,7 @@
       "cambio": "2026-12-16"
     },
     "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
-    "ultimaProv": "La Nacion",
+    "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-18",
       "h": "",
