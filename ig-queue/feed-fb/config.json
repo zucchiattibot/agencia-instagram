@@ -1208,32 +1208,6 @@
       ]
     },
     {
-      "id": "mrcmxszogn3a6m4q1-fb",
-      "matId": "rcmxszogn3a6m4q1",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxszogn3a6m4q1.jpg",
-      "caption": "Aquellos domingos de ruta en familia y las charlas interminables sobre el Falcon, el Chevy y el glorioso Renault 18. Tenerlo en miniatura escala 1:43 es volver un ratito a esa época dorada donde cada viaje en ruta tenía otro sabor. 🚗💨\n\nSumá el Renault 18 GTL 1986 a tu vitrina y pasá a buscarlo por Maipú 175, Agencia Albor.\n\n#renault18 #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797598443383,
-      "prov": "Silmar",
-      "shas": [
-        "39d568d0bed46f1b16e8841fa6a90f5351b8659e"
-      ]
-    },
-    {
-      "id": "mrcmxsznyn2rtsvdq-fb",
-      "matId": "rcmxsznyn2rtsvdq",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxsznyn2rtsvdq.jpg",
-      "caption": "¿Te acordás de verlos pasar cargados por las rutas nacionales en otra época? 🛣️\n\nEl Mercedes-Benz L 311 de 1959 que transportaba los quesitos Adler llega en una edición especial imperdible para quienes coleccionan miniatura y nostalgia a escala 1:43.\n\nPodés consultar todas tus dudas y asegurar tu ejemplar acercándote a Maipú 175, Agencia Albor, o mandándonos un mensaje por WhatsApp.\n\nEncontranos en Agencia Albor, Carlos Casares.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797598451282,
-      "prov": "Silmar",
-      "shas": [
-        "df5ffa291765f7da0e6f0aaf71b91034ac023ef8"
-      ]
-    },
-    {
       "id": "mrcmxsznr4ke6cx9j-fb",
       "matId": "rcmxsznr4ke6cx9j",
       "tipo": "image",
@@ -1247,17 +1221,23 @@
       ]
     },
     {
-      "id": "mrcmxsznjecpwetr6-fb",
-      "matId": "rcmxsznjecpwetr6",
+      "id": "cmxszrrzh-fb",
+      "matId": "rcmxszogn3a6m4q1",
+      "matIds": [
+        "rcmxszogn3a6m4q1",
+        "rcmxsznjecpwetr6",
+        "rcmxsznyn2rtsvdq"
+      ],
       "tipo": "image",
       "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxsznjecpwetr6.jpg",
-      "caption": "Pairetti y el Chevrolet 250 que hizo historia en las rutas nacionales ya tienen su lugar en la vitrina con esta miniatura perfecta del Turismo Carretera. Te esperamos en Maipú 175, Agencia Albor, o escribinos por WhatsApp para consultar cómo hacerte con el tuyo.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797598465008,
-      "prov": "Silmar",
-      "shas": [
-        "e8cee6c56be2122b2971c82a810068b0a593807b"
-      ]
+      "media": "ig-queue/feed/media/rcmxszogn3a6m4q1.jpg",
+      "medias": [
+        "ig-queue/feed/media/rcmxszogn3a6m4q1.jpg",
+        "ig-queue/feed/media/rcmxsznjecpwetr6.jpg",
+        "ig-queue/feed/media/rcmxsznyn2rtsvdq.jpg"
+      ],
+      "caption": "Aquellos domingos de ruta en familia y las charlas interminables sobre el Falcon, el Chevy y el glorioso Renault 18. Tenerlo en miniatura escala 1:43 es volver un ratito a esa época dorada donde cada viaje en ruta tenía otro sabor. 🚗💨\n\nSumá el Renault 18 GTL 1986 a tu vitrina y pasá a buscarlo por Maipú 175, Agencia Albor.\n\n#renault18 #autosinolvidables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1797598465008
     }
   ],
   "publicadas": [
