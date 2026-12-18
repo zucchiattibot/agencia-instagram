@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-17 17:15": "ok"
+    "2026-12-17 17:15": "ok",
+    "2026-12-17 20:30": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -40,26 +41,30 @@
     "mxnue4vfpc6",
     "mxov37kni2g",
     "mxov0lkcxrt",
-    "mxov0xys5v0"
+    "mxov0xys5v0",
+    "mxov2j7gs2r"
   ],
-  "statsEl": "2026-12-17T23:01:48.076Z",
+  "statsEl": "2026-12-18T00:02:30.794Z",
   "stUltima": {
-    "cuando": "2026-12-17T21:02:06.539Z",
-    "franja": "17:15",
+    "cuando": "2026-12-18T00:01:51.724Z",
+    "franja": "20:30",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-17T23:01:39.549Z",
+    "cuando": "2026-12-18T00:01:36.920Z",
     "cola": 46,
     "enRepo": 45,
-    "pendientes": []
+    "pendientes": [
+      "20:30"
+    ]
   },
   "fdig": {
     "franjas": {
       "2026-12-17 09:00": "ok",
       "2026-12-17 13:45": "ok",
-      "2026-12-17 19:00": "ok"
+      "2026-12-17 19:00": "ok",
+      "2026-12-17 21:00": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -126,11 +131,12 @@
       "mrcmxq8ibncmbvp61-ig",
       "mrcmxosmpp7ndghrm-ig",
       "mrcmxp2lgf6iq3113-ig",
-      "mrcmxrxr4576qy21w-ig"
+      "mrcmxrxr4576qy21w-ig",
+      "mrcmxntj70vted2f4-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-17T22:01:58.034Z",
-      "franja": "19:00",
+      "cuando": "2026-12-18T00:02:24.417Z",
+      "franja": "21:00",
       "ok": 1,
       "fallos": 0
     },
@@ -176,12 +182,14 @@
       "mrcmxq8ibncmbvp61-ig": "2026-12-17T01:01:46.250Z",
       "mrcmxosmpp7ndghrm-ig": "2026-12-17T12:02:00.578Z",
       "mrcmxp2lgf6iq3113-ig": "2026-12-17T17:02:28.838Z",
-      "mrcmxrxr4576qy21w-ig": "2026-12-17T22:01:58.033Z"
+      "mrcmxrxr4576qy21w-ig": "2026-12-17T22:01:58.033Z",
+      "mrcmxntj70vted2f4-ig": "2026-12-18T00:02:24.415Z"
     },
     "usadosDia": {
       "mrcmxosmpp7ndghrm-ig": "2026-12-17",
       "mrcmxp2lgf6iq3113-ig": "2026-12-17",
-      "mrcmxrxr4576qy21w-ig": "2026-12-17"
+      "mrcmxrxr4576qy21w-ig": "2026-12-17",
+      "mrcmxntj70vted2f4-ig": "2026-12-17"
     },
     "carga": {
       "nivel": 1,
@@ -300,7 +308,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwl20941lmiwo4-fb": "2026-11-17T23:02:37.377Z",
       "mrcmw0067ism3yzn9-fb": "2026-11-18T11:01:51.896Z",
       "mrcmth3k4sai3f0yo-fb": "2026-11-19T23:57:01.559Z",
       "mrcmwmsjcnlpm9o6y-fb": "2026-11-20T14:02:15.236Z",
@@ -391,7 +398,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (20:15) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxov0xys5v0",
+  "stUltimaId": "mxov2j7gs2r",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -428,10 +435,12 @@
     "mxnue4vfpc6": "2026-12-16T11:29:30.686Z",
     "mxov37kni2g": "2026-12-16T20:53:01.463Z",
     "mxov0lkcxrt": "2026-12-16T23:01:49.073Z",
-    "mxov0xys5v0": "2026-12-17T21:02:06.539Z"
+    "mxov0xys5v0": "2026-12-17T21:02:06.539Z",
+    "mxov2j7gs2r": "2026-12-18T00:01:51.724Z"
   },
   "stUsadosDia": {
-    "mxov0xys5v0": "2026-12-17"
+    "mxov0xys5v0": "2026-12-17",
+    "mxov2j7gs2r": "2026-12-17"
   },
   "autoBase": {
     "feed-ig/config.json": {

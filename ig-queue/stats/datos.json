@@ -1845,8 +1845,14 @@
     "18115407803241422": {
       "t": "2026-12-17T21:01:57+0000",
       "tipo": "IMAGE",
-      "a": 27,
-      "v": 38
+      "a": 39,
+      "v": 43
+    },
+    "18179480323460310": {
+      "t": "2026-12-18T00:01:43+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1923,17 +1929,30 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 668,
-    "media_count": 719,
+    "media_count": 720,
     "id": "28888466970748824",
-    "el": "2026-12-17T23:01:40.803Z"
+    "el": "2026-12-18T00:02:25.149Z"
   },
   "res30": {
     "reach": 2319,
-    "views": 20884,
+    "views": 20899,
     "profile_views": 73,
     "accounts_engaged": 80
   },
   "posts": [
+    {
+      "id": "18139503455305437",
+      "timestamp": "2026-12-18T00:02:18+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhEazmthLAN/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "¿Pensando en un presente especial para ese fanático de la buena música que cumple años? 🎁 Escuchar los grandes temas en este formato es un viaje directo a otra época. Pasá a buscarlo por Maipú 175, Agencia Albor, Maipú 175, Agencia Albor y sorprendelo.\n#davidbowie #regalosoriginales #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18111847646298373",
       "timestamp": "2026-12-17T22:01:54+0000",
@@ -1942,8 +1961,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Escuchaste alguna vez ese sonido único girando en la bandeja? 🎶 Para los que llevan el rock en la sangre, tener los discos originales es otra cosa. Pasá a buscar la entrega N°2 por Maipú 175, Agencia Albor. Comentá DISCO si querés que te guardemos el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 4,
-      "views": 7,
+      "reach": 5,
+      "views": 8,
       "saved": 0,
       "shares": 0
     },
@@ -1956,7 +1975,7 @@
       "comments_count": 0,
       "caption": "Ideal para ese regalo especial que estabas buscando para los que aman este universo tierno. Encontralo en Maipú 175, Agencia Albor. ¿A quién se lo vas a regalar? 🎀\n#hellokitty #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 120,
-      "views": 133,
+      "views": 135,
       "saved": 1,
       "shares": 2
     },
@@ -3703,7 +3722,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-17T23:01:48.076Z",
+  "actualizado": "2026-12-18T00:02:30.794Z",
   "aud": {
     "edad": [
       {
