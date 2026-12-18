@@ -1845,14 +1845,14 @@
     "18115407803241422": {
       "t": "2026-12-17T21:01:57+0000",
       "tipo": "IMAGE",
-      "a": 39,
-      "v": 43
+      "a": 47,
+      "v": 51
     },
     "18179480323460310": {
       "t": "2026-12-18T00:01:43+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 21,
+      "v": 26
     }
   },
   "seguidores": {
@@ -1929,14 +1929,14 @@
     "username": "agenciaalbor",
     "followers_count": 1404,
     "follows_count": 668,
-    "media_count": 720,
+    "media_count": 718,
     "id": "28888466970748824",
-    "el": "2026-12-18T00:02:25.149Z"
+    "el": "2026-12-18T01:01:35.794Z"
   },
   "res30": {
-    "reach": 2319,
-    "views": 20899,
-    "profile_views": 73,
+    "reach": 2325,
+    "views": 20940,
+    "profile_views": 78,
     "accounts_engaged": 80
   },
   "posts": [
@@ -1948,7 +1948,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Pensando en un presente especial para ese fanático de la buena música que cumple años? 🎁 Escuchar los grandes temas en este formato es un viaje directo a otra época. Pasá a buscarlo por Maipú 175, Agencia Albor, Maipú 175, Agencia Albor y sorprendelo.\n#davidbowie #regalosoriginales #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
+      "reach": 8,
       "views": 0,
       "saved": 0,
       "shares": 0
@@ -1965,19 +1965,6 @@
       "views": 8,
       "saved": 0,
       "shares": 0
-    },
-    {
-      "id": "17918586420490252",
-      "timestamp": "2026-12-17T17:02:22+0000",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DhDqtsIBxwq/",
-      "like_count": 17,
-      "comments_count": 0,
-      "caption": "Ideal para ese regalo especial que estabas buscando para los que aman este universo tierno. Encontralo en Maipú 175, Agencia Albor. ¿A quién se lo vas a regalar? 🎀\n#hellokitty #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 120,
-      "views": 135,
-      "saved": 1,
-      "shares": 2
     },
     {
       "id": "17960498790279636",
@@ -2277,6 +2264,19 @@
       "views": 51,
       "saved": 0,
       "shares": 0
+    },
+    {
+      "id": "17918586420490252",
+      "timestamp": "2026-12-17T17:02:22+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhDqtsIBxwq/",
+      "like_count": 17,
+      "comments_count": 0,
+      "caption": "Ideal para ese regalo especial que estabas buscando para los que aman este universo tierno. Encontralo en Maipú 175, Agencia Albor. ¿A quién se lo vas a regalar? 🎀\n#hellokitty #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 120,
+      "views": 135,
+      "saved": 1,
+      "shares": 2
     },
     {
       "id": "18513468544096282",
@@ -3722,7 +3722,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-18T00:02:30.794Z",
+  "actualizado": "2026-12-18T01:01:41.992Z",
   "aud": {
     "edad": [
       {

@@ -44,7 +44,7 @@
     "mxov0xys5v0",
     "mxov2j7gs2r"
   ],
-  "statsEl": "2026-12-18T00:02:30.794Z",
+  "statsEl": "2026-12-18T01:01:41.992Z",
   "stUltima": {
     "cuando": "2026-12-18T00:01:51.724Z",
     "franja": "20:30",
@@ -52,12 +52,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-18T00:01:36.920Z",
+    "cuando": "2026-12-18T01:01:34.844Z",
     "cola": 46,
     "enRepo": 45,
-    "pendientes": [
-      "20:30"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -200,7 +198,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 2 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-17",
