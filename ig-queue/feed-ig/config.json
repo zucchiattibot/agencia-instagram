@@ -1111,19 +1111,6 @@
       ]
     },
     {
-      "id": "mrcmxsznyn2rtsvdq-ig",
-      "matId": "rcmxsznyn2rtsvdq",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxsznyn2rtsvdq.jpg",
-      "caption": "Los camiones que marcaron las calles argentinas vuelven en escala 1:43 para ocupar ese lugar de privilegio en la vitrina. Pasá a buscar el tuyo por Maipú 175, Agencia Albor.\n\n#mercedesbenz #juguetes #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797598400886,
-      "prov": "Silmar",
-      "shas": [
-        "df5ffa291765f7da0e6f0aaf71b91034ac023ef8"
-      ]
-    },
-    {
       "id": "mrcmxsznr4ke6cx9j-ig",
       "matId": "rcmxsznr4ke6cx9j",
       "tipo": "image",
@@ -1137,30 +1124,23 @@
       ]
     },
     {
-      "id": "mrcmxsznjecpwetr6-ig",
-      "matId": "rcmxsznjecpwetr6",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmxsznjecpwetr6.jpg",
-      "caption": "Para los fanáticos de los fierros y la historia grande del automovilismo nacional, el clásico Chevrolet 250 \"Trueno Naranja\" de Carlos Pairetti ya tiene su lugar asegurado en escala. ¿Te acordás de esa máquina inolvidable? Pasá a buscarla por Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#carlospairetti #carloscasares #TurismoCarretera\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797598429367,
-      "prov": "Silmar",
-      "shas": [
-        "e8cee6c56be2122b2971c82a810068b0a593807b"
-      ]
-    },
-    {
-      "id": "mrcmxszogn3a6m4q1-ig",
+      "id": "cmxszrrzh-ig",
       "matId": "rcmxszogn3a6m4q1",
+      "matIds": [
+        "rcmxszogn3a6m4q1",
+        "rcmxsznjecpwetr6",
+        "rcmxsznyn2rtsvdq"
+      ],
       "tipo": "image",
       "fmt": "feed",
       "media": "ig-queue/feed/media/rcmxszogn3a6m4q1.jpg",
+      "medias": [
+        "ig-queue/feed/media/rcmxszogn3a6m4q1.jpg",
+        "ig-queue/feed/media/rcmxsznjecpwetr6.jpg",
+        "ig-queue/feed/media/rcmxsznyn2rtsvdq.jpg"
+      ],
       "caption": "¿Pensando qué regalarle a ese fanático de los fierros que se emociona hablando de los autos de antes? 🎁\nEl Renault 18 GTL de 1986 en escala 1:43 es ese presente con el que vas a quedar más que bien.\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#renault18 #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797598475359,
-      "prov": "Silmar",
-      "shas": [
-        "39d568d0bed46f1b16e8841fa6a90f5351b8659e"
-      ]
+      "ord": 1797598475359
     }
   ],
   "publicadas": [
