@@ -1869,20 +1869,20 @@
     "18119364188207545": {
       "t": "2026-12-18T20:02:15+0000",
       "tipo": "IMAGE",
-      "a": 86,
-      "v": 99
+      "a": 92,
+      "v": 105
     },
     "18123993958967684": {
       "t": "2026-12-18T23:01:44+0000",
       "tipo": "IMAGE",
-      "a": 71,
-      "v": 75
+      "a": 76,
+      "v": 79
     },
     "17910114243355379": {
       "t": "2026-12-19T12:01:46+0000",
       "tipo": "IMAGE",
-      "a": 13,
-      "v": 18
+      "a": 24,
+      "v": 30
     }
   },
   "seguidores": {
@@ -1963,11 +1963,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-19T13:01:32.274Z"
+    "el": "2026-12-19T14:01:39.878Z"
   },
   "res30": {
     "reach": 1948,
-    "views": 20446,
+    "views": 20475,
     "profile_views": 77,
     "accounts_engaged": 80
   },
@@ -1980,8 +1980,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 4,
-      "views": 6,
+      "reach": 5,
+      "views": 8,
       "saved": 0,
       "shares": 0
     },
@@ -1994,7 +1994,7 @@
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 34,
-      "views": 48,
+      "views": 49,
       "saved": 0,
       "shares": 0
     },
@@ -2007,7 +2007,7 @@
       "comments_count": 0,
       "caption": "El ritual del asado tiene otro sabor cuando se usan los utensilios justos y la tabla bien dispuesta para cada corte 🥩\n\n¿Querés sumar las entregas de Historias a la mesa y armar tu propio set para la picada o el corte del domingo? Podés encargarlas pasando por Maipú 175, Agencia Albor.\n\n#historiasalamesa #carloscasares #asadoargentino\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 7,
-      "views": 11,
+      "views": 14,
       "saved": 0,
       "shares": 0
     },
@@ -2019,7 +2019,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "¿Pensando qué regalarle a ese fanático de los fierros que se emociona hablando de los autos de antes? 🎁\nEl Renault 18 GTL de 1986 en escala 1:43 es ese presente con el que vas a quedar más que bien.\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#renault18 #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 21,
+      "reach": 22,
       "views": 44,
       "saved": 1,
       "shares": 0
@@ -2084,8 +2084,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Para tener siempre a mano la campaña de una levantada épica que quedó en la historia del Millo 🏆\nPasá a buscarlo por Maipú 175, Agencia Albor.\n\n#elmasgrande #revistaole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 24,
-      "views": 36,
+      "reach": 25,
+      "views": 37,
       "saved": 0,
       "shares": 0
     },
@@ -3819,7 +3819,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-19T13:01:38.648Z",
+  "actualizado": "2026-12-19T14:01:49.915Z",
   "aud": {
     "edad": [
       {
@@ -3897,7 +3897,7 @@
           "35-44",
           "M"
         ],
-        "v": 151
+        "v": 150
       },
       {
         "d": [
@@ -3979,7 +3979,13 @@
       },
       {
         "d": [
-          "Temuco, Araucanía Region"
+          "Chivilcoy, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Suipacha, Buenos Aires"
         ],
         "v": 1
       },
@@ -4009,7 +4015,13 @@
       },
       {
         "d": [
-          "Florencio Varela, Buenos Aires"
+          "Lagos, Lagos State"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Osogbo, Osun State"
         ],
         "v": 1
       },
@@ -4023,7 +4035,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 57
+        "v": 56
       },
       {
         "d": [
@@ -4033,25 +4045,19 @@
       },
       {
         "d": [
-          "José León Suárez, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
       },
       {
         "d": [
-          "Ingeniero Budge, Buenos Aires"
+          "Havana, Havana"
         ],
         "v": 1
       },
       {
         "d": [
-          "San Isidro, Catamarca"
+          "Longchamps, Buenos Aires"
         ],
         "v": 1
       },
@@ -4081,7 +4087,7 @@
       },
       {
         "d": [
-          "Paraná, Entre Rios"
+          "Hinojo, Buenos Aires"
         ],
         "v": 1
       },
@@ -4099,37 +4105,31 @@
       },
       {
         "d": [
-          "Esperanza, Santa Fe"
+          "Moctezuma, Buenos Aires"
         ],
-        "v": 1
+        "v": 18
       },
       {
         "d": [
-          "Moctezuma, Buenos Aires"
+          "Murphy, Santa Fe"
         ],
-        "v": 17
+        "v": 1
       },
       {
         "d": [
           "Quiroga, Buenos Aires"
         ],
-        "v": 3
+        "v": 4
       },
       {
         "d": [
-          "General La Madrid, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "González Catán, Buenos Aires"
+          "Panama City, Panamá Province"
         ],
         "v": 2
       },
       {
         "d": [
-          "Panama City, Panamá Province"
+          "González Catán, Buenos Aires"
         ],
         "v": 2
       },
@@ -4143,19 +4143,13 @@
         "d": [
           "Pinamar, Buenos Aires"
         ],
-        "v": 1
+        "v": 2
       },
       {
         "d": [
           "Coronel Martínez de Hoz, Buenos Aires"
         ],
         "v": 9
-      },
-      {
-        "d": [
-          "Colonia Seré, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4173,7 +4167,7 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 17
+        "v": 16
       },
       {
         "d": [
@@ -4183,13 +4177,13 @@
       },
       {
         "d": [
-          "Lanús, Buenos Aires"
+          "Salliqueló, Buenos Aires"
         ],
-        "v": 2
+        "v": 1
       },
       {
         "d": [
-          "Bellocq, Buenos Aires"
+          "Lanús, Buenos Aires"
         ],
         "v": 2
       },
@@ -4201,7 +4195,7 @@
       },
       {
         "d": [
-          "Ayacucho, Buenos Aires"
+          "City Bell, Buenos Aires"
         ],
         "v": 1
       },
@@ -4228,6 +4222,12 @@
           "Rosario, Santa Fe"
         ],
         "v": 4
+      },
+      {
+        "d": [
+          "San Vicente, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4313,7 +4313,7 @@
         "d": [
           "AR"
         ],
-        "v": 1344
+        "v": 1343
       },
       {
         "d": [
@@ -4340,7 +4340,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-18T17:02:14.684Z"
+    "el": "2026-12-19T14:01:47.720Z"
   },
   "dias": {
     "2026-10-11": {
