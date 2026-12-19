@@ -3,7 +3,8 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-19 09:00": "ok",
-    "2026-12-19 15:45": "ok"
+    "2026-12-19 15:45": "ok",
+    "2026-12-19 17:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -37,20 +38,23 @@
     "mxov0clutlc",
     "mxov3yapiri",
     "mxsulzyhu84",
-    "mxtnro7a201"
+    "mxtnro7a201",
+    "mxtnrvetv1m"
   ],
   "statsEl": "2026-12-19T20:01:44.481Z",
   "stUltima": {
-    "cuando": "2026-12-19T19:01:49.857Z",
-    "franja": "15:45",
+    "cuando": "2026-12-19T20:49:22.392Z",
+    "franja": "17:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-19T20:01:30.255Z",
+    "cuando": "2026-12-19T20:49:05.089Z",
     "cola": 41,
     "enRepo": 40,
-    "pendientes": []
+    "pendientes": [
+      "17:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -294,7 +298,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 6 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 5 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-19",
@@ -331,7 +335,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxtnro7a201",
+  "stUltimaId": "mxtnrvetv1m",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -364,11 +368,13 @@
     "mxov0clutlc": "2026-12-18T12:01:51.797Z",
     "mxov3yapiri": "2026-12-18T20:02:23.271Z",
     "mxsulzyhu84": "2026-12-18T23:01:52.427Z",
-    "mxtnro7a201": "2026-12-19T19:01:49.857Z"
+    "mxtnro7a201": "2026-12-19T19:01:49.857Z",
+    "mxtnrvetv1m": "2026-12-19T20:49:22.392Z"
   },
   "stUsadosDia": {
     "mxpzq9ieq3o": "2026-12-19",
-    "mxtnro7a201": "2026-12-19"
+    "mxtnro7a201": "2026-12-19",
+    "mxtnrvetv1m": "2026-12-19"
   },
   "autoBase": {
     "feed-ig/config.json": {
