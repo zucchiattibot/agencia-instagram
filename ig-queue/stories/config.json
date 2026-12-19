@@ -123,13 +123,6 @@
       "origen": "rcmwfq9bj2qcprdz"
     },
     {
-      "id": "mwhzbofe18y",
-      "media": "ig-queue/stories/pool-p/mwhzbofe18y.jpg",
-      "tipo": "image",
-      "nombre": "camera_17944000155407245293029764642527.jpg",
-      "origen": "rcmwc3g3lahafrpk"
-    },
-    {
       "id": "mwl7awh0ddv",
       "media": "ig-queue/stories/pool-p/mwl7awh0ddv.mp4",
       "tipo": "video",
@@ -172,20 +165,6 @@
       "origen": "rcmx0k3f5ft10bf2"
     },
     {
-      "id": "mx884h9usby",
-      "media": "ig-queue/stories/pool-p/mx884h9usby.jpg",
-      "tipo": "image",
-      "nombre": "coleccionesclarin-2026-12-03.webp",
-      "origen": "rcmx7s7fvh311778"
-    },
-    {
-      "id": "mx9amflejyy",
-      "media": "ig-queue/stories/pool-p/mx9amflejyy.mp4",
-      "tipo": "video",
-      "nombre": "coleccioneslanacion-2026-12-04.mp4",
-      "origen": "rcmx9alnlhug4roj"
-    },
-    {
       "id": "mx9ng31s3as",
       "media": "ig-queue/stories/pool-p/mx9ng31s3as.jpg",
       "tipo": "image",
@@ -207,13 +186,6 @@
       "origen": "rcmxaiavuleygu2y"
     },
     {
-      "id": "mxajte53p0k",
-      "media": "ig-queue/stories/pool-p/mxajte53p0k.jpg",
-      "tipo": "image",
-      "nombre": "1000935753.jpg",
-      "origen": "rcmxaianaar0dbmf"
-    },
-    {
       "id": "mxak271po1y",
       "media": "ig-queue/stories/pool-p/mxak271po1y.mp4",
       "tipo": "video",
@@ -221,32 +193,11 @@
       "origen": "rcmxajt9pfm82sw8"
     },
     {
-      "id": "mxb2woxyktm",
-      "media": "ig-queue/stories/pool-p/mxb2woxyktm.jpg",
-      "tipo": "image",
-      "nombre": "coleccioneslanacion-2026-12-05.jpg",
-      "origen": "rcmxai9vw22sqka2"
-    },
-    {
-      "id": "mxf6ruwjqyc",
-      "media": "ig-queue/stories/pool-p/mxf6ruwjqyc.mp4",
-      "tipo": "video",
-      "nombre": "rba_argentina-2026-12-08.mp4",
-      "origen": "rcmxf6qx70ruyb0p"
-    },
-    {
       "id": "mxfeqlzthp7",
       "media": "ig-queue/stories/pool-p/mxfeqlzthp7.jpg",
       "tipo": "image",
       "nombre": "coleccionesclarin-2026-12-08.webp",
       "origen": "rcmxew3nkvf6g9w2"
-    },
-    {
-      "id": "mxhv8la2vmm",
-      "media": "ig-queue/stories/pool-p/mxhv8la2vmm.mp4",
-      "tipo": "video",
-      "nombre": "coleccionesclarin-2026-12-10.mp4",
-      "origen": "rcmxhv89jt2x7pwa"
     },
     {
       "id": "mxi4ye16d8h",
@@ -296,13 +247,6 @@
       "tipo": "image",
       "nombre": "1000940159.jpg",
       "origen": "rcmxhnqivjct8cet"
-    },
-    {
-      "id": "mxjebqnrvp4",
-      "media": "ig-queue/stories/pool-p/mxjebqnrvp4.mp4",
-      "tipo": "video",
-      "nombre": "coleccionesclarin-2026-12-11.mp4",
-      "origen": "rcmxjd5ef39558ei"
     },
     {
       "id": "mxnue4vfpc6",
@@ -660,7 +604,15 @@
     "rcmxf4rct9q53m2o",
     "rcmxg8m5dgask5nc",
     "rcmxf4r0vhkkp5q2",
-    "rcmxf4r6qcmaa1u4"
+    "rcmxf4r6qcmaa1u4",
+    "rcmwc3g3lahafrpk",
+    "rcmx7s7fvh311778",
+    "rcmx9alnlhug4roj",
+    "rcmxaianaar0dbmf",
+    "rcmxai9vw22sqka2",
+    "rcmxf6qx70ruyb0p",
+    "rcmxhv89jt2x7pwa",
+    "rcmxjd5ef39558ei"
   ],
   "rotar": {
     "ids": [
@@ -937,6 +889,14 @@
     "rcmxf4rct9q53m2o",
     "rcmxg8m5dgask5nc",
     "rcmxf4r0vhkkp5q2",
-    "rcmxf4r6qcmaa1u4"
+    "rcmxf4r6qcmaa1u4",
+    "rcmwc3g3lahafrpk",
+    "rcmx7s7fvh311778",
+    "rcmx9alnlhug4roj",
+    "rcmxaianaar0dbmf",
+    "rcmxai9vw22sqka2",
+    "rcmxf6qx70ruyb0p",
+    "rcmxhv89jt2x7pwa",
+    "rcmxjd5ef39558ei"
   ]
 }
