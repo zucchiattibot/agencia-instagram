@@ -1,15 +1,6 @@
 {
   "reglas": [
     {
-      "id": "amxrzpfciyx",
-      "moneda": "BTC",
-      "dir": "down",
-      "precio": 45000,
-      "rev": 1,
-      "activa": true,
-      "creada": "2026-12-17T20:06:26.802Z"
-    },
-    {
       "id": "amxrzpn376x",
       "moneda": "BTC",
       "dir": "up",
