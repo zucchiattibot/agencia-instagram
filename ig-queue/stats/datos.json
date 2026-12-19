@@ -1869,14 +1869,20 @@
     "18119364188207545": {
       "t": "2026-12-18T20:02:15+0000",
       "tipo": "IMAGE",
-      "a": 77,
-      "v": 89
+      "a": 82,
+      "v": 94
     },
     "18123993958967684": {
       "t": "2026-12-18T23:01:44+0000",
       "tipo": "IMAGE",
-      "a": 67,
-      "v": 69
+      "a": 71,
+      "v": 73
+    },
+    "17910114243355379": {
+      "t": "2026-12-19T12:01:46+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1955,17 +1961,30 @@
     "username": "agenciaalbor",
     "followers_count": 1403,
     "follows_count": 667,
-    "media_count": 722,
+    "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-19T11:01:46.373Z"
+    "el": "2026-12-19T12:02:15.481Z"
   },
   "res30": {
     "reach": 1948,
-    "views": 20401,
+    "views": 20415,
     "profile_views": 77,
     "accounts_engaged": 80
   },
   "posts": [
+    {
+      "id": "17946402177394390",
+      "timestamp": "2026-12-19T12:02:08+0000",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DhISAs5ESO8/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18406728718162367",
       "timestamp": "2026-12-19T01:01:47+0000",
@@ -1974,8 +1993,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 31,
-      "views": 45,
+      "reach": 32,
+      "views": 46,
       "saved": 0,
       "shares": 0
     },
@@ -1987,8 +2006,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "El ritual del asado tiene otro sabor cuando se usan los utensilios justos y la tabla bien dispuesta para cada corte 🥩\n\n¿Querés sumar las entregas de Historias a la mesa y armar tu propio set para la picada o el corte del domingo? Podés encargarlas pasando por Maipú 175, Agencia Albor.\n\n#historiasalamesa #carloscasares #asadoargentino\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 6,
-      "views": 9,
+      "reach": 7,
+      "views": 11,
       "saved": 0,
       "shares": 0
     },
@@ -3800,7 +3819,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-19T11:01:53.637Z",
+  "actualizado": "2026-12-19T12:02:26.928Z",
   "aud": {
     "edad": [
       {
