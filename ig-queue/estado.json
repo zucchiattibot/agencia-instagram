@@ -45,14 +45,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-19T17:01:32.280Z",
+    "cuando": "2026-12-19T17:55:49.090Z",
     "cola": 41,
     "enRepo": 40,
     "pendientes": []
   },
   "fdig": {
     "franjas": {
-      "2026-12-19 09:00": "ok"
+      "2026-12-19 09:00": "ok",
+      "2026-12-19 11:15": "omitida"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -113,7 +114,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwmsjcnlpm9o6y-ig": "2026-11-19T17:02:13.634Z",
       "cmwp18t7a-ig": "2026-11-20T16:01:53.559Z",
       "cmvlrq0ss-ig": "2026-11-22T01:01:59.982Z",
       "mrcmwl20941lmiwo4-ig": "2026-11-24T01:01:50.169Z",
