@@ -1875,20 +1875,26 @@
     "18123993958967684": {
       "t": "2026-12-18T23:01:44+0000",
       "tipo": "IMAGE",
-      "a": 89,
-      "v": 94
+      "a": 93,
+      "v": 99
     },
     "17910114243355379": {
       "t": "2026-12-19T12:01:46+0000",
       "tipo": "IMAGE",
-      "a": 62,
-      "v": 68
+      "a": 68,
+      "v": 76
     },
     "18007177629042371": {
       "t": "2026-12-19T19:01:40+0000",
       "tipo": "IMAGE",
-      "a": 14,
-      "v": 19
+      "a": 31,
+      "v": 38
+    },
+    "18032705978699060": {
+      "t": "2026-12-19T20:49:12+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 7
     }
   },
   "seguidores": {
@@ -1969,12 +1975,12 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-19T20:01:36.924Z"
+    "el": "2026-12-19T21:01:28.330Z"
   },
   "res30": {
     "reach": 1948,
-    "views": 20605,
-    "profile_views": 77,
+    "views": 20649,
+    "profile_views": 78,
     "accounts_engaged": 81
   },
   "posts": [
@@ -1986,8 +1992,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 13,
-      "views": 21,
+      "reach": 14,
+      "views": 22,
       "saved": 0,
       "shares": 0
     },
@@ -1999,8 +2005,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 37,
-      "views": 54,
+      "reach": 39,
+      "views": 57,
       "saved": 0,
       "shares": 0
     },
@@ -3825,7 +3831,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-19T20:01:44.481Z",
+  "actualizado": "2026-12-19T21:01:35.378Z",
   "aud": {
     "edad": [
       {

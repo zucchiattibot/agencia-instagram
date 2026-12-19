@@ -41,7 +41,7 @@
     "mxtnro7a201",
     "mxtnrvetv1m"
   ],
-  "statsEl": "2026-12-19T20:01:44.481Z",
+  "statsEl": "2026-12-19T21:01:35.378Z",
   "stUltima": {
     "cuando": "2026-12-19T20:49:22.392Z",
     "franja": "17:45",
@@ -49,12 +49,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-19T20:49:05.089Z",
+    "cuando": "2026-12-19T21:01:26.400Z",
     "cola": 41,
     "enRepo": 40,
-    "pendientes": [
-      "17:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
