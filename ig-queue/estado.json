@@ -5,7 +5,10 @@
     "2026-12-19 09:00": "ok",
     "2026-12-19 15:45": "ok",
     "2026-12-19 17:45": "ok",
-    "2026-12-19 19:30": "ok"
+    "2026-12-19 19:30": "ok",
+    "2026-12-19 20:15": {
+      "intentos": 1
+    }
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -45,17 +48,17 @@
   ],
   "statsEl": "2026-12-19T23:02:07.803Z",
   "stUltima": {
-    "cuando": "2026-12-19T23:01:56.030Z",
-    "franja": "19:30",
-    "ok": 1,
-    "fallos": 0
+    "cuando": "2026-12-19T23:37:15.915Z",
+    "franja": "20:15",
+    "ok": 0,
+    "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-19T23:01:43.109Z",
+    "cuando": "2026-12-19T23:36:46.749Z",
     "cola": 41,
     "enRepo": 40,
     "pendientes": [
-      "19:30"
+      "20:15"
     ]
   },
   "fdig": {
@@ -304,7 +307,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 5 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 4 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-19",
@@ -519,5 +522,6 @@
     "n": 0,
     "revisado": "2026-12-16T22:01:53.336Z"
   },
-  "stVueltas": 3
+  "stVueltas": 3,
+  "stError": "Create media fail, please try to re-create media (código -1)"
 }
