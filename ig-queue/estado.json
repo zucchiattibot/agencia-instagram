@@ -50,7 +50,7 @@
     "mxov3yapiri",
     "mxsulzyhu84"
   ],
-  "statsEl": "2026-12-19T00:01:52.590Z",
+  "statsEl": "2026-12-19T01:01:59.287Z",
   "stUltima": {
     "cuando": "2026-12-18T23:01:52.427Z",
     "franja": "20:00",
@@ -58,16 +58,17 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-19T00:01:44.396Z",
-    "cola": 48,
-    "enRepo": 47,
+    "cuando": "2026-12-19T01:01:38.260Z",
+    "cola": 52,
+    "enRepo": 51,
     "pendientes": []
   },
   "fdig": {
     "franjas": {
       "2026-12-18 09:00": "ok",
       "2026-12-18 13:15": "ok",
-      "2026-12-18 18:45": "ok"
+      "2026-12-18 18:45": "ok",
+      "2026-12-18 22:00": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -138,11 +139,12 @@
       "mrcmxntj70vted2f4-ig",
       "mrcmxrxr82nxpv7xu-ig",
       "cmxszrrzh-ig",
-      "mrcmxtbgydby6x59i-ig"
+      "mrcmxtbgydby6x59i-ig",
+      "mrcmxsznr4ke6cx9j-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-18T22:01:42.616Z",
-      "franja": "18:45",
+      "cuando": "2026-12-19T01:01:51.075Z",
+      "franja": "22:00",
       "ok": 1,
       "fallos": 0
     },
@@ -191,12 +193,14 @@
       "mrcmxntj70vted2f4-ig": "2026-12-18T00:02:24.415Z",
       "mrcmxrxr82nxpv7xu-ig": "2026-12-18T12:02:01.568Z",
       "cmxszrrzh-ig": "2026-12-18T17:02:07.003Z",
-      "mrcmxtbgydby6x59i-ig": "2026-12-18T22:01:42.615Z"
+      "mrcmxtbgydby6x59i-ig": "2026-12-18T22:01:42.615Z",
+      "mrcmxsznr4ke6cx9j-ig": "2026-12-19T01:01:51.075Z"
     },
     "usadosDia": {
       "mrcmxrxr82nxpv7xu-ig": "2026-12-18",
       "cmxszrrzh-ig": "2026-12-18",
-      "mrcmxtbgydby6x59i-ig": "2026-12-18"
+      "mrcmxtbgydby6x59i-ig": "2026-12-18",
+      "mrcmxsznr4ke6cx9j-ig": "2026-12-18"
     },
     "carga": {
       "nivel": 1,
@@ -208,7 +212,7 @@
       "cambio": "2026-12-16"
     },
     "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
-    "ultimaProv": "Clarin",
+    "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-18",
       "h": "",

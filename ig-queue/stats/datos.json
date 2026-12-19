@@ -1858,25 +1858,25 @@
       "t": "2026-12-18T11:01:48+0000",
       "tipo": "IMAGE",
       "a": 99,
-      "v": 109
+      "v": 113
     },
     "18140128681737018": {
       "t": "2026-12-18T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 81,
-      "v": 86
+      "a": 84,
+      "v": 92
     },
     "18119364188207545": {
       "t": "2026-12-18T20:02:15+0000",
       "tipo": "IMAGE",
-      "a": 32,
-      "v": 41
+      "a": 40,
+      "v": 51
     },
     "18123993958967684": {
       "t": "2026-12-18T23:01:44+0000",
       "tipo": "IMAGE",
-      "a": 9,
-      "v": 11
+      "a": 21,
+      "v": 26
     }
   },
   "seguidores": {
@@ -1954,17 +1954,30 @@
     "username": "agenciaalbor",
     "followers_count": 1403,
     "follows_count": 667,
-    "media_count": 721,
+    "media_count": 722,
     "id": "28888466970748824",
-    "el": "2026-12-19T00:01:45.667Z"
+    "el": "2026-12-19T01:01:52.548Z"
   },
   "res30": {
     "reach": 2049,
-    "views": 20763,
+    "views": 20792,
     "profile_views": 77,
     "accounts_engaged": 82
   },
   "posts": [
+    {
+      "id": "18406728718162367",
+      "timestamp": "2026-12-19T01:01:47+0000",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DhHGcUxoOaZ/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18151386664587658",
       "timestamp": "2026-12-18T22:01:39+0000",
@@ -1999,8 +2012,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Llegó el momento de armar el kart con tus propias manos y seguir completando esta colección que desafía el ingenio 🏎️💨\n\nLa entrega N°3 de Meccano Masters ya está disponible y trae 49 piezas metálicas reales para que construyas un modelo increíble paso a paso 🔩✨\n\nCada fascículo viene con las instrucciones exactas y curiosidades sobre el vehículo, ideal para pasar horas entretenidos y estimular la creatividad en casa 📖🛠️\n\nRecordá que uniendo los distintos vehículos de la serie vas a poder armar modelos exclusivos como un cohete o un submarino 🚀🌊\n\nPasá a buscar tu ejemplar por Maipú 175, Agencia Albor, o mandanos un mensaje para reservarlo antes de que se agote 🛒💬\n\n#MeccanoMasters #juguetesdidacticos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 16,
-      "views": 28,
+      "reach": 17,
+      "views": 30,
       "saved": 0,
       "shares": 0
     },
@@ -2155,7 +2168,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "El olorcito a pan recién horneado te transporta directo a la mesa familiar de los domingos. 🥖 Pasá a buscar el tuyo por Maipú 175, Agencia Albor. ¿Cuál es tu favorito para arrancar el día?\n#panaderia #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 152,
+      "reach": 153,
       "views": 183,
       "saved": 0,
       "shares": 0
@@ -3786,7 +3799,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-19T00:01:52.590Z",
+  "actualizado": "2026-12-19T01:01:59.287Z",
   "aud": {
     "edad": [
       {
