@@ -50,7 +50,7 @@
     "mxov3yapiri",
     "mxsulzyhu84"
   ],
-  "statsEl": "2026-12-18T23:01:59.287Z",
+  "statsEl": "2026-12-19T00:01:52.590Z",
   "stUltima": {
     "cuando": "2026-12-18T23:01:52.427Z",
     "franja": "20:00",
@@ -58,12 +58,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-18T23:01:38.651Z",
+    "cuando": "2026-12-19T00:01:44.396Z",
     "cola": 48,
     "enRepo": 47,
-    "pendientes": [
-      "20:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
