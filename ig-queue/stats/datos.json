@@ -1869,26 +1869,26 @@
     "18119364188207545": {
       "t": "2026-12-18T20:02:15+0000",
       "tipo": "IMAGE",
-      "a": 102,
-      "v": 114
+      "a": 104,
+      "v": 120
     },
     "18123993958967684": {
       "t": "2026-12-18T23:01:44+0000",
       "tipo": "IMAGE",
-      "a": 87,
-      "v": 90
+      "a": 89,
+      "v": 94
     },
     "17910114243355379": {
       "t": "2026-12-19T12:01:46+0000",
       "tipo": "IMAGE",
-      "a": 57,
-      "v": 64
+      "a": 62,
+      "v": 68
     },
     "18007177629042371": {
       "t": "2026-12-19T19:01:40+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 14,
+      "v": 19
     }
   },
   "seguidores": {
@@ -1969,11 +1969,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-19T19:01:50.896Z"
+    "el": "2026-12-19T20:01:36.924Z"
   },
   "res30": {
     "reach": 1948,
-    "views": 20575,
+    "views": 20605,
     "profile_views": 77,
     "accounts_engaged": 81
   },
@@ -1986,8 +1986,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 11,
-      "views": 18,
+      "reach": 13,
+      "views": 21,
       "saved": 0,
       "shares": 0
     },
@@ -2129,7 +2129,7 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 142,
+      "reach": 143,
       "views": 178,
       "saved": 0,
       "shares": 1
@@ -2155,8 +2155,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 42,
-      "views": 50,
+      "reach": 43,
+      "views": 51,
       "saved": 0,
       "shares": 1
     },
@@ -2194,8 +2194,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "El olorcito a pan recién horneado te transporta directo a la mesa familiar de los domingos. 🥖 Pasá a buscar el tuyo por Maipú 175, Agencia Albor. ¿Cuál es tu favorito para arrancar el día?\n#panaderia #carloscasares #coleccionesclarin\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 153,
-      "views": 183,
+      "reach": 154,
+      "views": 184,
       "saved": 0,
       "shares": 0
     },
@@ -3825,7 +3825,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-19T19:01:58.419Z",
+  "actualizado": "2026-12-19T20:01:44.481Z",
   "aud": {
     "edad": [
       {

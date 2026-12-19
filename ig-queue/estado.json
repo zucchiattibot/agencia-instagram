@@ -39,7 +39,7 @@
     "mxsulzyhu84",
     "mxtnro7a201"
   ],
-  "statsEl": "2026-12-19T19:01:58.419Z",
+  "statsEl": "2026-12-19T20:01:44.481Z",
   "stUltima": {
     "cuando": "2026-12-19T19:01:49.857Z",
     "franja": "15:45",
@@ -47,12 +47,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-19T19:01:34.388Z",
+    "cuando": "2026-12-19T20:01:30.255Z",
     "cola": 41,
     "enRepo": 40,
-    "pendientes": [
-      "15:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -189,7 +187,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-19 16:15": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -241,11 +241,12 @@
       "mrcmxp2kzn3n2x05c-fb",
       "mrcmxq8ibncmbvp61-fb",
       "mrcmxrxr4576qy21w-fb",
-      "cmxszrrzh-fb"
+      "cmxszrrzh-fb",
+      "mrcmxuc1boxfh1s8f-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-18T14:02:02.504Z",
-      "franja": "10:30",
+      "cuando": "2026-12-19T20:01:35.307Z",
+      "franja": "16:15",
       "ok": 1,
       "fallos": 0
     },
@@ -280,9 +281,12 @@
       "mrcmxp2kzn3n2x05c-fb": "2026-12-16T11:03:43.014Z",
       "mrcmxq8ibncmbvp61-fb": "2026-12-17T15:32:36.444Z",
       "mrcmxrxr4576qy21w-fb": "2026-12-17T21:02:11.722Z",
-      "cmxszrrzh-fb": "2026-12-18T14:02:02.503Z"
+      "cmxszrrzh-fb": "2026-12-18T14:02:02.503Z",
+      "mrcmxuc1boxfh1s8f-fb": "2026-12-19T20:01:35.307Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmxuc1boxfh1s8f-fb": "2026-12-19"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-19",
@@ -291,7 +295,7 @@
       "cambio": "2026-11-27"
     },
     "infoCarga": "2 salidas hoy, separadas al menos 2 h; 6 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
-    "ultimaProv": "La Nacion",
+    "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-19",
       "h": "",
