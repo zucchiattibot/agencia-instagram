@@ -8,6 +8,15 @@
       "rev": 1,
       "activa": true,
       "creada": "2026-12-19T14:15:47.545Z"
+    },
+    {
+      "id": "amxui2d0q7s",
+      "moneda": "BTC",
+      "dir": "down",
+      "precio": 45000,
+      "rev": 1,
+      "activa": true,
+      "creada": "2026-12-19T14:15:55.754Z"
     }
   ]
 }
