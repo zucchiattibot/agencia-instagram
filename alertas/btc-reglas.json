@@ -1,3 +1,13 @@
 {
-  "reglas": []
+  "reglas": [
+    {
+      "id": "amxui26opjk",
+      "moneda": "BTC",
+      "dir": "up",
+      "precio": 49000,
+      "rev": 1,
+      "activa": true,
+      "creada": "2026-12-19T14:15:47.545Z"
+    }
+  ]
 }
