@@ -1869,20 +1869,26 @@
     "18119364188207545": {
       "t": "2026-12-18T20:02:15+0000",
       "tipo": "IMAGE",
-      "a": 100,
-      "v": 112
+      "a": 102,
+      "v": 114
     },
     "18123993958967684": {
       "t": "2026-12-18T23:01:44+0000",
       "tipo": "IMAGE",
-      "a": 83,
-      "v": 86
+      "a": 87,
+      "v": 90
     },
     "17910114243355379": {
       "t": "2026-12-19T12:01:46+0000",
       "tipo": "IMAGE",
-      "a": 49,
-      "v": 55
+      "a": 57,
+      "v": 64
+    },
+    "18007177629042371": {
+      "t": "2026-12-19T19:01:40+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1963,11 +1969,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-19T18:01:33.710Z"
+    "el": "2026-12-19T19:01:50.896Z"
   },
   "res30": {
     "reach": 1948,
-    "views": 20551,
+    "views": 20575,
     "profile_views": 77,
     "accounts_engaged": 81
   },
@@ -1980,8 +1986,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 10,
-      "views": 17,
+      "reach": 11,
+      "views": 18,
       "saved": 0,
       "shares": 0
     },
@@ -1994,7 +2000,7 @@
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 37,
-      "views": 53,
+      "views": 54,
       "saved": 0,
       "shares": 0
     },
@@ -2006,8 +2012,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "El ritual del asado tiene otro sabor cuando se usan los utensilios justos y la tabla bien dispuesta para cada corte 🥩\n\n¿Querés sumar las entregas de Historias a la mesa y armar tu propio set para la picada o el corte del domingo? Podés encargarlas pasando por Maipú 175, Agencia Albor.\n\n#historiasalamesa #carloscasares #asadoargentino\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 10,
-      "views": 16,
+      "reach": 11,
+      "views": 17,
       "saved": 0,
       "shares": 0
     },
@@ -2019,8 +2025,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "¿Pensando qué regalarle a ese fanático de los fierros que se emociona hablando de los autos de antes? 🎁\nEl Renault 18 GTL de 1986 en escala 1:43 es ese presente con el que vas a quedar más que bien.\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#renault18 #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 23,
-      "views": 48,
+      "reach": 24,
+      "views": 49,
       "saved": 1,
       "shares": 0
     },
@@ -2098,7 +2104,7 @@
       "comments_count": 0,
       "caption": "Buscando un regalo que de verdad sorprenda a alguien fanático de la buena música y los recuerdos, este lanzamiento es una joya única. Pasá a verlo o encargalo en Maipú 175, Agencia Albor, Carlos Casares. 🎵\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#coleccioneslanacion #carloscasares #vinilos\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 111,
-      "views": 133,
+      "views": 134,
       "saved": 0,
       "shares": 0
     },
@@ -2124,7 +2130,7 @@
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 142,
-      "views": 176,
+      "views": 178,
       "saved": 0,
       "shares": 1
     },
@@ -3819,7 +3825,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-19T18:01:39.587Z",
+  "actualizado": "2026-12-19T19:01:58.419Z",
   "aud": {
     "edad": [
       {
