@@ -50,7 +50,7 @@
     "mxov3yapiri",
     "mxsulzyhu84"
   ],
-  "statsEl": "2026-12-19T01:01:59.287Z",
+  "statsEl": "2026-12-19T02:01:52.085Z",
   "stUltima": {
     "cuando": "2026-12-18T23:01:52.427Z",
     "franja": "20:00",
@@ -58,7 +58,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-19T01:01:38.260Z",
+    "cuando": "2026-12-19T02:01:42.098Z",
     "cola": 52,
     "enRepo": 51,
     "pendientes": []
@@ -211,7 +211,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
     "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-18",
