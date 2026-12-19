@@ -1857,26 +1857,26 @@
     "18450091969177692": {
       "t": "2026-12-18T11:01:48+0000",
       "tipo": "IMAGE",
-      "a": 108,
-      "v": 122
+      "a": 111,
+      "v": 126
     },
     "18140128681737018": {
       "t": "2026-12-18T12:01:44+0000",
       "tipo": "IMAGE",
-      "a": 91,
-      "v": 96
+      "a": 92,
+      "v": 98
     },
     "18119364188207545": {
       "t": "2026-12-18T20:02:15+0000",
       "tipo": "IMAGE",
-      "a": 48,
-      "v": 60
+      "a": 56,
+      "v": 67
     },
     "18123993958967684": {
       "t": "2026-12-18T23:01:44+0000",
       "tipo": "IMAGE",
-      "a": 32,
-      "v": 36
+      "a": 40,
+      "v": 45
     }
   },
   "seguidores": {
@@ -1948,7 +1948,8 @@
     "2026-12-15": 1405,
     "2026-12-16": 1405,
     "2026-12-17": 1404,
-    "2026-12-18": 1403
+    "2026-12-18": 1403,
+    "2026-12-19": 1403
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -1956,11 +1957,11 @@
     "follows_count": 667,
     "media_count": 722,
     "id": "28888466970748824",
-    "el": "2026-12-19T02:01:44.536Z"
+    "el": "2026-12-19T03:01:51.851Z"
   },
   "res30": {
     "reach": 2052,
-    "views": 20851,
+    "views": 20879,
     "profile_views": 77,
     "accounts_engaged": 82
   },
@@ -1973,8 +1974,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 15,
-      "views": 19,
+      "reach": 18,
+      "views": 28,
       "saved": 0,
       "shares": 0
     },
@@ -2000,7 +2001,7 @@
       "comments_count": 0,
       "caption": "¿Pensando qué regalarle a ese fanático de los fierros que se emociona hablando de los autos de antes? 🎁\nEl Renault 18 GTL de 1986 en escala 1:43 es ese presente con el que vas a quedar más que bien.\nPasá a buscarlo por Maipú 175, Agencia Albor.\n#renault18 #coleccionables #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 19,
-      "views": 37,
+      "views": 38,
       "saved": 1,
       "shares": 0
     },
@@ -3799,7 +3800,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-19T02:01:52.085Z",
+  "actualizado": "2026-12-19T03:02:00.855Z",
   "aud": {
     "edad": [
       {
@@ -4710,6 +4711,10 @@
     "2026-12-17": {
       "a": 276,
       "v": 486
+    },
+    "2026-12-18": {
+      "a": 172,
+      "v": 622
     }
   }
 }

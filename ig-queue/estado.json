@@ -1,12 +1,7 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {
-    "2026-12-18 07:15": "ok",
-    "2026-12-18 09:00": "ok",
-    "2026-12-18 16:45": "ok",
-    "2026-12-18 20:00": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -50,7 +45,7 @@
     "mxov3yapiri",
     "mxsulzyhu84"
   ],
-  "statsEl": "2026-12-19T02:01:52.085Z",
+  "statsEl": "2026-12-19T03:02:00.855Z",
   "stUltima": {
     "cuando": "2026-12-18T23:01:52.427Z",
     "franja": "20:00",
@@ -58,18 +53,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-19T02:01:42.098Z",
+    "cuando": "2026-12-19T03:01:50.786Z",
     "cola": 52,
     "enRepo": 51,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-18 09:00": "ok",
-      "2026-12-18 13:15": "ok",
-      "2026-12-18 18:45": "ok",
-      "2026-12-18 22:00": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -196,25 +186,20 @@
       "mrcmxtbgydby6x59i-ig": "2026-12-18T22:01:42.615Z",
       "mrcmxsznr4ke6cx9j-ig": "2026-12-19T01:01:51.075Z"
     },
-    "usadosDia": {
-      "mrcmxrxr82nxpv7xu-ig": "2026-12-18",
-      "cmxszrrzh-ig": "2026-12-18",
-      "mrcmxtbgydby6x59i-ig": "2026-12-18",
-      "mrcmxsznr4ke6cx9j-ig": "2026-12-18"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-18",
+      "dia": "2026-12-19",
       "extras": [
         "09:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Silmar",
     "prueba": {
-      "dia": "2026-12-18",
+      "dia": "2026-12-19",
       "h": "",
       "de": "",
       "tramo": ""
@@ -238,9 +223,7 @@
     ]
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-18 10:30": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -364,23 +347,21 @@
       "mrcmxrxr4576qy21w-fb": "2026-12-17T21:02:11.722Z",
       "cmxszrrzh-fb": "2026-12-18T14:02:02.503Z"
     },
-    "usadosDia": {
-      "cmxszrrzh-fb": "2026-12-18"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-18",
+      "dia": "2026-12-19",
       "extras": [],
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 8 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 10:30 (mañana) en lugar de 19:45.",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 8 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "La Nacion",
     "prueba": {
-      "dia": "2026-12-18",
-      "h": "10:30",
-      "de": "19:45",
-      "tramo": "mañana"
+      "dia": "2026-12-19",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [
       {
@@ -455,12 +436,7 @@
     "mxov3yapiri": "2026-12-18T20:02:23.271Z",
     "mxsulzyhu84": "2026-12-18T23:01:52.427Z"
   },
-  "stUsadosDia": {
-    "mxpzpytsmnj": "2026-12-18",
-    "mxov0clutlc": "2026-12-18",
-    "mxov3yapiri": "2026-12-18",
-    "mxsulzyhu84": "2026-12-18"
-  },
+  "stUsadosDia": {},
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-12-09T21:02:33.776Z",
@@ -554,7 +530,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-09T21:02:33.776Z",
   "stPrueba": {
-    "dia": "2026-12-18",
+    "dia": "2026-12-19",
     "h": "",
     "de": "",
     "tramo": ""
