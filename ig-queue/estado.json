@@ -48,7 +48,7 @@
     "mxsulzyhu84",
     "mxpzq9ieq3o"
   ],
-  "statsEl": "2026-12-19T12:02:26.928Z",
+  "statsEl": "2026-12-19T13:01:38.648Z",
   "stUltima": {
     "cuando": "2026-12-19T12:01:58.185Z",
     "franja": "09:00",
@@ -56,12 +56,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-19T12:01:39.050Z",
+    "cuando": "2026-12-19T13:01:30.785Z",
     "cola": 53,
     "enRepo": 52,
-    "pendientes": [
-      "09:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -207,7 +205,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-19",
