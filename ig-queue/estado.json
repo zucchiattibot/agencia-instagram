@@ -6,9 +6,7 @@
     "2026-12-19 15:45": "ok",
     "2026-12-19 17:45": "ok",
     "2026-12-19 19:30": "ok",
-    "2026-12-19 20:15": {
-      "intentos": 1
-    }
+    "2026-12-19 20:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -44,17 +42,18 @@
     "mxsulzyhu84",
     "mxtnro7a201",
     "mxtnrvetv1m",
-    "mxov5nmty17"
+    "mxov5nmty17",
+    "mxqyu3e1ohp"
   ],
   "statsEl": "2026-12-19T23:02:07.803Z",
   "stUltima": {
-    "cuando": "2026-12-19T23:37:15.915Z",
+    "cuando": "2026-12-19T23:57:00.964Z",
     "franja": "20:15",
-    "ok": 0,
-    "fallos": 1
+    "ok": 1,
+    "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-19T23:36:46.749Z",
+    "cuando": "2026-12-19T23:56:45.461Z",
     "cola": 41,
     "enRepo": 40,
     "pendientes": [
@@ -344,7 +343,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxov5nmty17",
+  "stUltimaId": "mxqyu3e1ohp",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -379,13 +378,15 @@
     "mxsulzyhu84": "2026-12-18T23:01:52.427Z",
     "mxtnro7a201": "2026-12-19T19:01:49.857Z",
     "mxtnrvetv1m": "2026-12-19T20:49:22.392Z",
-    "mxov5nmty17": "2026-12-19T23:01:56.030Z"
+    "mxov5nmty17": "2026-12-19T23:01:56.030Z",
+    "mxqyu3e1ohp": "2026-12-19T23:57:00.964Z"
   },
   "stUsadosDia": {
     "mxpzq9ieq3o": "2026-12-19",
     "mxtnro7a201": "2026-12-19",
     "mxtnrvetv1m": "2026-12-19",
-    "mxov5nmty17": "2026-12-19"
+    "mxov5nmty17": "2026-12-19",
+    "mxqyu3e1ohp": "2026-12-19"
   },
   "autoBase": {
     "feed-ig/config.json": {
@@ -522,6 +523,5 @@
     "n": 0,
     "revisado": "2026-12-16T22:01:53.336Z"
   },
-  "stVueltas": 3,
-  "stError": "Create media fail, please try to re-create media (código -1)"
+  "stVueltas": 3
 }
