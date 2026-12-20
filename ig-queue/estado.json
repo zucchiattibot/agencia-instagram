@@ -4,7 +4,9 @@
   "stFranjas": {
     "2026-12-20 07:15": "ok",
     "2026-12-20 15:15": "ok",
-    "2026-12-20 17:15": "ok"
+    "2026-12-20 17:15": "ok",
+    "2026-12-20 19:30": "ok",
+    "2026-12-20 20:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -44,20 +46,24 @@
     "mxqyu3e1ohp",
     "mxov0hm7e4h",
     "mxtns0lo6pi",
-    "mxv7q2xm3h0"
+    "mxv7q2xm3h0",
+    "mxtnritusls"
   ],
-  "statsEl": "2026-12-20T22:01:06.338Z",
+  "statsEl": "2026-12-20T23:02:41.933Z",
   "stUltima": {
-    "cuando": "2026-12-20T21:01:55.621Z",
-    "franja": "17:15",
+    "cuando": "2026-12-20T23:02:33.518Z",
+    "franja": "20:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-20T22:00:58.329Z",
+    "cuando": "2026-12-20T23:01:33.901Z",
     "cola": 42,
     "enRepo": 41,
-    "pendientes": []
+    "pendientes": [
+      "19:30",
+      "20:00"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -338,7 +344,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxv7q2xm3h0",
+  "stUltimaId": "mxtnritusls",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -351,7 +357,7 @@
     "mvig7p62n3p": "2026-12-08T11:02:29.444Z",
     "mx0hs9bkzh0": "2026-12-08T20:02:51.923Z",
     "mx0k3s7ppe6": "2026-12-15T11:03:05.751Z",
-    "mxak271po1y": "2026-12-05T18:02:24.472Z",
+    "mxak271po1y": "2026-12-20T23:02:20.028Z",
     "mx9ng31s3as": "2026-12-06T18:01:41.854Z",
     "mxajt1qbftd": "2026-12-07T11:01:54.930Z",
     "mxi4yjlcqsi": "2026-12-11T23:01:57.544Z",
@@ -377,12 +383,15 @@
     "mxqyu3e1ohp": "2026-12-19T23:57:00.964Z",
     "mxov0hm7e4h": "2026-12-20T11:01:59.851Z",
     "mxtns0lo6pi": "2026-12-20T19:02:09.493Z",
-    "mxv7q2xm3h0": "2026-12-20T21:01:55.621Z"
+    "mxv7q2xm3h0": "2026-12-20T21:01:55.621Z",
+    "mxtnritusls": "2026-12-20T23:02:33.518Z"
   },
   "stUsadosDia": {
     "mxov0hm7e4h": "2026-12-20",
     "mxtns0lo6pi": "2026-12-20",
-    "mxv7q2xm3h0": "2026-12-20"
+    "mxv7q2xm3h0": "2026-12-20",
+    "mxak271po1y": "2026-12-20",
+    "mxtnritusls": "2026-12-20"
   },
   "autoBase": {
     "feed-ig/config.json": {
