@@ -1881,32 +1881,38 @@
     "17910114243355379": {
       "t": "2026-12-19T12:01:46+0000",
       "tipo": "IMAGE",
-      "a": 125,
-      "v": 143
+      "a": 127,
+      "v": 149
     },
     "18007177629042371": {
       "t": "2026-12-19T19:01:40+0000",
       "tipo": "IMAGE",
-      "a": 99,
-      "v": 108
+      "a": 101,
+      "v": 112
     },
     "18032705978699060": {
       "t": "2026-12-19T20:49:12+0000",
       "tipo": "IMAGE",
-      "a": 89,
-      "v": 97
+      "a": 92,
+      "v": 100
     },
     "18095149907307112": {
       "t": "2026-12-19T23:01:49+0000",
       "tipo": "IMAGE",
-      "a": 73,
-      "v": 77
+      "a": 75,
+      "v": 82
     },
     "18150456382574643": {
       "t": "2026-12-19T23:56:52+0000",
       "tipo": "IMAGE",
-      "a": 69,
-      "v": 73
+      "a": 70,
+      "v": 75
+    },
+    "18135292430491401": {
+      "t": "2026-12-20T11:01:52+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -1988,11 +1994,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-20T10:01:41.162Z"
+    "el": "2026-12-20T11:02:05.590Z"
   },
   "res30": {
     "reach": 1847,
-    "views": 20570,
+    "views": 20584,
     "profile_views": 74,
     "accounts_engaged": 74
   },
@@ -2006,7 +2012,7 @@
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 21,
-      "views": 31,
+      "views": 33,
       "saved": 0,
       "shares": 0
     },
@@ -2083,7 +2089,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Escuchaste alguna vez ese sonido único girando en la bandeja? 🎶 Para los que llevan el rock en la sangre, tener los discos originales es otra cosa. Pasá a buscar la entrega N°2 por Maipú 175, Agencia Albor. Comentá DISCO si querés que te guardemos el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 28,
+      "reach": 29,
       "views": 41,
       "saved": 0,
       "shares": 0
@@ -3844,7 +3850,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-20T10:01:48.233Z",
+  "actualizado": "2026-12-20T11:02:10.725Z",
   "aud": {
     "edad": [
       {
@@ -3922,14 +3928,14 @@
           "35-44",
           "M"
         ],
-        "v": 150
+        "v": 149
       },
       {
         "d": [
           "45-54",
           "M"
         ],
-        "v": 143
+        "v": 144
       },
       {
         "d": [
@@ -4004,18 +4010,6 @@
       },
       {
         "d": [
-          "Chivilcoy, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Suipacha, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -4034,21 +4028,15 @@
       },
       {
         "d": [
+          "Villa Cañás, Santa Fe"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "San Luis, San Luis"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Lagos, Lagos State"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Osogbo, Osun State"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4064,6 +4052,12 @@
       },
       {
         "d": [
+          "Lincoln, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "General Villegas, Buenos Aires"
         ],
         "v": 2
@@ -4073,18 +4067,6 @@
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
-      },
-      {
-        "d": [
-          "Havana, Havana"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Longchamps, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4112,7 +4094,13 @@
       },
       {
         "d": [
-          "Hinojo, Buenos Aires"
+          "Paraná, Entre Rios"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Elsmere, Delaware"
         ],
         "v": 1
       },
@@ -4133,12 +4121,6 @@
           "Moctezuma, Buenos Aires"
         ],
         "v": 18
-      },
-      {
-        "d": [
-          "Murphy, Santa Fe"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4166,9 +4148,21 @@
       },
       {
         "d": [
+          "Santander, Cantabria"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Pinamar, Buenos Aires"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Aarhus, Central Denmark Region"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4208,21 +4202,27 @@
       },
       {
         "d": [
+          "El Palomar, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Lanús, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "San Carlos de Bolívar, Buenos Aires"
+          "Bellocq, Buenos Aires"
         ],
-        "v": 9
+        "v": 1
       },
       {
         "d": [
-          "City Bell, Buenos Aires"
+          "San Carlos de Bolívar, Buenos Aires"
         ],
-        "v": 1
+        "v": 9
       },
       {
         "d": [
@@ -4250,7 +4250,13 @@
       },
       {
         "d": [
-          "San Vicente, Buenos Aires"
+          "Sáenz Peña, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "General Daniel Cerri, Buenos Aires"
         ],
         "v": 1
       },
@@ -4365,7 +4371,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-19T14:01:47.720Z"
+    "el": "2026-12-20T11:02:09.422Z"
   },
   "dias": {
     "2026-10-11": {
