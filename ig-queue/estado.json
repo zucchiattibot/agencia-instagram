@@ -50,7 +50,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-20T14:01:52.195Z",
+    "cuando": "2026-12-20T14:46:29.013Z",
     "cola": 42,
     "enRepo": 41,
     "pendientes": []
@@ -251,7 +251,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwmsjcnlpm9o6y-fb": "2026-11-20T14:02:15.236Z",
       "mrcmvzjh8k3r238ie-fb": "2026-11-21T00:01:48.265Z",
       "cmwp18t7a-fb": "2026-11-21T20:01:31.961Z",
       "mrcmvwlruqb8nsl0v-fb": "2026-11-22T20:02:00.391Z",
