@@ -1881,32 +1881,32 @@
     "17910114243355379": {
       "t": "2026-12-19T12:01:46+0000",
       "tipo": "IMAGE",
-      "a": 118,
-      "v": 135
+      "a": 119,
+      "v": 136
     },
     "18007177629042371": {
       "t": "2026-12-19T19:01:40+0000",
       "tipo": "IMAGE",
-      "a": 92,
-      "v": 101
+      "a": 93,
+      "v": 102
     },
     "18032705978699060": {
       "t": "2026-12-19T20:49:12+0000",
       "tipo": "IMAGE",
-      "a": 81,
-      "v": 88
+      "a": 82,
+      "v": 89
     },
     "18095149907307112": {
       "t": "2026-12-19T23:01:49+0000",
       "tipo": "IMAGE",
-      "a": 65,
-      "v": 69
+      "a": 67,
+      "v": 71
     },
     "18150456382574643": {
       "t": "2026-12-19T23:56:52+0000",
       "tipo": "IMAGE",
-      "a": 60,
-      "v": 65
+      "a": 63,
+      "v": 67
     }
   },
   "seguidores": {
@@ -1988,11 +1988,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-20T04:01:38.250Z"
+    "el": "2026-12-20T05:01:34.534Z"
   },
   "res30": {
-    "reach": 1948,
-    "views": 21065,
+    "reach": 1951,
+    "views": 21080,
     "profile_views": 78,
     "accounts_engaged": 81
   },
@@ -2005,8 +2005,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 19,
-      "views": 29,
+      "reach": 21,
+      "views": 31,
       "saved": 0,
       "shares": 0
     },
@@ -2084,7 +2084,7 @@
       "comments_count": 0,
       "caption": "¿Escuchaste alguna vez ese sonido único girando en la bandeja? 🎶 Para los que llevan el rock en la sangre, tener los discos originales es otra cosa. Pasá a buscar la entrega N°2 por Maipú 175, Agencia Albor. Comentá DISCO si querés que te guardemos el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 27,
-      "views": 39,
+      "views": 40,
       "saved": 0,
       "shares": 0
     },
@@ -2096,8 +2096,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Por fin una tardecita libre para meterse en un mundo donde no mandan los audios de diez minutos ni el grupo de WhatsApp del consorcio. ☕ Con\n los cantos ilustrados que trae esta edición, la lectura se disfruta el doble. Pasá a buscar La abadía de Northanger por Maipú 175, Agencia Albor. Comentá ABADÍA y te la guardamos.\n#janeausten #lecturas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 16,
-      "views": 20,
+      "reach": 17,
+      "views": 21,
       "saved": 0,
       "shares": 1
     },
@@ -3844,7 +3844,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-20T04:01:47.045Z",
+  "actualizado": "2026-12-20T05:01:40.479Z",
   "aud": {
     "edad": [
       {
