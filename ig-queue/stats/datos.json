@@ -1899,32 +1899,32 @@
     "18095149907307112": {
       "t": "2026-12-19T23:01:49+0000",
       "tipo": "IMAGE",
-      "a": 138,
-      "v": 148
+      "a": 141,
+      "v": 152
     },
     "18150456382574643": {
       "t": "2026-12-19T23:56:52+0000",
       "tipo": "IMAGE",
-      "a": 132,
-      "v": 141
+      "a": 135,
+      "v": 143
     },
     "18135292430491401": {
       "t": "2026-12-20T11:01:52+0000",
       "tipo": "IMAGE",
-      "a": 116,
-      "v": 123
+      "a": 118,
+      "v": 126
     },
     "18119632058160888": {
       "t": "2026-12-20T19:02:00+0000",
       "tipo": "IMAGE",
-      "a": 36,
-      "v": 50
+      "a": 47,
+      "v": 63
     },
     "18654693739015861": {
       "t": "2026-12-20T21:01:46+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 2
+      "a": 18,
+      "v": 25
     }
   },
   "seguidores": {
@@ -2006,13 +2006,13 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-20T21:02:35.265Z"
+    "el": "2026-12-20T22:00:59.584Z"
   },
   "res30": {
     "reach": 1852,
-    "views": 21046,
-    "profile_views": 76,
-    "accounts_engaged": 74
+    "views": 21108,
+    "profile_views": 77,
+    "accounts_engaged": 75
   },
   "posts": [
     {
@@ -2023,8 +2023,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 25,
-      "views": 36,
+      "reach": 26,
+      "views": 37,
       "saved": 0,
       "shares": 0
     },
@@ -2050,7 +2050,7 @@
       "comments_count": 0,
       "caption": "El ritual del asado tiene otro sabor cuando se usan los utensilios justos y la tabla bien dispuesta para cada corte 🥩\n\n¿Querés sumar las entregas de Historias a la mesa y armar tu propio set para la picada o el corte del domingo? Podés encargarlas pasando por Maipú 175, Agencia Albor.\n\n#historiasalamesa #carloscasares #asadoargentino\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 17,
-      "views": 27,
+      "views": 28,
       "saved": 0,
       "shares": 0
     },
@@ -2114,8 +2114,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Por fin una tardecita libre para meterse en un mundo donde no mandan los audios de diez minutos ni el grupo de WhatsApp del consorcio. ☕ Con\n los cantos ilustrados que trae esta edición, la lectura se disfruta el doble. Pasá a buscar La abadía de Northanger por Maipú 175, Agencia Albor. Comentá ABADÍA y te la guardamos.\n#janeausten #lecturas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 17,
-      "views": 21,
+      "reach": 18,
+      "views": 22,
       "saved": 0,
       "shares": 1
     },
@@ -2166,8 +2166,8 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 148,
-      "views": 186,
+      "reach": 150,
+      "views": 190,
       "saved": 0,
       "shares": 1
     },
@@ -3862,7 +3862,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-20T21:02:41.798Z",
+  "actualizado": "2026-12-20T22:01:06.338Z",
   "aud": {
     "edad": [
       {
