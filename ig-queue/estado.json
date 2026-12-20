@@ -39,7 +39,7 @@
     "mxov5nmty17",
     "mxqyu3e1ohp"
   ],
-  "statsEl": "2026-12-20T03:01:52.014Z",
+  "statsEl": "2026-12-20T04:01:47.045Z",
   "stUltima": {
     "cuando": "2026-12-19T23:57:00.964Z",
     "franja": "20:15",
@@ -47,7 +47,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-20T03:01:43.401Z",
+    "cuando": "2026-12-20T04:01:36.454Z",
     "cola": 42,
     "enRepo": 41,
     "pendientes": []
