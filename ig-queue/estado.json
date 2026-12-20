@@ -42,7 +42,7 @@
     "mxqyu3e1ohp",
     "mxov0hm7e4h"
   ],
-  "statsEl": "2026-12-20T16:01:42.933Z",
+  "statsEl": "2026-12-20T17:01:50.801Z",
   "stUltima": {
     "cuando": "2026-12-20T11:01:59.851Z",
     "franja": "07:15",
@@ -50,7 +50,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-20T16:01:34.234Z",
+    "cuando": "2026-12-20T17:01:39.217Z",
     "cola": 42,
     "enRepo": 41,
     "pendientes": []
@@ -116,7 +116,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "cmwp18t7a-ig": "2026-11-20T16:01:53.559Z",
       "cmvlrq0ss-ig": "2026-11-22T01:01:59.982Z",
       "mrcmwl20941lmiwo4-ig": "2026-11-24T01:01:50.169Z",
       "mrcmwvad6ymlh8u5z-ig": "2026-11-25T11:01:47.216Z",
