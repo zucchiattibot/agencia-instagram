@@ -3,9 +3,7 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-20 07:15": "ok",
-    "2026-12-20 15:15": {
-      "intentos": 1
-    }
+    "2026-12-20 15:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -43,17 +41,18 @@
     "mxtnrvetv1m",
     "mxov5nmty17",
     "mxqyu3e1ohp",
-    "mxov0hm7e4h"
+    "mxov0hm7e4h",
+    "mxtns0lo6pi"
   ],
-  "statsEl": "2026-12-20T18:01:33.023Z",
+  "statsEl": "2026-12-20T19:02:16.739Z",
   "stUltima": {
-    "cuando": "2026-12-20T18:54:36.105Z",
+    "cuando": "2026-12-20T19:02:09.493Z",
     "franja": "15:15",
-    "ok": 0,
-    "fallos": 1
+    "ok": 1,
+    "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-20T18:54:09.731Z",
+    "cuando": "2026-12-20T19:01:52.593Z",
     "cola": 42,
     "enRepo": 41,
     "pendientes": [
@@ -335,7 +334,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxov0hm7e4h",
+  "stUltimaId": "mxtns0lo6pi",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -372,10 +371,12 @@
     "mxtnrvetv1m": "2026-12-19T20:49:22.392Z",
     "mxov5nmty17": "2026-12-19T23:01:56.030Z",
     "mxqyu3e1ohp": "2026-12-19T23:57:00.964Z",
-    "mxov0hm7e4h": "2026-12-20T11:01:59.851Z"
+    "mxov0hm7e4h": "2026-12-20T11:01:59.851Z",
+    "mxtns0lo6pi": "2026-12-20T19:02:09.493Z"
   },
   "stUsadosDia": {
-    "mxov0hm7e4h": "2026-12-20"
+    "mxov0hm7e4h": "2026-12-20",
+    "mxtns0lo6pi": "2026-12-20"
   },
   "autoBase": {
     "feed-ig/config.json": {
@@ -512,6 +513,5 @@
     "n": 0,
     "revisado": "2026-12-16T22:01:53.336Z"
   },
-  "stVueltas": 3,
-  "stError": "Create media fail, please try to re-create media (código -1)"
+  "stVueltas": 3
 }
