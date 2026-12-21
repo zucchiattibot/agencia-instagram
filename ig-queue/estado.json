@@ -4,7 +4,10 @@
   "stFranjas": {
     "2026-12-21 07:15": "ok",
     "2026-12-21 09:15": "ok",
-    "2026-12-21 17:00": "ok"
+    "2026-12-21 17:00": "ok",
+    "2026-12-21 20:15": {
+      "intentos": 1
+    }
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -50,20 +53,23 @@
   ],
   "statsEl": "2026-12-21T23:01:49.439Z",
   "stUltima": {
-    "cuando": "2026-12-21T20:02:07.677Z",
-    "franja": "17:00",
-    "ok": 1,
-    "fallos": 0
+    "cuando": "2026-12-21T23:24:13.081Z",
+    "franja": "20:15",
+    "ok": 0,
+    "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-21T23:01:40.257Z",
+    "cuando": "2026-12-21T23:23:19.714Z",
     "cola": 42,
     "enRepo": 41,
-    "pendientes": []
+    "pendientes": [
+      "20:15"
+    ]
   },
   "fdig": {
     "franjas": {
-      "2026-12-21 08:00": "omitida"
+      "2026-12-21 08:00": "omitida",
+      "2026-12-21 17:15": "omitida"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -525,5 +531,6 @@
     "n": 0,
     "revisado": "2026-12-16T22:01:53.336Z"
   },
-  "stVueltas": 3
+  "stVueltas": 3,
+  "stError": "Create media fail, please try to re-create media (código -1)"
 }
