@@ -3,7 +3,8 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-21 07:15": "ok",
-    "2026-12-21 09:15": "ok"
+    "2026-12-21 09:15": "ok",
+    "2026-12-21 17:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -47,18 +48,20 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-21T19:01:48.327Z",
+  "statsEl": "2026-12-21T20:02:42.342Z",
   "stUltima": {
-    "cuando": "2026-12-21T13:01:59.281Z",
-    "franja": "09:15",
+    "cuando": "2026-12-21T20:02:07.677Z",
+    "franja": "17:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-21T19:01:40.629Z",
+    "cuando": "2026-12-21T20:01:50.918Z",
     "cola": 42,
     "enRepo": 41,
-    "pendientes": []
+    "pendientes": [
+      "17:00"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -191,7 +194,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-21 16:45": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -247,16 +252,16 @@
       "mrcmxuc1boxfh1s8f-fb",
       "mrcmxtbgydby6x59i-fb",
       "mrcmxsznr4ke6cx9j-fb",
-      "mrcmxp2lgf6iq3113-fb"
+      "mrcmxp2lgf6iq3113-fb",
+      "mrcmxjeygamo3gjlw-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-20T21:02:33.631Z",
-      "franja": "17:15",
+      "cuando": "2026-12-21T20:02:32.978Z",
+      "franja": "16:45",
       "ok": 1,
       "fallos": 0
     },
     "publicadoEn": {
-      "cmwp18t7a-fb": "2026-11-21T20:01:31.961Z",
       "mrcmvwlruqb8nsl0v-fb": "2026-11-22T20:02:00.391Z",
       "mrcmvwe03pm947brj-fb": "2026-11-24T14:02:08.868Z",
       "mrcmwvad6ymlh8u5z-fb": "2026-11-24T23:02:48.160Z",
@@ -287,9 +292,12 @@
       "mrcmxuc1boxfh1s8f-fb": "2026-12-19T20:01:35.307Z",
       "mrcmxtbgydby6x59i-fb": "2026-12-19T23:01:59.473Z",
       "mrcmxsznr4ke6cx9j-fb": "2026-12-20T11:02:04.314Z",
-      "mrcmxp2lgf6iq3113-fb": "2026-12-20T21:02:33.629Z"
+      "mrcmxp2lgf6iq3113-fb": "2026-12-20T21:02:33.629Z",
+      "mrcmxjeygamo3gjlw-fb": "2026-12-21T20:02:32.976Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmxjeygamo3gjlw-fb": "2026-12-21"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-21",
@@ -298,7 +306,7 @@
       "cambio": "2026-11-27"
     },
     "infoCarga": "2 salidas hoy, separadas al menos 2 h; 2 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de cantidad hoy: una salida menos (12:00) para comparar el alcance por publicación.",
-    "ultimaProv": "Clarin",
+    "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-21",
       "h": "",
@@ -336,7 +344,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (12:00) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mx9ng31s3as",
+  "stUltimaId": "mxajt1qbftd",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -351,7 +359,7 @@
     "mx0k3s7ppe6": "2026-12-15T11:03:05.751Z",
     "mxak271po1y": "2026-12-20T23:02:20.028Z",
     "mx9ng31s3as": "2026-12-21T13:01:59.281Z",
-    "mxajt1qbftd": "2026-12-07T11:01:54.930Z",
+    "mxajt1qbftd": "2026-12-21T20:02:07.677Z",
     "mxi4yjlcqsi": "2026-12-11T23:01:57.544Z",
     "mxitz0gdje4": "2026-12-12T12:01:50.451Z",
     "mxi4yv4swz4": "2026-12-12T21:01:44.294Z",
@@ -381,7 +389,8 @@
   },
   "stUsadosDia": {
     "mxuaef5pppd": "2026-12-21",
-    "mx9ng31s3as": "2026-12-21"
+    "mx9ng31s3as": "2026-12-21",
+    "mxajt1qbftd": "2026-12-21"
   },
   "autoBase": {
     "feed-ig/config.json": {
