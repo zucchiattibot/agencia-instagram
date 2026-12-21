@@ -1,7 +1,11 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {},
+  "stFranjas": {
+    "2026-12-21 07:15": {
+      "intentos": 1
+    }
+  },
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -43,18 +47,20 @@
     "mxv7q2xm3h0",
     "mxtnritusls"
   ],
-  "statsEl": "2026-12-21T10:01:47.138Z",
+  "statsEl": "2026-12-21T11:01:48.666Z",
   "stUltima": {
-    "cuando": "2026-12-20T23:02:33.518Z",
-    "franja": "20:00",
-    "ok": 1,
-    "fallos": 0
+    "cuando": "2026-12-21T11:01:42.256Z",
+    "franja": "07:15",
+    "ok": 0,
+    "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-21T10:01:38.237Z",
+    "cuando": "2026-12-21T11:01:35.989Z",
     "cola": 42,
     "enRepo": 41,
-    "pendientes": []
+    "pendientes": [
+      "07:15"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -508,5 +514,6 @@
     "n": 0,
     "revisado": "2026-12-16T22:01:53.336Z"
   },
-  "stVueltas": 3
+  "stVueltas": 3,
+  "stError": "An unknown error has occurred. (código 1)"
 }
