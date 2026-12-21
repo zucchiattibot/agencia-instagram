@@ -48,7 +48,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-21T20:02:42.342Z",
+  "statsEl": "2026-12-21T21:02:05.835Z",
   "stUltima": {
     "cuando": "2026-12-21T20:02:07.677Z",
     "franja": "17:00",
@@ -56,12 +56,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-21T20:01:50.918Z",
+    "cuando": "2026-12-21T21:01:58.768Z",
     "cola": 42,
     "enRepo": 41,
-    "pendientes": [
-      "17:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -305,7 +303,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 2 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de cantidad hoy: una salida menos (12:00) para comparar el alcance por publicación.",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 1 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de cantidad hoy: una salida menos (12:00) para comparar el alcance por publicación.",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-21",
