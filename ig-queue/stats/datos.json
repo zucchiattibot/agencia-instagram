@@ -1917,26 +1917,32 @@
     "18119632058160888": {
       "t": "2026-12-20T19:02:00+0000",
       "tipo": "IMAGE",
-      "a": 120,
-      "v": 145
+      "a": 128,
+      "v": 154
     },
     "18654693739015861": {
       "t": "2026-12-20T21:01:46+0000",
       "tipo": "IMAGE",
-      "a": 100,
-      "v": 120
+      "a": 109,
+      "v": 128
     },
     "18151544437587904": {
       "t": "2026-12-20T23:02:26+0000",
       "tipo": "IMAGE",
-      "a": 81,
-      "v": 85
+      "a": 91,
+      "v": 95
     },
     "18001085748079928": {
       "t": "2026-12-20T23:02:07+0000",
       "tipo": "VIDEO",
-      "a": 88,
-      "v": 101
+      "a": 97,
+      "v": 109
+    },
+    "18014300648781356": {
+      "t": "2026-12-21T12:02:09+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -2019,11 +2025,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-21T11:01:43.540Z"
+    "el": "2026-12-21T12:02:18.584Z"
   },
   "res30": {
-    "reach": 1845,
-    "views": 20787,
+    "reach": 1847,
+    "views": 20831,
     "profile_views": 74,
     "accounts_engaged": 75
   },
@@ -2049,8 +2055,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 56,
-      "views": 85,
+      "reach": 58,
+      "views": 88,
       "saved": 0,
       "shares": 0
     },
@@ -2114,8 +2120,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Escuchaste alguna vez ese sonido único girando en la bandeja? 🎶 Para los que llevan el rock en la sangre, tener los discos originales es otra cosa. Pasá a buscar la entrega N°2 por Maipú 175, Agencia Albor. Comentá DISCO si querés que te guardemos el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 32,
-      "views": 44,
+      "reach": 34,
+      "views": 48,
       "saved": 0,
       "shares": 0
     },
@@ -2192,8 +2198,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Hay domingos que piden a gritos un buen disco girando en la bandeja. 🎸 Descubrí los vinilos de rock de acá y de afuera que vinieron en este carrusel y llevate\n tu preferido.\n\nTe esperamos en Maipú 175, Agencia Albor, para armar tu pedido.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#therollingstones #rockargentino #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 26,
-      "views": 72,
+      "reach": 27,
+      "views": 75,
       "saved": 0,
       "shares": 0
     },
@@ -3875,7 +3881,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-21T11:01:48.666Z",
+  "actualizado": "2026-12-21T12:02:24.537Z",
   "aud": {
     "edad": [
       {

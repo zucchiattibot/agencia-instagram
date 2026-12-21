@@ -2,9 +2,7 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-21 07:15": {
-      "intentos": 1
-    }
+    "2026-12-21 07:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -45,17 +43,18 @@
     "mxov0hm7e4h",
     "mxtns0lo6pi",
     "mxv7q2xm3h0",
-    "mxtnritusls"
+    "mxtnritusls",
+    "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-21T11:01:48.666Z",
+  "statsEl": "2026-12-21T12:02:24.537Z",
   "stUltima": {
-    "cuando": "2026-12-21T11:01:42.256Z",
+    "cuando": "2026-12-21T12:02:17.108Z",
     "franja": "07:15",
-    "ok": 0,
-    "fallos": 1
+    "ok": 1,
+    "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-21T11:01:35.989Z",
+    "cuando": "2026-12-21T12:02:02.268Z",
     "cola": 42,
     "enRepo": 41,
     "pendientes": [
@@ -336,7 +335,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (12:00) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxtnritusls",
+  "stUltimaId": "mxuaef5pppd",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mvwm6in8xad": "2026-12-08T23:02:46.210Z",
@@ -376,9 +375,12 @@
     "mxov0hm7e4h": "2026-12-20T11:01:59.851Z",
     "mxtns0lo6pi": "2026-12-20T19:02:09.493Z",
     "mxv7q2xm3h0": "2026-12-20T21:01:55.621Z",
-    "mxtnritusls": "2026-12-20T23:02:33.518Z"
+    "mxtnritusls": "2026-12-20T23:02:33.518Z",
+    "mxuaef5pppd": "2026-12-21T12:02:17.108Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mxuaef5pppd": "2026-12-21"
+  },
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-12-09T21:02:33.776Z",
@@ -514,6 +516,5 @@
     "n": 0,
     "revisado": "2026-12-16T22:01:53.336Z"
   },
-  "stVueltas": 3,
-  "stError": "An unknown error has occurred. (código 1)"
+  "stVueltas": 3
 }
