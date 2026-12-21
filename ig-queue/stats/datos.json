@@ -1911,32 +1911,32 @@
     "18135292430491401": {
       "t": "2026-12-20T11:01:52+0000",
       "tipo": "IMAGE",
-      "a": 138,
-      "v": 162
+      "a": 143,
+      "v": 169
     },
     "18119632058160888": {
       "t": "2026-12-20T19:02:00+0000",
       "tipo": "IMAGE",
-      "a": 89,
-      "v": 108
+      "a": 94,
+      "v": 117
     },
     "18654693739015861": {
       "t": "2026-12-20T21:01:46+0000",
       "tipo": "IMAGE",
-      "a": 68,
-      "v": 83
+      "a": 79,
+      "v": 92
     },
     "18151544437587904": {
       "t": "2026-12-20T23:02:26+0000",
       "tipo": "IMAGE",
-      "a": 47,
-      "v": 56
+      "a": 57,
+      "v": 63
     },
     "18001085748079928": {
       "t": "2026-12-20T23:02:07+0000",
       "tipo": "VIDEO",
-      "a": 55,
-      "v": 63
+      "a": 61,
+      "v": 71
     }
   },
   "seguidores": {
@@ -2010,7 +2010,8 @@
     "2026-12-17": 1404,
     "2026-12-18": 1403,
     "2026-12-19": 1403,
-    "2026-12-20": 1403
+    "2026-12-20": 1403,
+    "2026-12-21": 1403
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -2018,11 +2019,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-21T02:01:39.070Z"
+    "el": "2026-12-21T03:01:34.205Z"
   },
   "res30": {
-    "reach": 1852,
-    "views": 21405,
+    "reach": 1855,
+    "views": 21455,
     "profile_views": 77,
     "accounts_engaged": 75
   },
@@ -2035,8 +2036,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 30,
-      "views": 44,
+      "reach": 32,
+      "views": 51,
       "saved": 0,
       "shares": 0
     },
@@ -2048,8 +2049,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 53,
-      "views": 81,
+      "reach": 55,
+      "views": 82,
       "saved": 0,
       "shares": 0
     },
@@ -3874,7 +3875,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-21T02:01:48.628Z",
+  "actualizado": "2026-12-21T03:01:41.255Z",
   "aud": {
     "edad": [
       {
@@ -4793,6 +4794,10 @@
     "2026-12-19": {
       "a": 151,
       "v": 655
+    },
+    "2026-12-20": {
+      "a": 190,
+      "v": 898
     }
   }
 }
