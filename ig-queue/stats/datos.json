@@ -2019,12 +2019,12 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-21T07:01:46.242Z"
+    "el": "2026-12-21T08:01:50.482Z"
   },
   "res30": {
-    "reach": 1855,
-    "views": 21556,
-    "profile_views": 77,
+    "reach": 1845,
+    "views": 20730,
+    "profile_views": 74,
     "accounts_engaged": 75
   },
   "posts": [
@@ -2166,8 +2166,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Te imaginás desmoldar tus budines sin que se rompan y limpiar el molde en segundos? 🍰 Con la budinera de silicona premium de Super Repostería te olvidás de que se peguen y el bizcocho sale entero. \n\nYa está disponible la entrega N°7 a solo $14.999,90. Pasá a buscar la tuya por Maipú 175, Agencia Albor.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#soklingen #budinera #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 20,
-      "views": 48,
+      "reach": 21,
+      "views": 49,
       "saved": 0,
       "shares": 0
     },
@@ -3875,7 +3875,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-21T07:01:51.963Z",
+  "actualizado": "2026-12-21T08:01:57.391Z",
   "aud": {
     "edad": [
       {
@@ -4035,6 +4035,12 @@
       },
       {
         "d": [
+          "Chivilcoy, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -4050,12 +4056,6 @@
           "Macaé, Rio de Janeiro (state)"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Villa Cañás, Santa Fe"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4077,12 +4077,6 @@
       },
       {
         "d": [
-          "Lincoln, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "General Villegas, Buenos Aires"
         ],
         "v": 2
@@ -4092,6 +4086,12 @@
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
+      },
+      {
+        "d": [
+          "Longchamps, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4109,7 +4109,7 @@
         "d": [
           "Mar del Plata, Buenos Aires"
         ],
-        "v": 6
+        "v": 7
       },
       {
         "d": [
@@ -4120,12 +4120,6 @@
       {
         "d": [
           "Paraná, Entre Rios"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Elsmere, Delaware"
         ],
         "v": 1
       },
@@ -4149,9 +4143,27 @@
       },
       {
         "d": [
+          "Godoy Cruz, Mendoza"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Munro, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Llavallol, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Quiroga, Buenos Aires"
         ],
-        "v": 4
+        "v": 3
       },
       {
         "d": [
@@ -4167,25 +4179,25 @@
       },
       {
         "d": [
+          "López Mateos, State of Mexico"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Villa de la Quebrada, San Luis"
         ],
         "v": 2
       },
       {
         "d": [
-          "Santander, Cantabria"
+          "Villa Leloir, Buenos Aires"
         ],
         "v": 1
       },
       {
         "d": [
-          "Pinamar, Buenos Aires"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
-          "Aarhus, Central Denmark Region"
+          "Alta Floresta, Mato Grosso"
         ],
         "v": 1
       },
@@ -4194,6 +4206,12 @@
           "Coronel Martínez de Hoz, Buenos Aires"
         ],
         "v": 9
+      },
+      {
+        "d": [
+          "Olavarría, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4217,17 +4235,11 @@
         "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
-        "v": 5
+        "v": 4
       },
       {
         "d": [
-          "Salliqueló, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "El Palomar, Buenos Aires"
+          "San Clemente del Tuyú, Buenos Aires"
         ],
         "v": 1
       },
@@ -4236,12 +4248,6 @@
           "Lanús, Buenos Aires"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Bellocq, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4257,13 +4263,13 @@
       },
       {
         "d": [
-          "Chos Malal, Neuquén"
+          "Bragado, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Bragado, Buenos Aires"
+          "Chos Malal, Neuquén"
         ],
         "v": 2
       },
@@ -4272,12 +4278,6 @@
           "Rosario, Santa Fe"
         ],
         "v": 4
-      },
-      {
-        "d": [
-          "Sáenz Peña, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4396,7 +4396,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-20T11:02:09.422Z"
+    "el": "2026-12-21T08:01:55.082Z"
   },
   "dias": {
     "2026-10-11": {
