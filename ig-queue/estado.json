@@ -5,7 +5,7 @@
     "2026-12-22 08:00": "fallida",
     "2026-12-22 09:00": "fallida",
     "2026-12-22 16:30": {
-      "intentos": 1
+      "intentos": 2
     }
   },
   "stUsados": [
@@ -51,13 +51,13 @@
   ],
   "statsEl": "2026-12-22T20:03:31.567Z",
   "stUltima": {
-    "cuando": "2026-12-22T20:03:24.006Z",
+    "cuando": "2026-12-22T20:37:04.449Z",
     "franja": "16:30",
     "ok": 0,
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-22T20:01:38.627Z",
+    "cuando": "2026-12-22T20:36:38.061Z",
     "cola": 40,
     "enRepo": 40,
     "pendientes": [
