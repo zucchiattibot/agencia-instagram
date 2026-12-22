@@ -291,13 +291,6 @@
       "origen": "rcmxot6rqjpm1x66"
     },
     {
-      "id": "mxp2lcth1lp",
-      "media": "ig-queue/stories/pool-p/mxp2lcth1lp.mp4",
-      "tipo": "video",
-      "nombre": "coleccionesclarin-2026-12-15.mp4",
-      "origen": "rcmxp2kzn3n2x05c"
-    },
-    {
       "id": "mxp5upcpxls",
       "media": "ig-queue/stories/pool-p/mxp5upcpxls.mp4",
       "tipo": "video",
@@ -589,7 +582,8 @@
     "rcmxaib0400zjhjy",
     "rcmxosmpp7ndghrm",
     "rcmxrxr82nxpv7xu",
-    "rcmvwlruqb8nsl0v"
+    "rcmvwlruqb8nsl0v",
+    "rcmxp2kzn3n2x05c"
   ],
   "rotar": {
     "ids": [
@@ -879,6 +873,7 @@
     "rcmxaib0400zjhjy",
     "rcmxosmpp7ndghrm",
     "rcmxrxr82nxpv7xu",
-    "rcmvwlruqb8nsl0v"
+    "rcmvwlruqb8nsl0v",
+    "rcmxp2kzn3n2x05c"
   ]
 }
