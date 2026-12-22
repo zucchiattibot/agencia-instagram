@@ -6,7 +6,7 @@
     "2026-12-21 09:15": "ok",
     "2026-12-21 17:00": "ok",
     "2026-12-21 20:15": {
-      "intentos": 1
+      "intentos": 2
     }
   },
   "stUsados": [
@@ -51,15 +51,15 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-21T23:01:49.439Z",
+  "statsEl": "2026-12-22T00:02:48.798Z",
   "stUltima": {
-    "cuando": "2026-12-21T23:24:13.081Z",
+    "cuando": "2026-12-22T00:02:18.754Z",
     "franja": "20:15",
     "ok": 0,
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-21T23:23:19.714Z",
+    "cuando": "2026-12-22T00:01:47.814Z",
     "cola": 42,
     "enRepo": 41,
     "pendientes": [
@@ -199,7 +199,8 @@
   },
   "fdfb": {
     "franjas": {
-      "2026-12-21 16:45": "ok"
+      "2026-12-21 16:45": "ok",
+      "2026-12-21 20:45": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
@@ -257,11 +258,12 @@
       "mrcmxtbgydby6x59i-fb",
       "mrcmxsznr4ke6cx9j-fb",
       "mrcmxp2lgf6iq3113-fb",
-      "mrcmxjeygamo3gjlw-fb"
+      "mrcmxjeygamo3gjlw-fb",
+      "mrcmwezr7g7je100z-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-21T20:02:32.978Z",
-      "franja": "16:45",
+      "cuando": "2026-12-22T00:02:40.386Z",
+      "franja": "20:45",
       "ok": 1,
       "fallos": 0
     },
@@ -297,10 +299,12 @@
       "mrcmxtbgydby6x59i-fb": "2026-12-19T23:01:59.473Z",
       "mrcmxsznr4ke6cx9j-fb": "2026-12-20T11:02:04.314Z",
       "mrcmxp2lgf6iq3113-fb": "2026-12-20T21:02:33.629Z",
-      "mrcmxjeygamo3gjlw-fb": "2026-12-21T20:02:32.976Z"
+      "mrcmxjeygamo3gjlw-fb": "2026-12-21T20:02:32.976Z",
+      "mrcmwezr7g7je100z-fb": "2026-12-22T00:02:40.384Z"
     },
     "usadosDia": {
-      "mrcmxjeygamo3gjlw-fb": "2026-12-21"
+      "mrcmxjeygamo3gjlw-fb": "2026-12-21",
+      "mrcmwezr7g7je100z-fb": "2026-12-21"
     },
     "carga": {
       "nivel": 0,
@@ -310,7 +314,7 @@
       "cambio": "2026-11-27"
     },
     "infoCarga": "2 salidas hoy, separadas al menos 2 h; 1 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de cantidad hoy: una salida menos (12:00) para comparar el alcance por publicación.",
-    "ultimaProv": "La Nacion",
+    "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-21",
       "h": "",
