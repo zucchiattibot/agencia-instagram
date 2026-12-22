@@ -973,30 +973,21 @@
       ]
     },
     {
-      "id": "mrcmxz6xdbvnzjfu9-fb",
-      "matId": "rcmxz6xdbvnzjfu9",
-      "tipo": "video",
-      "fmt": "reel",
-      "media": "ig-queue/feed/media/rcmxz6xdbvnzjfu9.mp4",
-      "caption": "Ya podés conseguir la 3ª entrega de la colección de Florencia Bonelli con La casa Neville. No te pierdas esta nueva historia para seguir disfrutando de sus tramas atrapantes. Consultanos por mensaje privado o WhatsApp, o pasá a buscarnos por Maipú 175, Agencia Albor.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797973439521,
-      "prov": "Clarin",
-      "shas": [
-        "faed5ad5301d5add814b4ad2db30ac4768238225"
-      ]
-    },
-    {
-      "id": "mrcmxz71k1csrzgoh-fb",
+      "id": "cmxz7b1ez-fb",
       "matId": "rcmxz71k1csrzgoh",
+      "matIds": [
+        "rcmxz71k1csrzgoh",
+        "rcmxz6xdbvnzjfu9"
+      ],
       "tipo": "image",
       "fmt": "feed",
       "media": "ig-queue/feed/media/rcmxz71k1csrzgoh.jpg",
+      "medias": [
+        "ig-queue/feed/media/rcmxz71k1csrzgoh.jpg",
+        "ig-queue/feed/media/rcmxz6xdbvnzjfu9.mp4"
+      ],
       "caption": "¿Te acordás de las horas que pasaste leyendo y suspirando con las novelas de Florencia Bonelli? La pasión de *Indias Blancas: La vuelta del ranquel* en la 6ta entrega te espera para revivir esa magia en casa. \n\nPasá a buscar tu ejemplar por Maipú 175, Agencia Albor, Carlos Casares, o escribinos un mensaje privado y te lo reservamos en el momento.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1797973653477,
-      "prov": "Clarin",
-      "shas": [
-        "ade9b70d2721c0de8cf53c5055e288b79be5365d"
-      ]
+      "ord": 1797973653477
     }
   ],
   "publicadas": [
