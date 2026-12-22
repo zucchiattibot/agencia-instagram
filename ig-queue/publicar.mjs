@@ -1,4 +1,4 @@
-// ig-motor-v62
+// ig-motor-v63
 // Publica en Instagram lo que esté programado y ya llegó a su hora.
 // Lo ejecuta GitHub Actions cada ~10 minutos (.github/workflows/ig-publicar.yml). No usa librerías externas.
 import fs from 'node:fs';
@@ -105,6 +105,12 @@ async function subirVideoFbUnaVez(tipo, d, pg, u, txt, tk, guardar) {
   return id;
 }
 async function publicarFb(d, medias, esCar, esVideo, guardar) {
+  // v63: carrusel con video: Facebook recibe solo las fotos (si no hay ninguna, el primer video).
+  if (esCar && medias.some(esArchivoVideo)) {
+    const fotos = medias.filter((x) => !esArchivoVideo(x));
+    medias = fotos.length ? fotos : [medias[0]];
+    esCar = medias.length > 1; esVideo = !fotos.length;
+  }
   const pg = process.env.FB_PAGE_ID, tk = process.env.FB_PAGE_TOKEN, txt = d.fmt === 'historia' ? '' : (d.caption_fb != null ? String(d.caption_fb) : fbTexto(d.caption));
   const urls = [];
   for (const m of medias) { const u = urlPublica(m); await esperarArchivo(u); urls.push(u); }
@@ -175,6 +181,7 @@ async function esperarListo(id, token, intentos, pausa) {
   throw new Error('Instagram tardó demasiado en procesar el archivo.');
 }
 const PROG = 'ig-media-prog';
+const esArchivoVideo = (m) => /\.(mp4|mov)$/i.test(String(m));
 const enProg = (m) => fs.existsSync(path.join(PROG, m));
 const fsm = (m) => (enProg(m) ? path.join(PROG, m) : m);
 const urlPublica = (m) => 'https://raw.githubusercontent.com/' + REPO + '/' + (enProg(m) ? PROG : BRANCH) + '/' + m;
@@ -204,8 +211,9 @@ async function publicarBase(d, token, uid, guardar) {
       const hijos = [];
       for (const m of medias) {
         const u = urlPublica(m); await esperarArchivo(u);
-        const h = await ig('POST', uid + '/media', { image_url: u, is_carousel_item: 'true' }, token);
-        await esperarListo(h.id, token, 12, 1500);
+        const v = esArchivoVideo(m);
+        const h = await ig('POST', uid + '/media', v ? { media_type: 'VIDEO', video_url: u, is_carousel_item: 'true' } : { image_url: u, is_carousel_item: 'true' }, token);
+        await esperarListo(h.id, token, v ? 60 : 12, v ? 3000 : 1500);
         hijos.push(h.id);
       }
       params = { media_type: 'CAROUSEL', children: hijos.join(','), caption: d.caption || '' };
@@ -228,7 +236,7 @@ async function publicarBase(d, token, uid, guardar) {
     if (!cont) cont = await ig('POST', uid + '/media', params, token);
     creationId = cont.id; d.creationId = creationId; if (guardar) guardar(d);
   }
-  try { await esperarListo(creationId, token, esVideo ? 60 : 12, esVideo ? 3000 : 1500); }
+  try { await esperarListo(creationId, token, esVideo || esCar ? 60 : 12, esVideo || esCar ? 3000 : 1500); }
   catch (e) { if (e.expirado) { delete d.creationId; if (guardar) guardar(d); } throw e; }
   // Si el contenedor ya se había publicado en un intento anterior, Instagram rechaza publicarlo de nuevo: no hay duplicados.
   const pub = await ig('POST', uid + '/media_publish', { creation_id: creationId }, token);
