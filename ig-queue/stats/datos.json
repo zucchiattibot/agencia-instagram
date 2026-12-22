@@ -1941,20 +1941,20 @@
     "18014300648781356": {
       "t": "2026-12-21T12:02:09+0000",
       "tipo": "IMAGE",
-      "a": 113,
-      "v": 132
+      "a": 124,
+      "v": 142
     },
     "18123783655969930": {
       "t": "2026-12-21T13:01:51+0000",
       "tipo": "IMAGE",
-      "a": 100,
-      "v": 112
+      "a": 112,
+      "v": 123
     },
     "18136001608765896": {
       "t": "2026-12-21T20:01:58+0000",
       "tipo": "IMAGE",
-      "a": 68,
-      "v": 77
+      "a": 83,
+      "v": 92
     }
   },
   "seguidores": {
@@ -2029,7 +2029,8 @@
     "2026-12-18": 1403,
     "2026-12-19": 1403,
     "2026-12-20": 1403,
-    "2026-12-21": 1403
+    "2026-12-21": 1403,
+    "2026-12-22": 1403
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -2037,11 +2038,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-22T02:01:40.643Z"
+    "el": "2026-12-22T03:01:43.073Z"
   },
   "res30": {
     "reach": 1862,
-    "views": 21358,
+    "views": 21401,
     "profile_views": 75,
     "accounts_engaged": 75
   },
@@ -2211,7 +2212,7 @@
       "comments_count": 0,
       "caption": "Hay domingos que piden a gritos un buen disco girando en la bandeja. 🎸 Descubrí los vinilos de rock de acá y de afuera que vinieron en este carrusel y llevate\n tu preferido.\n\nTe esperamos en Maipú 175, Agencia Albor, para armar tu pedido.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#therollingstones #rockargentino #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 27,
-      "views": 75,
+      "views": 78,
       "saved": 0,
       "shares": 0
     },
@@ -2224,7 +2225,7 @@
       "comments_count": 0,
       "caption": "Las tardes frente a la tele esperando el partido de los campeones ya tienen su lugar en la repisa de casa. ✨ Encontrá tu personaje favorito en Maipú 175, Agencia Albor. Comentá ABAJO si vos también te colgabas viendo los partidos.\n#yoichitakahashi #figuras #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 43,
-      "views": 51,
+      "views": 52,
       "saved": 0,
       "shares": 1
     },
@@ -3893,7 +3894,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-22T02:01:48.162Z",
+  "actualizado": "2026-12-22T03:01:50.106Z",
   "aud": {
     "edad": [
       {
@@ -4816,6 +4817,10 @@
     "2026-12-20": {
       "a": 190,
       "v": 898
+    },
+    "2026-12-21": {
+      "a": 177,
+      "v": 671
     }
   }
 }
