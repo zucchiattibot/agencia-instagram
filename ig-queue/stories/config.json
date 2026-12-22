@@ -221,13 +221,6 @@
       "origen": "rcmxhnqivjct8cet"
     },
     {
-      "id": "mxnue4vfpc6",
-      "media": "ig-queue/stories/pool-p/mxnue4vfpc6.mp4",
-      "tipo": "video",
-      "nombre": "coleccioneslanacion-2026-12-14.mp4",
-      "origen": "rcmxntj70vted2f4"
-    },
-    {
       "id": "mxov0clutlc",
       "media": "ig-queue/stories/pool-p/mxov0clutlc.jpg",
       "tipo": "image",
@@ -571,7 +564,8 @@
     "rcmvwlruqb8nsl0v",
     "rcmxp2kzn3n2x05c",
     "rcmxp2lgf6iq3113",
-    "rcmxajt9pfm82sw8"
+    "rcmxajt9pfm82sw8",
+    "rcmxntj70vted2f4"
   ],
   "rotar": {
     "ids": [
@@ -864,6 +858,7 @@
     "rcmvwlruqb8nsl0v",
     "rcmxp2kzn3n2x05c",
     "rcmxp2lgf6iq3113",
-    "rcmxajt9pfm82sw8"
+    "rcmxajt9pfm82sw8",
+    "rcmxntj70vted2f4"
   ]
 }
