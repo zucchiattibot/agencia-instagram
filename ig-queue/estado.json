@@ -46,7 +46,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-22T16:01:56.164Z",
+  "statsEl": "2026-12-22T17:01:50.390Z",
   "stUltima": {
     "cuando": "2026-12-22T12:48:59.989Z",
     "franja": "09:00",
@@ -54,7 +54,7 @@
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-22T16:01:48.697Z",
+    "cuando": "2026-12-22T17:01:40.578Z",
     "cola": 40,
     "enRepo": 40,
     "pendientes": []
@@ -187,7 +187,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-22 10:30": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
