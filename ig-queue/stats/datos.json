@@ -1953,20 +1953,20 @@
     "18136001608765896": {
       "t": "2026-12-21T20:01:58+0000",
       "tipo": "IMAGE",
-      "a": 113,
-      "v": 121
+      "a": 117,
+      "v": 130
     },
     "18089075579705853": {
       "t": "2026-12-22T12:57:13+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 3
+      "a": 9,
+      "v": 17
     },
     "18102590045444964": {
       "t": "2026-12-22T12:56:22+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 3
+      "a": 15,
+      "v": 22
     }
   },
   "seguidores": {
@@ -2050,11 +2050,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-22T13:01:44.888Z"
+    "el": "2026-12-22T14:01:40.610Z"
   },
   "res30": {
     "reach": 1857,
-    "views": 20980,
+    "views": 21012,
     "profile_views": 72,
     "accounts_engaged": 71
   },
@@ -2093,8 +2093,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "El ritual del asado tiene otro sabor cuando se usan los utensilios justos y la tabla bien dispuesta para cada corte 🥩\n\n¿Querés sumar las entregas de Historias a la mesa y armar tu propio set para la picada o el corte del domingo? Podés encargarlas pasando por Maipú 175, Agencia Albor.\n\n#historiasalamesa #carloscasares #asadoargentino\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 27,
-      "views": 38,
+      "reach": 28,
+      "views": 40,
       "saved": 0,
       "shares": 0
     },
@@ -3906,7 +3906,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-22T13:01:51.058Z",
+  "actualizado": "2026-12-22T14:01:48.623Z",
   "aud": {
     "edad": [
       {
