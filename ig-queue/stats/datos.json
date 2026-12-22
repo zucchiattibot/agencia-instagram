@@ -1959,14 +1959,20 @@
     "18089075579705853": {
       "t": "2026-12-22T12:57:13+0000",
       "tipo": "IMAGE",
-      "a": 92,
-      "v": 107
+      "a": 97,
+      "v": 110
     },
     "18102590045444964": {
       "t": "2026-12-22T12:56:22+0000",
       "tipo": "IMAGE",
-      "a": 102,
-      "v": 109
+      "a": 106,
+      "v": 113
+    },
+    "18125845999952673": {
+      "t": "2026-12-22T22:56:56+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -2050,11 +2056,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-22T22:01:43.662Z"
+    "el": "2026-12-22T22:57:27.965Z"
   },
   "res30": {
-    "reach": 1905,
-    "views": 21310,
+    "reach": 1907,
+    "views": 21319,
     "profile_views": 73,
     "accounts_engaged": 72
   },
@@ -2067,8 +2073,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 39,
-      "views": 61,
+      "reach": 40,
+      "views": 63,
       "saved": 0,
       "shares": 0
     },
@@ -3906,7 +3912,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-22T22:01:49.801Z",
+  "actualizado": "2026-12-22T22:57:33.315Z",
   "aud": {
     "edad": [
       {

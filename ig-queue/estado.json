@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-22 08:00": "fallida",
     "2026-12-22 09:00": "fallida",
-    "2026-12-22 16:30": "fallida"
+    "2026-12-22 16:30": "fallida",
+    "2026-12-22 19:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -45,18 +46,20 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-22T22:01:49.801Z",
+  "statsEl": "2026-12-22T22:57:33.315Z",
   "stUltima": {
-    "cuando": "2026-12-22T20:38:19.148Z",
-    "franja": "16:30",
-    "ok": 0,
-    "fallos": 1
+    "cuando": "2026-12-22T22:57:26.612Z",
+    "franja": "19:45",
+    "ok": 1,
+    "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-22T22:01:38.041Z",
+    "cuando": "2026-12-22T22:56:29.153Z",
     "cola": 38,
     "enRepo": 38,
-    "pendientes": []
+    "pendientes": [
+      "19:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -303,7 +306,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 1 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 10:30 (mañana) en lugar de 12:30.",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 10:30 (mañana) en lugar de 12:30.",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-22",
@@ -337,13 +340,13 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxajt1qbftd",
+  "stUltimaId": "mwl7awh0ddv",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mwezromh0kg": "2026-12-09T11:02:27.142Z",
     "mwf0qmmpll8": "2026-12-15T12:02:49.450Z",
     "mwfq9hkkpel": "2026-12-15T20:02:42.242Z",
-    "mwl7awh0ddv": "2026-12-07T20:02:43.163Z",
+    "mwl7awh0ddv": "2026-12-22T22:57:26.612Z",
     "mwl7b5s6o4e": "2026-12-07T23:02:26.908Z",
     "mwmsskmj1ie": "2026-12-14T20:02:56.917Z",
     "mvig7p62n3p": "2026-12-08T11:02:29.444Z",
@@ -377,7 +380,9 @@
     "mxtnritusls": "2026-12-20T23:02:33.518Z",
     "mxuaef5pppd": "2026-12-21T12:02:17.108Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mwl7awh0ddv": "2026-12-22"
+  },
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-12-09T21:02:33.776Z",
@@ -513,6 +518,5 @@
     "n": 0,
     "revisado": "2026-12-16T22:01:53.336Z"
   },
-  "stVueltas": 3,
-  "stError": "Create media fail, please try to re-create media (código -1)"
+  "stVueltas": 3
 }
