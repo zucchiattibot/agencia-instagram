@@ -1953,20 +1953,20 @@
     "18136001608765896": {
       "t": "2026-12-21T20:01:58+0000",
       "tipo": "IMAGE",
-      "a": 139,
-      "v": 150
+      "a": 140,
+      "v": 151
     },
     "18089075579705853": {
       "t": "2026-12-22T12:57:13+0000",
       "tipo": "IMAGE",
-      "a": 58,
-      "v": 64
+      "a": 61,
+      "v": 69
     },
     "18102590045444964": {
       "t": "2026-12-22T12:56:22+0000",
       "tipo": "IMAGE",
-      "a": 64,
-      "v": 65
+      "a": 70,
+      "v": 72
     }
   },
   "seguidores": {
@@ -2050,11 +2050,11 @@
     "follows_count": 667,
     "media_count": 723,
     "id": "28888466970748824",
-    "el": "2026-12-22T17:01:42.528Z"
+    "el": "2026-12-22T18:01:38.016Z"
   },
   "res30": {
-    "reach": 1890,
-    "views": 21177,
+    "reach": 1897,
+    "views": 21200,
     "profile_views": 73,
     "accounts_engaged": 72
   },
@@ -2145,7 +2145,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Escuchaste alguna vez ese sonido único girando en la bandeja? 🎶 Para los que llevan el rock en la sangre, tener los discos originales es otra cosa. Pasá a buscar la entrega N°2 por Maipú 175, Agencia Albor. Comentá DISCO si querés que te guardemos el tuyo.\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#davidbowie #vinilos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 38,
+      "reach": 39,
       "views": 56,
       "saved": 0,
       "shares": 0
@@ -2210,8 +2210,8 @@
       "like_count": 2,
       "comments_count": 0,
       "caption": "Un toque de dulce, unos merengues bien crocantes y ya tenés el centro de mesa para el fin de semana 🤤 Te esperamos en Maipú 175, Agencia Albor. ¿Sos de los que prefieren lo dulce o lo salado?\n#cocina\n #carloscasares #recetasfaciles\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 154,
-      "views": 195,
+      "reach": 155,
+      "views": 197,
       "saved": 0,
       "shares": 1
     },
@@ -3906,7 +3906,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-22T17:01:50.390Z",
+  "actualizado": "2026-12-22T18:01:42.624Z",
   "aud": {
     "edad": [
       {
