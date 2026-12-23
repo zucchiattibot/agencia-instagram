@@ -44,7 +44,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-23T15:01:52.426Z",
+  "statsEl": "2026-12-23T16:01:48.278Z",
   "stUltima": {
     "cuando": "2026-12-23T12:02:31.274Z",
     "franja": "09:00",
@@ -52,7 +52,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-23T15:01:39.747Z",
+    "cuando": "2026-12-23T16:01:40.124Z",
     "cola": 39,
     "enRepo": 39,
     "pendientes": []
@@ -305,7 +305,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 1 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-23",
