@@ -1959,20 +1959,20 @@
     "18089075579705853": {
       "t": "2026-12-22T12:57:13+0000",
       "tipo": "IMAGE",
-      "a": 102,
-      "v": 114
+      "a": 107,
+      "v": 121
     },
     "18102590045444964": {
       "t": "2026-12-22T12:56:22+0000",
       "tipo": "IMAGE",
-      "a": 112,
-      "v": 117
+      "a": 116,
+      "v": 129
     },
     "18125845999952673": {
       "t": "2026-12-22T22:56:56+0000",
       "tipo": "VIDEO",
-      "a": 20,
-      "v": 23
+      "a": 29,
+      "v": 39
     }
   },
   "seguidores": {
@@ -2054,17 +2054,30 @@
     "username": "agenciaalbor",
     "followers_count": 1403,
     "follows_count": 667,
-    "media_count": 723,
+    "media_count": 724,
     "id": "28888466970748824",
-    "el": "2026-12-23T00:01:40.317Z"
+    "el": "2026-12-23T01:02:29.599Z"
   },
   "res30": {
-    "reach": 1907,
-    "views": 21353,
+    "reach": 1910,
+    "views": 21378,
     "profile_views": 73,
     "accounts_engaged": 72
   },
   "posts": [
+    {
+      "id": "18102780563394726",
+      "timestamp": "2026-12-23T01:02:22+0000",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DhRZr_AD6QS/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "17946402177394390",
       "timestamp": "2026-12-19T12:02:08+0000",
@@ -3912,7 +3925,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-23T00:01:47.327Z",
+  "actualizado": "2026-12-23T01:02:35.404Z",
   "aud": {
     "edad": [
       {
@@ -3983,14 +3996,14 @@
           "25-34",
           "M"
         ],
-        "v": 81
+        "v": 80
       },
       {
         "d": [
           "35-44",
           "M"
         ],
-        "v": 149
+        "v": 150
       },
       {
         "d": [
@@ -4090,21 +4103,21 @@
       },
       {
         "d": [
+          "Alberti, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Cosquín, Córdoba"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "San Luis, San Luis"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Pilar, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Tijuana, Baja California"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4126,15 +4139,15 @@
       },
       {
         "d": [
-          "Akure, Ondo State"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
+      },
+      {
+        "d": [
+          "Longchamps, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4162,6 +4175,12 @@
       },
       {
         "d": [
+          "Paraná, Entre Rios"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "General Belgrano, Buenos Aires"
         ],
         "v": 2
@@ -4180,21 +4199,15 @@
       },
       {
         "d": [
-          "Quiroga, Buenos Aires"
-        ],
-        "v": 3
-      },
-      {
-        "d": [
-          "Robles, Santiago del Estero"
+          "Murphy, Santa Fe"
         ],
         "v": 1
       },
       {
         "d": [
-          "González Catán, Buenos Aires"
+          "Quiroga, Buenos Aires"
         ],
-        "v": 2
+        "v": 3
       },
       {
         "d": [
@@ -4204,13 +4217,13 @@
       },
       {
         "d": [
-          "Necochea, Buenos Aires"
+          "González Catán, Buenos Aires"
         ],
-        "v": 1
+        "v": 2
       },
       {
         "d": [
-          "Tlajomulco de Zúñiga, Jalisco"
+          "Talca, Maule Region"
         ],
         "v": 1
       },
@@ -4228,31 +4241,7 @@
       },
       {
         "d": [
-          "San Miguel de Tucumán, Tucuman"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Timon, Maranhão"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Daireaux, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Aarhus, Central Denmark Region"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Manuel Ocampo, Buenos Aires"
         ],
         "v": 1
       },
@@ -4282,6 +4271,12 @@
       },
       {
         "d": [
+          "Domselaar, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
         "v": 4
@@ -4291,6 +4286,18 @@
           "Lanús, Buenos Aires"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Quimilí, Santiago del Estero"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Concepción de la Sierra, Misiones"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4321,6 +4328,12 @@
           "Rosario, Santa Fe"
         ],
         "v": 4
+      },
+      {
+        "d": [
+          "Sáenz Peña, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4433,7 +4446,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-22T05:01:36.176Z"
+    "el": "2026-12-23T01:02:33.786Z"
   },
   "dias": {
     "2026-10-11": {

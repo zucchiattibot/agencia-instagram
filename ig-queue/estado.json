@@ -46,7 +46,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-23T00:01:47.327Z",
+  "statsEl": "2026-12-23T01:02:35.404Z",
   "stUltima": {
     "cuando": "2026-12-22T22:57:26.612Z",
     "franja": "19:45",
@@ -54,14 +54,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-23T00:01:39.272Z",
-    "cola": 38,
-    "enRepo": 38,
+    "cuando": "2026-12-23T01:01:38.525Z",
+    "cola": 39,
+    "enRepo": 39,
     "pendientes": []
   },
   "fdig": {
     "franjas": {
-      "2026-12-22 12:00": "omitida"
+      "2026-12-22 12:00": "omitida",
+      "2026-12-22 21:45": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -113,11 +114,12 @@
       "cmxszrrzh-ig",
       "mrcmxtbgydby6x59i-ig",
       "mrcmxsznr4ke6cx9j-ig",
-      "mrcmxuc1boxfh1s8f-ig"
+      "mrcmxuc1boxfh1s8f-ig",
+      "cmxz7ci9o-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-19T12:02:13.475Z",
-      "franja": "09:00",
+      "cuando": "2026-12-23T01:02:28.643Z",
+      "franja": "21:45",
       "ok": 1,
       "fallos": 0
     },
@@ -149,9 +151,12 @@
       "cmxszrrzh-ig": "2026-12-18T17:02:07.003Z",
       "mrcmxtbgydby6x59i-ig": "2026-12-18T22:01:42.615Z",
       "mrcmxsznr4ke6cx9j-ig": "2026-12-19T01:01:51.075Z",
-      "mrcmxuc1boxfh1s8f-ig": "2026-12-19T12:02:13.474Z"
+      "mrcmxuc1boxfh1s8f-ig": "2026-12-19T12:02:13.474Z",
+      "cmxz7ci9o-ig": "2026-12-23T01:02:28.642Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "cmxz7ci9o-ig": "2026-12-22"
+    },
     "carga": {
       "nivel": 1,
       "dia": "2026-12-22",
@@ -185,8 +190,7 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    ]
   },
   "fdfb": {
     "franjas": {
