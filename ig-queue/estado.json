@@ -44,7 +44,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-23T14:01:44.356Z",
+  "statsEl": "2026-12-23T15:01:52.426Z",
   "stUltima": {
     "cuando": "2026-12-23T12:02:31.274Z",
     "franja": "09:00",
@@ -52,7 +52,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-23T14:01:36.589Z",
+    "cuando": "2026-12-23T15:01:39.747Z",
     "cola": 39,
     "enRepo": 39,
     "pendientes": []
@@ -161,7 +161,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:30.",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:30.",
     "ultimaProv": "Silmar",
     "prueba": {
       "dia": "2026-12-23",
@@ -189,7 +189,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-23 12:00": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -248,11 +250,12 @@
       "mrcmxp2lgf6iq3113-fb",
       "mrcmxjeygamo3gjlw-fb",
       "mrcmwezr7g7je100z-fb",
-      "cmxz7ci9o-fb"
+      "cmxz7ci9o-fb",
+      "mrcmy07dwfgt0gjd2-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-22T22:01:42.766Z",
-      "franja": "17:15",
+      "cuando": "2026-12-23T15:01:44.533Z",
+      "franja": "12:00",
       "ok": 1,
       "fallos": 0
     },
@@ -289,9 +292,12 @@
       "mrcmxp2lgf6iq3113-fb": "2026-12-20T21:02:33.629Z",
       "mrcmxjeygamo3gjlw-fb": "2026-12-21T20:02:32.976Z",
       "mrcmwezr7g7je100z-fb": "2026-12-22T00:02:40.384Z",
-      "cmxz7ci9o-fb": "2026-12-22T22:01:42.765Z"
+      "cmxz7ci9o-fb": "2026-12-22T22:01:42.765Z",
+      "mrcmy07dwfgt0gjd2-fb": "2026-12-23T15:01:44.532Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmy07dwfgt0gjd2-fb": "2026-12-23"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-23",
@@ -299,7 +305,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 1 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-23",
@@ -330,8 +336,7 @@
       "2026-12-13",
       "2026-12-17",
       "2026-12-21"
-    ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "mvig7p62n3p",
