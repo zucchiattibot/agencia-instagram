@@ -1971,20 +1971,20 @@
     "18125845999952673": {
       "t": "2026-12-22T22:56:56+0000",
       "tipo": "VIDEO",
-      "a": 84,
-      "v": 90
+      "a": 88,
+      "v": 96
     },
     "18164983810504749": {
       "t": "2026-12-23T11:02:10+0000",
       "tipo": "VIDEO",
-      "a": 7,
-      "v": 12
+      "a": 19,
+      "v": 23
     },
     "18120499544138613": {
       "t": "2026-12-23T12:02:00+0000",
       "tipo": "VIDEO",
-      "a": 0,
-      "v": 0
+      "a": 7,
+      "v": 13
     }
   },
   "seguidores": {
@@ -2069,12 +2069,12 @@
     "follows_count": 667,
     "media_count": 724,
     "id": "28888466970748824",
-    "el": "2026-12-23T12:02:32.905Z"
+    "el": "2026-12-23T13:01:37.569Z"
   },
   "res30": {
     "reach": 1923,
-    "views": 20990,
-    "profile_views": 67,
+    "views": 21028,
+    "profile_views": 69,
     "accounts_engaged": 72
   },
   "posts": [
@@ -2086,8 +2086,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 16,
-      "views": 31,
+      "reach": 18,
+      "views": 35,
       "saved": 0,
       "shares": 0
     },
@@ -3938,7 +3938,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-23T12:02:38.959Z",
+  "actualizado": "2026-12-23T13:01:44.899Z",
   "aud": {
     "edad": [
       {
