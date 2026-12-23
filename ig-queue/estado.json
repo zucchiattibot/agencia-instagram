@@ -1,7 +1,9 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {},
+  "stFranjas": {
+    "2026-12-23 07:30": "ok"
+  },
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -41,18 +43,20 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-23T10:01:47.331Z",
+  "statsEl": "2026-12-23T11:03:02.460Z",
   "stUltima": {
-    "cuando": "2026-12-22T22:57:26.612Z",
-    "franja": "19:45",
+    "cuando": "2026-12-23T11:02:54.702Z",
+    "franja": "07:30",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-23T10:01:36.412Z",
+    "cuando": "2026-12-23T11:01:40.624Z",
     "cola": 39,
     "enRepo": 39,
-    "pendientes": []
+    "pendientes": [
+      "07:30"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -180,7 +184,8 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
     "franjas": {},
@@ -328,14 +333,14 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwl7awh0ddv",
+  "stUltimaId": "mwl7b5s6o4e",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mwezromh0kg": "2026-12-09T11:02:27.142Z",
     "mwf0qmmpll8": "2026-12-15T12:02:49.450Z",
     "mwfq9hkkpel": "2026-12-15T20:02:42.242Z",
     "mwl7awh0ddv": "2026-12-22T22:57:26.612Z",
-    "mwl7b5s6o4e": "2026-12-07T23:02:26.908Z",
+    "mwl7b5s6o4e": "2026-12-23T11:02:54.702Z",
     "mwmsskmj1ie": "2026-12-14T20:02:56.917Z",
     "mvig7p62n3p": "2026-12-08T11:02:29.444Z",
     "mx0hs9bkzh0": "2026-12-08T20:02:51.923Z",
@@ -368,7 +373,9 @@
     "mxtnritusls": "2026-12-20T23:02:33.518Z",
     "mxuaef5pppd": "2026-12-21T12:02:17.108Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mwl7b5s6o4e": "2026-12-23"
+  },
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-12-09T21:02:33.776Z",
