@@ -1,12 +1,7 @@
 {
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {
-    "2026-12-22 08:00": "fallida",
-    "2026-12-22 09:00": "fallida",
-    "2026-12-22 16:30": "fallida",
-    "2026-12-22 19:45": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -46,7 +41,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-23T02:01:42.313Z",
+  "statsEl": "2026-12-23T03:01:54.456Z",
   "stUltima": {
     "cuando": "2026-12-22T22:57:26.612Z",
     "franja": "19:45",
@@ -54,16 +49,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-23T02:01:36.585Z",
+    "cuando": "2026-12-23T03:01:46.126Z",
     "cola": 39,
     "enRepo": 39,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-22 12:00": "omitida",
-      "2026-12-22 21:45": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -154,28 +146,26 @@
       "mrcmxuc1boxfh1s8f-ig": "2026-12-19T12:02:13.474Z",
       "cmxz7ci9o-ig": "2026-12-23T01:02:28.642Z"
     },
-    "usadosDia": {
-      "cmxz7ci9o-ig": "2026-12-22"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-22",
+      "dia": "2026-12-23",
       "extras": [
-        "12:00"
+        "22:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:30.",
     "ultimaProv": "Silmar",
     "prueba": {
-      "dia": "2026-12-22",
-      "h": "",
-      "de": "",
-      "tramo": ""
+      "dia": "2026-12-23",
+      "h": "08:00",
+      "de": "12:30",
+      "tramo": "primera mañana"
     },
     "pruebaRec": [],
-    "pruebaUlt": "2026-12-21",
+    "pruebaUlt": "2026-12-23",
     "repruebaUlt": "2026-12-09",
     "menos": {
       "dia": "2026-11-28",
@@ -193,10 +183,7 @@
     ]
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-22 10:30": "omitida",
-      "2026-12-22 17:15": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -298,23 +285,21 @@
       "mrcmwezr7g7je100z-fb": "2026-12-22T00:02:40.384Z",
       "cmxz7ci9o-fb": "2026-12-22T22:01:42.765Z"
     },
-    "usadosDia": {
-      "cmxz7ci9o-fb": "2026-12-22"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-22",
+      "dia": "2026-12-23",
       "extras": [],
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 10:30 (mañana) en lugar de 12:30.",
+    "infoCarga": "1 salida hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-22",
-      "h": "10:30",
-      "de": "12:30",
-      "tramo": "mañana"
+      "dia": "2026-12-23",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [
       {
@@ -383,9 +368,7 @@
     "mxtnritusls": "2026-12-20T23:02:33.518Z",
     "mxuaef5pppd": "2026-12-21T12:02:17.108Z"
   },
-  "stUsadosDia": {
-    "mwl7awh0ddv": "2026-12-22"
-  },
+  "stUsadosDia": {},
   "autoBase": {
     "feed-ig/config.json": {
       "t": "2026-12-09T21:02:33.776Z",
@@ -479,7 +462,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-09T21:02:33.776Z",
   "stPrueba": {
-    "dia": "2026-12-22",
+    "dia": "2026-12-23",
     "h": "",
     "de": "",
     "tramo": ""
