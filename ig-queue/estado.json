@@ -44,7 +44,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-23T13:01:44.899Z",
+  "statsEl": "2026-12-23T14:01:44.356Z",
   "stUltima": {
     "cuando": "2026-12-23T12:02:31.274Z",
     "franja": "09:00",
@@ -52,13 +52,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-23T13:01:36.077Z",
+    "cuando": "2026-12-23T14:01:36.589Z",
     "cola": 39,
     "enRepo": 39,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-23 08:00": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
