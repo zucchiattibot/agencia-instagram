@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-23 07:30": "ok",
     "2026-12-23 09:00": "ok",
-    "2026-12-23 17:45": "ok"
+    "2026-12-23 17:45": "ok",
+    "2026-12-23 19:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -45,18 +46,20 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-23T22:01:47.592Z",
+  "statsEl": "2026-12-23T23:02:25.887Z",
   "stUltima": {
-    "cuando": "2026-12-23T21:03:20.534Z",
-    "franja": "17:45",
+    "cuando": "2026-12-23T23:02:20.884Z",
+    "franja": "19:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-23T22:01:41.814Z",
+    "cuando": "2026-12-23T23:01:42.131Z",
     "cola": 39,
     "enRepo": 39,
-    "pendientes": []
+    "pendientes": [
+      "19:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -340,7 +343,7 @@
     ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mvzk7tbtj4y",
+  "stUltimaId": "mx0hs9bkzh0",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwezromh0kg": "2026-12-09T11:02:27.142Z",
@@ -350,7 +353,7 @@
     "mwl7b5s6o4e": "2026-12-23T11:02:54.702Z",
     "mwmsskmj1ie": "2026-12-14T20:02:56.917Z",
     "mvig7p62n3p": "2026-12-23T12:02:31.274Z",
-    "mx0hs9bkzh0": "2026-12-08T20:02:51.923Z",
+    "mx0hs9bkzh0": "2026-12-23T23:02:20.884Z",
     "mx0k3s7ppe6": "2026-12-15T11:03:05.751Z",
     "mx9ng31s3as": "2026-12-21T13:01:59.281Z",
     "mxajt1qbftd": "2026-12-21T20:02:07.677Z",
@@ -383,87 +386,17 @@
   "stUsadosDia": {
     "mwl7b5s6o4e": "2026-12-23",
     "mvig7p62n3p": "2026-12-23",
-    "mvzk7tbtj4y": "2026-12-23"
+    "mvzk7tbtj4y": "2026-12-23",
+    "mx0hs9bkzh0": "2026-12-23"
   },
-  "autoBase": {
-    "feed-ig/config.json": {
-      "t": "2026-12-09T21:02:33.776Z",
-      "med": 37.5,
-      "franjas": [
-        {
-          "h": "13:00",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            3
-          ]
-        },
-        {
-          "h": "13:00",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            4,
-            5
-          ]
-        },
-        {
-          "h": "19:00",
-          "n": 1,
-          "f": "feed",
-          "d": [
-            2,
-            4
-          ]
-        },
-        {
-          "h": "11:00",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            6
-          ]
-        },
-        {
-          "h": "18:00",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            1,
-            5
-          ]
-        },
-        {
-          "h": "21:30",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            1,
-            5
-          ]
-        },
-        {
-          "h": "21:30",
-          "n": 1,
-          "f": "reel",
-          "d": [
-            2,
-            4,
-            6
-          ]
-        }
-      ],
-      "reelBaja": false,
-      "src": "motor"
-    }
-  },
+  "autoBase": {},
   "autoPausa": {},
-  "autoOptimizacionUltimoChequeo": "2026-12-16T22:01:53.336Z",
+  "autoOptimizacionUltimoChequeo": "2026-12-23T23:02:25.889Z",
   "autoOptimizacionUltimoResultado": [
     {
       "red": "Instagram Feed/Reels",
-      "estado": "en-observacion",
-      "detalle": "Último ajuste hace 7 días: espero 14 para medir el efecto."
+      "estado": "sin-cambio",
+      "detalle": "La muestra no justifica un cambio seguro en horarios, formato o cantidad."
     },
     {
       "red": "Facebook Feed/Reels",
@@ -518,7 +451,7 @@
   "fbFuente": {
     "fuente": "motor",
     "n": 0,
-    "revisado": "2026-12-16T22:01:53.336Z"
+    "revisado": "2026-12-23T23:02:25.889Z"
   },
   "stVueltas": 3
 }

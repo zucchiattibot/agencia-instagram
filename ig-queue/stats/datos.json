@@ -1977,20 +1977,26 @@
     "18164983810504749": {
       "t": "2026-12-23T11:02:10+0000",
       "tipo": "VIDEO",
-      "a": 80,
-      "v": 89
+      "a": 84,
+      "v": 93
     },
     "18120499544138613": {
       "t": "2026-12-23T12:02:00+0000",
       "tipo": "VIDEO",
-      "a": 74,
-      "v": 80
+      "a": 76,
+      "v": 82
     },
     "18001713387052658": {
       "t": "2026-12-23T21:02:44+0000",
       "tipo": "VIDEO",
-      "a": 8,
-      "v": 14
+      "a": 23,
+      "v": 29
+    },
+    "18021767492970909": {
+      "t": "2026-12-23T23:02:08+0000",
+      "tipo": "VIDEO",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -2067,20 +2073,20 @@
     "2026-12-20": 1403,
     "2026-12-21": 1403,
     "2026-12-22": 1403,
-    "2026-12-23": 1403
+    "2026-12-23": 1402
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1403,
+    "followers_count": 1402,
     "follows_count": 667,
     "media_count": 724,
     "id": "28888466970748824",
-    "el": "2026-12-23T22:01:42.907Z"
+    "el": "2026-12-23T23:02:21.984Z"
   },
   "res30": {
     "reach": 1923,
-    "views": 21226,
-    "profile_views": 69,
+    "views": 21254,
+    "profile_views": 70,
     "accounts_engaged": 72
   },
   "posts": [
@@ -2209,8 +2215,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Para tener siempre a mano la campaña de una levantada épica que quedó en la historia del Millo 🏆\nPasá a buscarlo por Maipú 175, Agencia Albor.\n\n#elmasgrande #revistaole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 32,
-      "views": 46,
+      "reach": 33,
+      "views": 47,
       "saved": 0,
       "shares": 0
     },
@@ -3944,7 +3950,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-23T22:01:47.592Z",
+  "actualizado": "2026-12-23T23:02:25.887Z",
   "aud": {
     "edad": [
       {
