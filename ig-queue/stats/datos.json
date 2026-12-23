@@ -1965,17 +1965,23 @@
     "18102590045444964": {
       "t": "2026-12-22T12:56:22+0000",
       "tipo": "IMAGE",
-      "a": 156,
-      "v": 170
+      "a": 157,
+      "v": 171
     },
     "18125845999952673": {
       "t": "2026-12-22T22:56:56+0000",
       "tipo": "VIDEO",
-      "a": 79,
-      "v": 85
+      "a": 84,
+      "v": 90
     },
     "18164983810504749": {
       "t": "2026-12-23T11:02:10+0000",
+      "tipo": "VIDEO",
+      "a": 7,
+      "v": 12
+    },
+    "18120499544138613": {
+      "t": "2026-12-23T12:02:00+0000",
       "tipo": "VIDEO",
       "a": 0,
       "v": 0
@@ -2063,11 +2069,11 @@
     "follows_count": 667,
     "media_count": 724,
     "id": "28888466970748824",
-    "el": "2026-12-23T11:02:56.488Z"
+    "el": "2026-12-23T12:02:32.905Z"
   },
   "res30": {
     "reach": 1923,
-    "views": 20974,
+    "views": 20990,
     "profile_views": 67,
     "accounts_engaged": 72
   },
@@ -2080,8 +2086,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 15,
-      "views": 30,
+      "reach": 16,
+      "views": 31,
       "saved": 0,
       "shares": 0
     },
@@ -2106,8 +2112,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 61,
-      "views": 91,
+      "reach": 62,
+      "views": 92,
       "saved": 0,
       "shares": 0
     },
@@ -2197,8 +2203,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Para tener siempre a mano la campaña de una levantada épica que quedó en la historia del Millo 🏆\nPasá a buscarlo por Maipú 175, Agencia Albor.\n\n#elmasgrande #revistaole #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 31,
-      "views": 45,
+      "reach": 32,
+      "views": 46,
       "saved": 0,
       "shares": 0
     },
@@ -3932,7 +3938,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-23T11:03:02.460Z",
+  "actualizado": "2026-12-23T12:02:38.959Z",
   "aud": {
     "edad": [
       {

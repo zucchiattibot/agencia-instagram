@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-23 07:30": "ok"
+    "2026-12-23 07:30": "ok",
+    "2026-12-23 09:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -43,19 +44,19 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-23T11:03:02.460Z",
+  "statsEl": "2026-12-23T12:02:38.959Z",
   "stUltima": {
-    "cuando": "2026-12-23T11:02:54.702Z",
-    "franja": "07:30",
+    "cuando": "2026-12-23T12:02:31.274Z",
+    "franja": "09:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-23T11:01:40.624Z",
+    "cuando": "2026-12-23T12:01:33.523Z",
     "cola": 39,
     "enRepo": 39,
     "pendientes": [
-      "07:30"
+      "09:00"
     ]
   },
   "fdig": {
@@ -333,7 +334,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwl7b5s6o4e",
+  "stUltimaId": "mvig7p62n3p",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-08T12:02:32.820Z",
     "mwezromh0kg": "2026-12-09T11:02:27.142Z",
@@ -342,7 +343,7 @@
     "mwl7awh0ddv": "2026-12-22T22:57:26.612Z",
     "mwl7b5s6o4e": "2026-12-23T11:02:54.702Z",
     "mwmsskmj1ie": "2026-12-14T20:02:56.917Z",
-    "mvig7p62n3p": "2026-12-08T11:02:29.444Z",
+    "mvig7p62n3p": "2026-12-23T12:02:31.274Z",
     "mx0hs9bkzh0": "2026-12-08T20:02:51.923Z",
     "mx0k3s7ppe6": "2026-12-15T11:03:05.751Z",
     "mx9ng31s3as": "2026-12-21T13:01:59.281Z",
@@ -374,7 +375,8 @@
     "mxuaef5pppd": "2026-12-21T12:02:17.108Z"
   },
   "stUsadosDia": {
-    "mwl7b5s6o4e": "2026-12-23"
+    "mwl7b5s6o4e": "2026-12-23",
+    "mvig7p62n3p": "2026-12-23"
   },
   "autoBase": {
     "feed-ig/config.json": {
