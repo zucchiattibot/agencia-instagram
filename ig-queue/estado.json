@@ -41,7 +41,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-24T04:01:48.283Z",
+  "statsEl": "2026-12-24T05:01:48.000Z",
   "stUltima": {
     "cuando": "2026-12-23T23:02:20.884Z",
     "franja": "19:45",
@@ -49,7 +49,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-24T04:01:40.392Z",
+    "cuando": "2026-12-24T05:01:38.201Z",
     "cola": 40,
     "enRepo": 40,
     "pendientes": []
