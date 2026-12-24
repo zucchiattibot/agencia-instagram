@@ -41,7 +41,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-24T10:01:49.168Z",
+  "statsEl": "2026-12-24T11:01:54.405Z",
   "stUltima": {
     "cuando": "2026-12-23T23:02:20.884Z",
     "franja": "19:45",
@@ -49,7 +49,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-24T10:01:39.638Z",
+    "cuando": "2026-12-24T11:01:48.386Z",
     "cola": 40,
     "enRepo": 40,
     "pendientes": []
@@ -322,7 +322,8 @@
       "2026-12-13",
       "2026-12-17",
       "2026-12-21"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "mx0hs9bkzh0",
