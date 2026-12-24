@@ -46,7 +46,7 @@
     "mxtnritusls",
     "mxuaef5pppd"
   ],
-  "statsEl": "2026-12-24T01:01:56.231Z",
+  "statsEl": "2026-12-24T01:58:07.309Z",
   "stUltima": {
     "cuando": "2026-12-23T23:02:20.884Z",
     "franja": "19:45",
@@ -54,7 +54,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-24T01:01:36.405Z",
+    "cuando": "2026-12-24T01:57:59.266Z",
     "cola": 40,
     "enRepo": 40,
     "pendientes": []
@@ -125,7 +125,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwl20941lmiwo4-ig": "2026-11-24T01:01:50.169Z",
       "mrcmwvad6ymlh8u5z-ig": "2026-11-25T11:01:47.216Z",
       "cmwxr95t2-ig": "2026-11-26T22:01:59.129Z",
       "mrcmx0k3f5ft10bf2-ig": "2026-11-30T00:02:00.247Z",
@@ -168,7 +167,7 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:30.",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:30.",
     "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-23",
