@@ -1989,14 +1989,20 @@
     "18001713387052658": {
       "t": "2026-12-23T21:02:44+0000",
       "tipo": "VIDEO",
-      "a": 88,
-      "v": 99
+      "a": 92,
+      "v": 105
     },
     "18021767492970909": {
       "t": "2026-12-23T23:02:08+0000",
       "tipo": "VIDEO",
-      "a": 75,
-      "v": 80
+      "a": 80,
+      "v": 85
+    },
+    "18364558573174811": {
+      "t": "2026-12-24T20:58:12+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -2082,11 +2088,11 @@
     "follows_count": 668,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-24T20:01:39.322Z"
+    "el": "2026-12-24T20:58:59.360Z"
   },
   "res30": {
     "reach": 1923,
-    "views": 20902,
+    "views": 20917,
     "profile_views": 70,
     "accounts_engaged": 71
   },
@@ -2100,7 +2106,7 @@
       "comments_count": 0,
       "caption": "Si todavía te acordás de cuando gritabas «¡Yo tengo el poder!» frente a la tele, esta colección te va a volar la peluca. ⚡\nYa podés pasar por Maipú 175, Agencia Albor, para conseguir la primera entrega de Masters of the Universe con He-Man y su fascículo a solo $34.990. 🗡️\n¿A qué villano de Eternia estabas esperando coleccionar primero?\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 5,
-      "views": 6,
+      "views": 8,
       "saved": 0,
       "shares": 0
     },
@@ -2152,7 +2158,7 @@
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 67,
-      "views": 97,
+      "views": 98,
       "saved": 0,
       "shares": 0
     },
@@ -3977,7 +3983,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-24T20:01:44.932Z",
+  "actualizado": "2026-12-24T20:59:03.293Z",
   "aud": {
     "edad": [
       {
