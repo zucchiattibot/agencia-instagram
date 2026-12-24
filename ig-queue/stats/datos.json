@@ -1977,26 +1977,26 @@
     "18164983810504749": {
       "t": "2026-12-23T11:02:10+0000",
       "tipo": "VIDEO",
-      "a": 86,
-      "v": 97
+      "a": 89,
+      "v": 101
     },
     "18120499544138613": {
       "t": "2026-12-23T12:02:00+0000",
       "tipo": "VIDEO",
-      "a": 79,
-      "v": 87
+      "a": 83,
+      "v": 90
     },
     "18001713387052658": {
       "t": "2026-12-23T21:02:44+0000",
       "tipo": "VIDEO",
-      "a": 36,
-      "v": 42
+      "a": 42,
+      "v": 47
     },
     "18021767492970909": {
       "t": "2026-12-23T23:02:08+0000",
       "tipo": "VIDEO",
-      "a": 17,
-      "v": 21
+      "a": 25,
+      "v": 28
     }
   },
   "seguidores": {
@@ -2079,17 +2079,30 @@
     "username": "agenciaalbor",
     "followers_count": 1402,
     "follows_count": 667,
-    "media_count": 724,
+    "media_count": 725,
     "id": "28888466970748824",
-    "el": "2026-12-24T00:01:46.840Z"
+    "el": "2026-12-24T01:01:48.817Z"
   },
   "res30": {
     "reach": 1923,
-    "views": 21298,
+    "views": 21322,
     "profile_views": 72,
     "accounts_engaged": 72
   },
   "posts": [
+    {
+      "id": "18118519868129736",
+      "timestamp": "2026-12-24T01:01:44+0000",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DhT-aVwgIdr/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18102780563394726",
       "timestamp": "2026-12-23T01:02:22+0000",
@@ -2098,7 +2111,7 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 20,
+      "reach": 21,
       "views": 45,
       "saved": 0,
       "shares": 0
@@ -3950,7 +3963,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-24T00:01:56.921Z",
+  "actualizado": "2026-12-24T01:01:56.231Z",
   "aud": {
     "edad": [
       {
