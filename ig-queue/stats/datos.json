@@ -1990,13 +1990,13 @@
       "t": "2026-12-23T21:02:44+0000",
       "tipo": "VIDEO",
       "a": 83,
-      "v": 93
+      "v": 95
     },
     "18021767492970909": {
       "t": "2026-12-23T23:02:08+0000",
       "tipo": "VIDEO",
-      "a": 70,
-      "v": 74
+      "a": 71,
+      "v": 77
     }
   },
   "seguidores": {
@@ -2082,11 +2082,11 @@
     "follows_count": 668,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-24T17:02:21.589Z"
+    "el": "2026-12-24T18:01:53.549Z"
   },
   "res30": {
     "reach": 1923,
-    "views": 20879,
+    "views": 20881,
     "profile_views": 70,
     "accounts_engaged": 71
   },
@@ -2099,8 +2099,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Si todavía te acordás de cuando gritabas «¡Yo tengo el poder!» frente a la tele, esta colección te va a volar la peluca. ⚡\nYa podés pasar por Maipú 175, Agencia Albor, para conseguir la primera entrega de Masters of the Universe con He-Man y su fascículo a solo $34.990. 🗡️\n¿A qué villano de Eternia estabas esperando coleccionar primero?\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 1,
+      "views": 2,
       "saved": 0,
       "shares": 0
     },
@@ -3977,7 +3977,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-24T17:02:27.460Z",
+  "actualizado": "2026-12-24T18:01:59.018Z",
   "aud": {
     "edad": [
       {
@@ -4131,9 +4131,21 @@
     "ciudades": [
       {
         "d": [
+          "Santiago de Cali, Valle del Cauca"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Merlo, Buenos Aires"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Suipacha, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4155,18 +4167,6 @@
       },
       {
         "d": [
-          "Alberti, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Cosquín, Córdoba"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "San Luis, San Luis"
         ],
         "v": 2
@@ -4181,7 +4181,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 56
+        "v": 53
       },
       {
         "d": [
@@ -4197,7 +4197,7 @@
       },
       {
         "d": [
-          "Longchamps, Buenos Aires"
+          "San Isidro, Catamarca"
         ],
         "v": 1
       },
@@ -4205,7 +4205,13 @@
         "d": [
           "Luján, Buenos Aires"
         ],
-        "v": 4
+        "v": 3
+      },
+      {
+        "d": [
+          "La Carlota, Córdoba"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4217,17 +4223,23 @@
         "d": [
           "Mar del Plata, Buenos Aires"
         ],
-        "v": 7
+        "v": 5
       },
       {
         "d": [
           "Buenos Aires, Ciudad Autónoma de Buenos Aires"
         ],
-        "v": 28
+        "v": 29
       },
       {
         "d": [
-          "Paraná, Entre Rios"
+          "Babahoyo, Los Ríos Province"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Azul, Buenos Aires"
         ],
         "v": 1
       },
@@ -4247,11 +4259,17 @@
         "d": [
           "Moctezuma, Buenos Aires"
         ],
-        "v": 18
+        "v": 19
       },
       {
         "d": [
-          "Murphy, Santa Fe"
+          "Pergamino, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Llavallol, Buenos Aires"
         ],
         "v": 1
       },
@@ -4259,7 +4277,7 @@
         "d": [
           "Quiroga, Buenos Aires"
         ],
-        "v": 3
+        "v": 4
       },
       {
         "d": [
@@ -4275,7 +4293,7 @@
       },
       {
         "d": [
-          "Talca, Maule Region"
+          "Madrid, Comunidad de Madrid"
         ],
         "v": 1
       },
@@ -4287,13 +4305,13 @@
       },
       {
         "d": [
-          "Alta Floresta, Mato Grosso"
+          "Miramar, Buenos Aires"
         ],
         "v": 1
       },
       {
         "d": [
-          "Daireaux, Buenos Aires"
+          "Santo Amaro da Imperatriz, Santa Catarina"
         ],
         "v": 1
       },
@@ -4307,7 +4325,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1048
+        "v": 1052
       },
       {
         "d": [
@@ -4319,19 +4337,13 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 16
-      },
-      {
-        "d": [
-          "Domselaar, Buenos Aires"
-        ],
-        "v": 1
+        "v": 15
       },
       {
         "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
-        "v": 4
+        "v": 5
       },
       {
         "d": [
@@ -4341,15 +4353,9 @@
       },
       {
         "d": [
-          "Quimilí, Santiago del Estero"
+          "Bellocq, Buenos Aires"
         ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Concepción de la Sierra, Misiones"
-        ],
-        "v": 1
+        "v": 2
       },
       {
         "d": [
@@ -4365,13 +4371,13 @@
       },
       {
         "d": [
-          "Bragado, Buenos Aires"
+          "Chos Malal, Neuquén"
         ],
         "v": 2
       },
       {
         "d": [
-          "Chos Malal, Neuquén"
+          "Bragado, Buenos Aires"
         ],
         "v": 2
       },
@@ -4380,12 +4386,6 @@
           "Rosario, Santa Fe"
         ],
         "v": 4
-      },
-      {
-        "d": [
-          "Sáenz Peña, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4447,7 +4447,7 @@
         "d": [
           "ES"
         ],
-        "v": 3
+        "v": 4
       },
       {
         "d": [
@@ -4471,7 +4471,7 @@
         "d": [
           "AR"
         ],
-        "v": 1343
+        "v": 1342
       },
       {
         "d": [
@@ -4498,7 +4498,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-23T21:03:27.451Z"
+    "el": "2026-12-24T18:01:57.499Z"
   },
   "dias": {
     "2026-10-11": {
