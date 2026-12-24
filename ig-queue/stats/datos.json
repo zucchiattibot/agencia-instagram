@@ -1977,26 +1977,26 @@
     "18164983810504749": {
       "t": "2026-12-23T11:02:10+0000",
       "tipo": "VIDEO",
-      "a": 93,
-      "v": 103
+      "a": 98,
+      "v": 108
     },
     "18120499544138613": {
       "t": "2026-12-23T12:02:00+0000",
       "tipo": "VIDEO",
-      "a": 84,
-      "v": 90
+      "a": 86,
+      "v": 93
     },
     "18001713387052658": {
       "t": "2026-12-23T21:02:44+0000",
       "tipo": "VIDEO",
-      "a": 45,
-      "v": 51
+      "a": 48,
+      "v": 55
     },
     "18021767492970909": {
       "t": "2026-12-23T23:02:08+0000",
       "tipo": "VIDEO",
-      "a": 29,
-      "v": 32
+      "a": 32,
+      "v": 36
     }
   },
   "seguidores": {
@@ -2073,7 +2073,8 @@
     "2026-12-20": 1403,
     "2026-12-21": 1403,
     "2026-12-22": 1403,
-    "2026-12-23": 1402
+    "2026-12-23": 1402,
+    "2026-12-24": 1402
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -2081,11 +2082,11 @@
     "follows_count": 667,
     "media_count": 725,
     "id": "28888466970748824",
-    "el": "2026-12-24T01:58:00.941Z"
+    "el": "2026-12-24T03:01:42.310Z"
   },
   "res30": {
     "reach": 1923,
-    "views": 21353,
+    "views": 21379,
     "profile_views": 72,
     "accounts_engaged": 72
   },
@@ -2098,8 +2099,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 8,
-      "views": 18,
+      "reach": 17,
+      "views": 30,
       "saved": 0,
       "shares": 0
     },
@@ -2111,8 +2112,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 22,
-      "views": 48,
+      "reach": 23,
+      "views": 49,
       "saved": 0,
       "shares": 0
     },
@@ -2190,7 +2191,7 @@
       "comments_count": 0,
       "caption": "¿Pensando en un presente especial para ese fanático de la buena música que cumple años? 🎁 Escuchar los grandes temas en este formato es un viaje directo a otra época. Pasá a buscarlo por Maipú 175, Agencia Albor, Maipú 175, Agencia Albor y sorprendelo.\n#davidbowie #regalosoriginales #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 32,
-      "views": 22,
+      "views": 23,
       "saved": 0,
       "shares": 0
     },
@@ -3963,7 +3964,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-24T01:58:07.309Z",
+  "actualizado": "2026-12-24T03:01:50.853Z",
   "aud": {
     "edad": [
       {
@@ -4894,6 +4895,10 @@
     "2026-12-22": {
       "a": 229,
       "v": 546
+    },
+    "2026-12-23": {
+      "a": 137,
+      "v": 419
     }
   }
 }
