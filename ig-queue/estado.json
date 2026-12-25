@@ -3,7 +3,8 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-25 07:15": "ok",
-    "2026-12-25 09:00": "ok"
+    "2026-12-25 09:00": "ok",
+    "2026-12-25 16:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -47,22 +48,25 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-25T18:09:37.454Z",
+  "statsEl": "2026-12-25T20:02:02.082Z",
   "stUltima": {
-    "cuando": "2026-12-25T12:02:39.077Z",
-    "franja": "09:00",
+    "cuando": "2026-12-25T20:01:54.666Z",
+    "franja": "16:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-25T19:01:39.470Z",
+    "cuando": "2026-12-25T20:01:40.653Z",
     "cola": 41,
     "enRepo": 41,
-    "pendientes": []
+    "pendientes": [
+      "16:45"
+    ]
   },
   "fdig": {
     "franjas": {
-      "2026-12-25 08:00": "omitida"
+      "2026-12-25 08:00": "omitida",
+      "2026-12-25 13:15": "omitida"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -336,7 +340,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwezromh0kg",
+  "stUltimaId": "mxi4yjlcqsi",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwezromh0kg": "2026-12-25T12:02:39.077Z",
@@ -350,7 +354,7 @@
     "mx0k3s7ppe6": "2026-12-15T11:03:05.751Z",
     "mx9ng31s3as": "2026-12-21T13:01:59.281Z",
     "mxajt1qbftd": "2026-12-21T20:02:07.677Z",
-    "mxi4yjlcqsi": "2026-12-11T23:01:57.544Z",
+    "mxi4yjlcqsi": "2026-12-25T20:01:54.666Z",
     "mxitz0gdje4": "2026-12-12T12:01:50.451Z",
     "mxi4yv4swz4": "2026-12-12T21:01:44.294Z",
     "mxi4yo3vwyo": "2026-12-13T11:01:42.593Z",
@@ -381,7 +385,8 @@
   },
   "stUsadosDia": {
     "my0sr5j2xq8": "2026-12-25",
-    "mwezromh0kg": "2026-12-25"
+    "mwezromh0kg": "2026-12-25",
+    "mxi4yjlcqsi": "2026-12-25"
   },
   "autoBase": {},
   "autoPausa": {},
