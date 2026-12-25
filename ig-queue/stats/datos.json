@@ -2007,26 +2007,26 @@
     "18137554093789165": {
       "t": "2026-12-25T00:02:11+0000",
       "tipo": "VIDEO",
-      "a": 134,
-      "v": 147
+      "a": 140,
+      "v": 155
     },
     "18387375346241745": {
       "t": "2026-12-25T11:01:40+0000",
       "tipo": "IMAGE",
-      "a": 112,
-      "v": 117
+      "a": 116,
+      "v": 128
     },
     "18111226934200505": {
       "t": "2026-12-25T12:02:01+0000",
       "tipo": "VIDEO",
-      "a": 107,
-      "v": 114
+      "a": 111,
+      "v": 122
     },
     "17913986289600322": {
       "t": "2026-12-25T20:01:45+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 19,
+      "v": 30
     }
   },
   "seguidores": {
@@ -2113,11 +2113,11 @@
     "follows_count": 668,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-25T20:01:56.748Z"
+    "el": "2026-12-25T21:01:42.158Z"
   },
   "res30": {
     "reach": 1928,
-    "views": 20928,
+    "views": 20983,
     "profile_views": 66,
     "accounts_engaged": 70
   },
@@ -2156,8 +2156,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 28,
-      "views": 62,
+      "reach": 29,
+      "views": 64,
       "saved": 0,
       "shares": 0
     },
@@ -2169,8 +2169,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 44,
-      "views": 67,
+      "reach": 45,
+      "views": 68,
       "saved": 0,
       "shares": 0
     },
@@ -4008,7 +4008,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-25T20:02:02.082Z",
+  "actualizado": "2026-12-25T21:01:47.523Z",
   "aud": {
     "edad": [
       {
