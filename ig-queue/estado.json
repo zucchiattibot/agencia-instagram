@@ -56,12 +56,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-25T20:01:40.653Z",
+    "cuando": "2026-12-25T20:33:37.557Z",
     "cola": 41,
     "enRepo": 41,
-    "pendientes": [
-      "16:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
