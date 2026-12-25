@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-01T01:01:37.140Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-24 17:15": "ok"
+    "2026-12-24 17:15": "ok",
+    "2026-12-24 20:30": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -42,20 +43,23 @@
     "mxv7q2xm3h0",
     "mxtnritusls",
     "mxuaef5pppd",
-    "mxzdqulm35d"
+    "mxzdqulm35d",
+    "mxz6xz8oao0"
   ],
-  "statsEl": "2026-12-24T23:01:42.538Z",
+  "statsEl": "2026-12-25T00:02:43.122Z",
   "stUltima": {
-    "cuando": "2026-12-24T20:58:19.361Z",
-    "franja": "17:15",
+    "cuando": "2026-12-25T00:02:36.762Z",
+    "franja": "20:30",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-24T23:01:36.519Z",
+    "cuando": "2026-12-25T00:01:45.257Z",
     "cola": 41,
     "enRepo": 41,
-    "pendientes": []
+    "pendientes": [
+      "20:30"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -268,7 +272,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmwvad6ymlh8u5z-fb": "2026-11-24T23:02:48.160Z",
       "mrcmwwgkcp42wpzyf-fb": "2026-11-26T11:01:58.756Z",
       "cmwxr95t2-fb": "2026-11-26T21:01:38.565Z",
       "mrcmvv4ugay58g2am-fb": "2026-11-27T11:03:03.639Z",
@@ -343,7 +346,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxzdqulm35d",
+  "stUltimaId": "mxz6xz8oao0",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwezromh0kg": "2026-12-09T11:02:27.142Z",
@@ -382,10 +385,12 @@
     "mxv7q2xm3h0": "2026-12-20T21:01:55.621Z",
     "mxtnritusls": "2026-12-20T23:02:33.518Z",
     "mxuaef5pppd": "2026-12-21T12:02:17.108Z",
-    "mxzdqulm35d": "2026-12-24T20:58:19.361Z"
+    "mxzdqulm35d": "2026-12-24T20:58:19.361Z",
+    "mxz6xz8oao0": "2026-12-25T00:02:36.762Z"
   },
   "stUsadosDia": {
-    "mxzdqulm35d": "2026-12-24"
+    "mxzdqulm35d": "2026-12-24",
+    "mxz6xz8oao0": "2026-12-24"
   },
   "autoBase": {},
   "autoPausa": {},
