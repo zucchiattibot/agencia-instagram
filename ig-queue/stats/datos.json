@@ -2001,18 +2001,24 @@
     "18364558573174811": {
       "t": "2026-12-24T20:58:12+0000",
       "tipo": "IMAGE",
-      "a": 99,
-      "v": 109
+      "a": 103,
+      "v": 114
     },
     "18137554093789165": {
       "t": "2026-12-25T00:02:11+0000",
       "tipo": "VIDEO",
-      "a": 76,
-      "v": 81
+      "a": 80,
+      "v": 85
     },
     "18387375346241745": {
       "t": "2026-12-25T11:01:40+0000",
       "tipo": "IMAGE",
+      "a": 6,
+      "v": 9
+    },
+    "18111226934200505": {
+      "t": "2026-12-25T12:02:01+0000",
+      "tipo": "VIDEO",
       "a": 0,
       "v": 0
     }
@@ -2101,11 +2107,11 @@
     "follows_count": 668,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-25T11:01:50.060Z"
+    "el": "2026-12-25T12:02:40.293Z"
   },
   "res30": {
     "reach": 1923,
-    "views": 20539,
+    "views": 20557,
     "profile_views": 66,
     "accounts_engaged": 70
   },
@@ -2170,8 +2176,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 72,
-      "views": 108,
+      "reach": 73,
+      "views": 109,
       "saved": 0,
       "shares": 0
     },
@@ -2183,8 +2189,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "El ritual del asado tiene otro sabor cuando se usan los utensilios justos y la tabla bien dispuesta para cada corte 🥩\n\n¿Querés sumar las entregas de Historias a la mesa y armar tu propio set para la picada o el corte del domingo? Podés encargarlas pasando por Maipú 175, Agencia Albor.\n\n#historiasalamesa #carloscasares #asadoargentino\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 30,
-      "views": 43,
+      "reach": 31,
+      "views": 44,
       "saved": 0,
       "shares": 0
     },
@@ -3996,7 +4002,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-25T11:01:53.993Z",
+  "actualizado": "2026-12-25T12:02:44.584Z",
   "aud": {
     "edad": [
       {
