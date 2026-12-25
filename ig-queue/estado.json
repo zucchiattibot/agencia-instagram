@@ -43,7 +43,7 @@
     "mxzdqulm35d",
     "mxz6xz8oao0"
   ],
-  "statsEl": "2026-12-25T09:01:39.964Z",
+  "statsEl": "2026-12-25T10:01:43.412Z",
   "stUltima": {
     "cuando": "2026-12-25T00:02:36.762Z",
     "franja": "20:30",
@@ -51,7 +51,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-25T09:01:32.858Z",
+    "cuando": "2026-12-25T10:01:36.750Z",
     "cola": 41,
     "enRepo": 41,
     "pendientes": []
