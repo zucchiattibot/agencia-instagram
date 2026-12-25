@@ -2001,26 +2001,26 @@
     "18364558573174811": {
       "t": "2026-12-24T20:58:12+0000",
       "tipo": "IMAGE",
-      "a": 120,
-      "v": 138
+      "a": 131,
+      "v": 149
     },
     "18137554093789165": {
       "t": "2026-12-25T00:02:11+0000",
       "tipo": "VIDEO",
-      "a": 96,
-      "v": 108
+      "a": 108,
+      "v": 118
     },
     "18387375346241745": {
       "t": "2026-12-25T11:01:40+0000",
       "tipo": "IMAGE",
-      "a": 40,
-      "v": 46
+      "a": 57,
+      "v": 68
     },
     "18111226934200505": {
       "t": "2026-12-25T12:02:01+0000",
       "tipo": "VIDEO",
-      "a": 31,
-      "v": 43
+      "a": 53,
+      "v": 65
     }
   },
   "seguidores": {
@@ -2107,11 +2107,11 @@
     "follows_count": 668,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-25T14:01:35.195Z"
+    "el": "2026-12-25T15:01:36.248Z"
   },
   "res30": {
-    "reach": 1925,
-    "views": 20680,
+    "reach": 1928,
+    "views": 20752,
     "profile_views": 66,
     "accounts_engaged": 70
   },
@@ -2137,8 +2137,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 40,
-      "views": 67,
+      "reach": 41,
+      "views": 69,
       "saved": 0,
       "shares": 0
     },
@@ -4002,7 +4002,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-25T14:01:42.148Z",
+  "actualizado": "2026-12-25T15:01:44.164Z",
   "aud": {
     "edad": [
       {
@@ -4031,7 +4031,7 @@
           "35-44",
           "F"
         ],
-        "v": 266
+        "v": 265
       },
       {
         "d": [
@@ -4080,14 +4080,14 @@
           "35-44",
           "M"
         ],
-        "v": 150
+        "v": 149
       },
       {
         "d": [
           "45-54",
           "M"
         ],
-        "v": 144
+        "v": 145
       },
       {
         "d": [
@@ -4156,19 +4156,13 @@
     "ciudades": [
       {
         "d": [
-          "Santiago de Cali, Valle del Cauca"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Merlo, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Suipacha, Buenos Aires"
+          "Chivilcoy, Buenos Aires"
         ],
         "v": 1
       },
@@ -4198,6 +4192,18 @@
       },
       {
         "d": [
+          "Lagos, Lagos State"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Junín, Mendoza"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Junín, Buenos Aires"
         ],
         "v": 2
@@ -4222,7 +4228,19 @@
       },
       {
         "d": [
-          "San Isidro, Catamarca"
+          "Longchamps, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Formosa, Formosa"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Coronel Granada, Buenos Aires"
         ],
         "v": 1
       },
@@ -4231,12 +4249,6 @@
           "Luján, Buenos Aires"
         ],
         "v": 3
-      },
-      {
-        "d": [
-          "La Carlota, Córdoba"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4258,13 +4270,7 @@
       },
       {
         "d": [
-          "Babahoyo, Los Ríos Province"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Azul, Buenos Aires"
+          "Paraná, Entre Rios"
         ],
         "v": 1
       },
@@ -4288,18 +4294,6 @@
       },
       {
         "d": [
-          "Pergamino, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Llavallol, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Quiroga, Buenos Aires"
         ],
         "v": 4
@@ -4318,7 +4312,7 @@
       },
       {
         "d": [
-          "Madrid, Comunidad de Madrid"
+          "Gorina, Buenos Aires"
         ],
         "v": 1
       },
@@ -4330,13 +4324,13 @@
       },
       {
         "d": [
-          "Miramar, Buenos Aires"
+          "Santo Amaro da Imperatriz, Santa Catarina"
         ],
         "v": 1
       },
       {
         "d": [
-          "Santo Amaro da Imperatriz, Santa Catarina"
+          "Daireaux, Buenos Aires"
         ],
         "v": 1
       },
@@ -4350,7 +4344,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1052
+        "v": 1051
       },
       {
         "d": [
@@ -4387,6 +4381,12 @@
           "San Carlos de Bolívar, Buenos Aires"
         ],
         "v": 9
+      },
+      {
+        "d": [
+          "Ayacucho, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4496,7 +4496,7 @@
         "d": [
           "AR"
         ],
-        "v": 1342
+        "v": 1341
       },
       {
         "d": [
@@ -4523,7 +4523,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-24T18:01:57.499Z"
+    "el": "2026-12-25T15:01:42.102Z"
   },
   "dias": {
     "2026-10-11": {
