@@ -3,8 +3,9 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-26 09:00": "fallida",
-    "2026-12-26 15:45": {
-      "intentos": 2
+    "2026-12-26 15:45": "fallida",
+    "2026-12-26 17:45": {
+      "intentos": 1
     }
   },
   "stUsados": [
@@ -49,24 +50,26 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-26T20:02:27.897Z",
+  "statsEl": "2026-12-26T21:03:25.452Z",
   "stUltima": {
-    "cuando": "2026-12-26T20:02:23.601Z",
-    "franja": "15:45",
+    "cuando": "2026-12-26T21:03:21.524Z",
+    "franja": "17:45",
     "ok": 0,
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-26T20:01:37.334Z",
+    "cuando": "2026-12-26T21:01:47.752Z",
     "cola": 41,
     "enRepo": 41,
     "pendientes": [
-      "15:45"
+      "15:45",
+      "17:45"
     ]
   },
   "fdig": {
     "franjas": {
-      "2026-12-26 11:15": "omitida"
+      "2026-12-26 11:15": "omitida",
+      "2026-12-26 15:00": "omitida"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -270,7 +273,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "cmwxr95t2-fb": "2026-11-26T21:01:38.565Z",
       "mrcmvv4ugay58g2am-fb": "2026-11-27T11:03:03.639Z",
       "mrcmx0k3f5ft10bf2-fb": "2026-11-28T23:02:13.086Z",
       "mrcmvfvlsvkwcj6fc-fb": "2026-11-29T11:02:01.830Z",
