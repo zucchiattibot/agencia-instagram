@@ -3,7 +3,7 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-26 09:00": {
-      "intentos": 1
+      "intentos": 2
     }
   },
   "stUsados": [
@@ -50,13 +50,13 @@
   ],
   "statsEl": "2026-12-26T12:02:21.213Z",
   "stUltima": {
-    "cuando": "2026-12-26T12:02:16.724Z",
+    "cuando": "2026-12-26T12:33:22.267Z",
     "franja": "09:00",
     "ok": 0,
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-26T12:01:49.319Z",
+    "cuando": "2026-12-26T12:32:53.919Z",
     "cola": 41,
     "enRepo": 41,
     "pendientes": [
