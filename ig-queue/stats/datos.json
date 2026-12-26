@@ -2025,8 +2025,8 @@
     "17913986289600322": {
       "t": "2026-12-25T20:01:45+0000",
       "tipo": "IMAGE",
-      "a": 121,
-      "v": 133
+      "a": 127,
+      "v": 145
     }
   },
   "seguidores": {
@@ -2114,11 +2114,11 @@
     "follows_count": 668,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-26T11:01:42.461Z"
+    "el": "2026-12-26T12:02:17.222Z"
   },
   "res30": {
     "reach": 1830,
-    "views": 20353,
+    "views": 20375,
     "profile_views": 64,
     "accounts_engaged": 70
   },
@@ -2132,7 +2132,7 @@
       "comments_count": 0,
       "caption": "Si todavía te acordás de cuando gritabas «¡Yo tengo el poder!» frente a la tele, esta colección te va a volar la peluca. ⚡\nYa podés pasar por Maipú 175, Agencia Albor, para conseguir la primera entrega de Masters of the Universe con He-Man y su fascículo a solo $34.990. 🗡️\n¿A qué villano de Eternia estabas esperando coleccionar primero?\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 15,
-      "views": 20,
+      "views": 21,
       "saved": 0,
       "shares": 0
     },
@@ -2157,8 +2157,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 29,
-      "views": 64,
+      "reach": 30,
+      "views": 67,
       "saved": 0,
       "shares": 0
     },
@@ -4009,7 +4009,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-26T11:01:46.962Z",
+  "actualizado": "2026-12-26T12:02:21.213Z",
   "aud": {
     "edad": [
       {
@@ -4169,12 +4169,6 @@
       },
       {
         "d": [
-          "Chivilcoy, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -4187,9 +4181,21 @@
       },
       {
         "d": [
+          "Turin, Piedmont"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Macaé, Rio de Janeiro (state)"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Cosquín, Córdoba"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4199,13 +4205,7 @@
       },
       {
         "d": [
-          "Lagos, Lagos State"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Junín, Mendoza"
+          "Osogbo, Osun State"
         ],
         "v": 1
       },
@@ -4219,7 +4219,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 53
+        "v": 55
       },
       {
         "d": [
@@ -4235,19 +4235,7 @@
       },
       {
         "d": [
-          "Longchamps, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Formosa, Formosa"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Coronel Granada, Buenos Aires"
+          "Bogotá, Distrito Especial"
         ],
         "v": 1
       },
@@ -4277,6 +4265,12 @@
       },
       {
         "d": [
+          "Azul, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Paraná, Entre Rios"
         ],
         "v": 1
@@ -4297,7 +4291,13 @@
         "d": [
           "Moctezuma, Buenos Aires"
         ],
-        "v": 19
+        "v": 17
+      },
+      {
+        "d": [
+          "La Rioja, La Rioja"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4307,21 +4307,9 @@
       },
       {
         "d": [
-          "Panama City, Panamá Province"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
           "González Catán, Buenos Aires"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Gorina, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4331,13 +4319,13 @@
       },
       {
         "d": [
-          "Santo Amaro da Imperatriz, Santa Catarina"
+          "Villa María, Córdoba"
         ],
         "v": 1
       },
       {
         "d": [
-          "Daireaux, Buenos Aires"
+          "Aarhus, Central Denmark Region"
         ],
         "v": 1
       },
@@ -4351,7 +4339,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1051
+        "v": 1048
       },
       {
         "d": [
@@ -4363,13 +4351,25 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 15
+        "v": 16
+      },
+      {
+        "d": [
+          "Garín, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
         "v": 5
+      },
+      {
+        "d": [
+          "El Palomar, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4391,7 +4391,7 @@
       },
       {
         "d": [
-          "Ayacucho, Buenos Aires"
+          "San Gregorio, Santa Fe"
         ],
         "v": 1
       },
@@ -4403,13 +4403,13 @@
       },
       {
         "d": [
-          "Chos Malal, Neuquén"
+          "Bragado, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Bragado, Buenos Aires"
+          "Chos Malal, Neuquén"
         ],
         "v": 2
       },
@@ -4423,7 +4423,7 @@
         "d": [
           "La Plata, Buenos Aires"
         ],
-        "v": 10
+        "v": 11
       },
       {
         "d": [
@@ -4530,7 +4530,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-25T15:01:42.102Z"
+    "el": "2026-12-26T12:02:19.815Z"
   },
   "dias": {
     "2026-10-11": {
