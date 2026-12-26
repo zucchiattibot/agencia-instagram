@@ -46,7 +46,7 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-26T13:01:37.456Z",
+  "statsEl": "2026-12-26T14:01:36.843Z",
   "stUltima": {
     "cuando": "2026-12-26T12:50:28.440Z",
     "franja": "09:00",
@@ -54,7 +54,7 @@
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-26T13:38:46.528Z",
+    "cuando": "2026-12-26T14:01:32.092Z",
     "cola": 41,
     "enRepo": 41,
     "pendientes": []
@@ -191,7 +191,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-26 08:00": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
