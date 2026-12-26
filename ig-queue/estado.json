@@ -6,14 +6,11 @@
     "2026-12-26 15:45": "fallida",
     "2026-12-26 17:45": "fallida",
     "2026-12-26 19:30": "fallida",
-    "2026-12-26 20:15": {
-      "intentos": 1
-    }
+    "2026-12-26 20:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
-    "mwezromh0kg",
     "mwf0qmmpll8",
     "mwfq9hkkpel",
     "mwl7awh0ddv",
@@ -24,26 +21,13 @@
     "mx9ng31s3as",
     "mxajt1qbftd",
     "mxi4yjlcqsi",
-    "mxitz0gdje4",
-    "mxi4yv4swz4",
-    "mxi4yo3vwyo",
     "mxityte79a0",
     "mxi4ye16d8h",
     "mxfeqlzthp7",
-    "mxi4yrphoxi",
-    "mxov37kni2g",
-    "mxov0lkcxrt",
-    "mxov0xys5v0",
-    "mxov2j7gs2r",
     "mxpzpytsmnj",
-    "mxov0clutlc",
-    "mxov3yapiri",
     "mxsulzyhu84",
     "mxtnro7a201",
     "mxtnrvetv1m",
-    "mxov5nmty17",
-    "mxqyu3e1ohp",
-    "mxov0hm7e4h",
     "mxtns0lo6pi",
     "mxv7q2xm3h0",
     "mxtnritusls",
@@ -54,17 +38,16 @@
   ],
   "statsEl": "2026-12-26T23:02:54.328Z",
   "stUltima": {
-    "cuando": "2026-12-26T23:18:27.239Z",
+    "cuando": "2026-12-26T23:19:55.202Z",
     "franja": "20:15",
-    "ok": 0,
-    "fallos": 1
+    "ok": 1,
+    "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-26T23:17:33.777Z",
-    "cola": 41,
-    "enRepo": 41,
+    "cuando": "2026-12-26T23:19:41.079Z",
+    "cola": 26,
+    "enRepo": 26,
     "pendientes": [
-      "19:30",
       "20:15"
     ]
   },
@@ -344,10 +327,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxi4yjlcqsi",
+  "stUltimaId": "mxityte79a0",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
-    "mwezromh0kg": "2026-12-25T12:02:39.077Z",
     "mwf0qmmpll8": "2026-12-15T12:02:49.450Z",
     "mwfq9hkkpel": "2026-12-15T20:02:42.242Z",
     "mwl7awh0ddv": "2026-12-22T22:57:26.612Z",
@@ -359,26 +341,13 @@
     "mx9ng31s3as": "2026-12-21T13:01:59.281Z",
     "mxajt1qbftd": "2026-12-21T20:02:07.677Z",
     "mxi4yjlcqsi": "2026-12-25T20:01:54.666Z",
-    "mxitz0gdje4": "2026-12-12T12:01:50.451Z",
-    "mxi4yv4swz4": "2026-12-12T21:01:44.294Z",
-    "mxi4yo3vwyo": "2026-12-13T11:01:42.593Z",
-    "mxityte79a0": "2026-12-13T16:01:38.207Z",
+    "mxityte79a0": "2026-12-26T23:19:55.202Z",
     "mxi4ye16d8h": "2026-12-13T19:01:54.219Z",
     "mxfeqlzthp7": "2026-12-13T23:01:41.764Z",
-    "mxi4yrphoxi": "2026-12-14T10:58:04.124Z",
-    "mxov37kni2g": "2026-12-16T20:53:01.463Z",
-    "mxov0lkcxrt": "2026-12-16T23:01:49.073Z",
-    "mxov0xys5v0": "2026-12-17T21:02:06.539Z",
-    "mxov2j7gs2r": "2026-12-18T00:01:51.724Z",
     "mxpzpytsmnj": "2026-12-18T11:01:56.833Z",
-    "mxov0clutlc": "2026-12-18T12:01:51.797Z",
-    "mxov3yapiri": "2026-12-18T20:02:23.271Z",
     "mxsulzyhu84": "2026-12-18T23:01:52.427Z",
     "mxtnro7a201": "2026-12-19T19:01:49.857Z",
     "mxtnrvetv1m": "2026-12-19T20:49:22.392Z",
-    "mxov5nmty17": "2026-12-19T23:01:56.030Z",
-    "mxqyu3e1ohp": "2026-12-19T23:57:00.964Z",
-    "mxov0hm7e4h": "2026-12-20T11:01:59.851Z",
     "mxtns0lo6pi": "2026-12-20T19:02:09.493Z",
     "mxv7q2xm3h0": "2026-12-20T21:01:55.621Z",
     "mxtnritusls": "2026-12-20T23:02:33.518Z",
@@ -387,7 +356,9 @@
     "mxz6xz8oao0": "2026-12-25T00:02:36.762Z",
     "my0sr5j2xq8": "2026-12-25T11:01:49.359Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mxityte79a0": "2026-12-26"
+  },
   "autoBase": {},
   "autoPausa": {},
   "autoOptimizacionUltimoChequeo": "2026-12-23T23:02:25.889Z",
@@ -452,6 +423,5 @@
     "n": 0,
     "revisado": "2026-12-23T23:02:25.889Z"
   },
-  "stVueltas": 3,
-  "stError": "Create media fail, please try to re-create media (código -1)"
+  "stVueltas": 3
 }
