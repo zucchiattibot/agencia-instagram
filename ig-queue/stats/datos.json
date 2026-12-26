@@ -2013,20 +2013,20 @@
     "18387375346241745": {
       "t": "2026-12-25T11:01:40+0000",
       "tipo": "IMAGE",
-      "a": 139,
-      "v": 151
+      "a": 145,
+      "v": 156
     },
     "18111226934200505": {
       "t": "2026-12-25T12:02:01+0000",
       "tipo": "VIDEO",
-      "a": 135,
-      "v": 148
+      "a": 139,
+      "v": 153
     },
     "17913986289600322": {
       "t": "2026-12-25T20:01:45+0000",
       "tipo": "IMAGE",
-      "a": 94,
-      "v": 104
+      "a": 102,
+      "v": 110
     }
   },
   "seguidores": {
@@ -2105,7 +2105,8 @@
     "2026-12-22": 1403,
     "2026-12-23": 1402,
     "2026-12-24": 1402,
-    "2026-12-25": 1402
+    "2026-12-25": 1402,
+    "2026-12-26": 1402
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -2113,11 +2114,11 @@
     "follows_count": 668,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-26T02:01:40.153Z"
+    "el": "2026-12-26T03:01:40.195Z"
   },
   "res30": {
     "reach": 1930,
-    "views": 21140,
+    "views": 21163,
     "profile_views": 66,
     "accounts_engaged": 70
   },
@@ -2143,8 +2144,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 49,
-      "views": 79,
+      "reach": 51,
+      "views": 81,
       "saved": 0,
       "shares": 0
     },
@@ -2182,8 +2183,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Todo listo para armar los picados y las tardes de juego sin pantallas de por medio ⚽🎮\n\nEncontrá la Mega Promo 2 con álbum, figuritas, cartas, bolitas y minitoys en Maipú 175, Agencia Albor, Carlos Casares.\n\nReservala hoy mismo por mensaje privado.\n\n#clashroyale #adventuretime #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 74,
-      "views": 110,
+      "reach": 75,
+      "views": 111,
       "saved": 0,
       "shares": 0
     },
@@ -4008,7 +4009,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-26T02:01:49.732Z",
+  "actualizado": "2026-12-26T03:01:44.271Z",
   "aud": {
     "edad": [
       {
@@ -4947,6 +4948,10 @@
     "2026-12-24": {
       "a": 112,
       "v": 257
+    },
+    "2026-12-25": {
+      "a": 182,
+      "v": 634
     }
   }
 }
