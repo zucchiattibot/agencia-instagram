@@ -4,7 +4,7 @@
   "stFranjas": {
     "2026-12-26 09:00": "fallida",
     "2026-12-26 15:45": {
-      "intentos": 1
+      "intentos": 2
     }
   },
   "stUsados": [
@@ -49,15 +49,15 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-26T19:02:37.531Z",
+  "statsEl": "2026-12-26T20:02:27.897Z",
   "stUltima": {
-    "cuando": "2026-12-26T19:02:31.879Z",
+    "cuando": "2026-12-26T20:02:23.601Z",
     "franja": "15:45",
     "ok": 0,
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-26T19:01:32.756Z",
+    "cuando": "2026-12-26T20:01:37.334Z",
     "cola": 41,
     "enRepo": 41,
     "pendientes": [
