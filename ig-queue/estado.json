@@ -2,9 +2,7 @@
   "tokenRenovado": "2026-12-26T01:01:43.074Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-26 09:00": {
-      "intentos": 2
-    }
+    "2026-12-26 09:00": "fallida"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -50,13 +48,13 @@
   ],
   "statsEl": "2026-12-26T12:02:21.213Z",
   "stUltima": {
-    "cuando": "2026-12-26T12:33:22.267Z",
+    "cuando": "2026-12-26T12:50:28.440Z",
     "franja": "09:00",
     "ok": 0,
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-26T12:32:53.919Z",
+    "cuando": "2026-12-26T12:50:01.420Z",
     "cola": 41,
     "enRepo": 41,
     "pendientes": [
