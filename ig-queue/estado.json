@@ -6,7 +6,7 @@
     "2026-12-26 15:45": "fallida",
     "2026-12-26 17:45": "fallida",
     "2026-12-26 19:30": {
-      "intentos": 1
+      "intentos": 2
     }
   },
   "stUsados": [
@@ -51,15 +51,15 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-26T22:00:22.490Z",
+  "statsEl": "2026-12-26T23:02:54.328Z",
   "stUltima": {
-    "cuando": "2026-12-26T22:54:53.982Z",
+    "cuando": "2026-12-26T23:02:51.376Z",
     "franja": "19:30",
     "ok": 0,
     "fallos": 1
   },
   "stChequeo": {
-    "cuando": "2026-12-26T22:54:25.630Z",
+    "cuando": "2026-12-26T23:01:39.519Z",
     "cola": 41,
     "enRepo": 41,
     "pendientes": [
