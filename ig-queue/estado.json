@@ -3,7 +3,8 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-27 07:15": "ok",
-    "2026-12-27 13:00": "ok"
+    "2026-12-27 13:00": "ok",
+    "2026-12-27 15:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -33,18 +34,20 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-27T18:01:46.990Z",
+  "statsEl": "2026-12-27T19:02:54.704Z",
   "stUltima": {
-    "cuando": "2026-12-27T16:01:52.957Z",
-    "franja": "13:00",
+    "cuando": "2026-12-27T19:02:47.642Z",
+    "franja": "15:15",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-27T18:01:43.029Z",
+    "cuando": "2026-12-27T19:01:44.853Z",
     "cola": 26,
     "enRepo": 26,
-    "pendientes": []
+    "pendientes": [
+      "15:15"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -320,14 +323,14 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (17:15) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxfeqlzthp7",
+  "stUltimaId": "mwmsskmj1ie",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-15T12:02:49.450Z",
     "mwfq9hkkpel": "2026-12-15T20:02:42.242Z",
     "mwl7awh0ddv": "2026-12-22T22:57:26.612Z",
     "mwl7b5s6o4e": "2026-12-23T11:02:54.702Z",
-    "mwmsskmj1ie": "2026-12-14T20:02:56.917Z",
+    "mwmsskmj1ie": "2026-12-27T19:02:47.642Z",
     "mvig7p62n3p": "2026-12-23T12:02:31.274Z",
     "mx0hs9bkzh0": "2026-12-23T23:02:20.884Z",
     "mx0k3s7ppe6": "2026-12-15T11:03:05.751Z",
@@ -351,7 +354,8 @@
   },
   "stUsadosDia": {
     "mxi4ye16d8h": "2026-12-27",
-    "mxfeqlzthp7": "2026-12-27"
+    "mxfeqlzthp7": "2026-12-27",
+    "mwmsskmj1ie": "2026-12-27"
   },
   "autoBase": {},
   "autoPausa": {},
