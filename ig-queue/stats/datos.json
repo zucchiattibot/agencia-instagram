@@ -2031,20 +2031,20 @@
     "18000370848070412": {
       "t": "2026-12-26T23:19:48+0000",
       "tipo": "IMAGE",
-      "a": 177,
-      "v": 204
+      "a": 188,
+      "v": 216
     },
     "18001247811026913": {
       "t": "2026-12-27T11:01:40+0000",
       "tipo": "IMAGE",
-      "a": 114,
-      "v": 134
+      "a": 126,
+      "v": 151
     },
     "18366518635220117": {
       "t": "2026-12-27T16:01:44+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 23,
+      "v": 40
     }
   },
   "seguidores": {
@@ -2133,11 +2133,11 @@
     "follows_count": 672,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-27T16:01:54.471Z"
+    "el": "2026-12-27T17:01:42.374Z"
   },
   "res30": {
     "reach": 1835,
-    "views": 20296,
+    "views": 20348,
     "profile_views": 63,
     "accounts_engaged": 69
   },
@@ -2163,8 +2163,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 68,
-      "views": 102,
+      "reach": 69,
+      "views": 103,
       "saved": 0,
       "shares": 0
     },
@@ -2177,7 +2177,7 @@
       "comments_count": 0,
       "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 33,
-      "views": 77,
+      "views": 79,
       "saved": 0,
       "shares": 0
     },
@@ -4028,7 +4028,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-27T16:01:57.933Z",
+  "actualizado": "2026-12-27T17:01:45.013Z",
   "aud": {
     "edad": [
       {
