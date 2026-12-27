@@ -2032,7 +2032,7 @@
       "t": "2026-12-26T23:19:48+0000",
       "tipo": "IMAGE",
       "a": 135,
-      "v": 151
+      "v": 152
     }
   },
   "seguidores": {
@@ -2121,11 +2121,11 @@
     "follows_count": 671,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-27T08:01:39.831Z"
+    "el": "2026-12-27T09:01:31.285Z"
   },
   "res30": {
     "reach": 1830,
-    "views": 20108,
+    "views": 20110,
     "profile_views": 63,
     "accounts_engaged": 69
   },
@@ -4016,7 +4016,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-27T08:01:43.020Z",
+  "actualizado": "2026-12-27T09:01:35.193Z",
   "aud": {
     "edad": [
       {
@@ -4045,21 +4045,21 @@
           "35-44",
           "F"
         ],
-        "v": 265
+        "v": 264
       },
       {
         "d": [
           "45-54",
           "F"
         ],
-        "v": 193
+        "v": 194
       },
       {
         "d": [
           "55-64",
           "F"
         ],
-        "v": 102
+        "v": 103
       },
       {
         "d": [
@@ -4108,7 +4108,7 @@
           "55-64",
           "M"
         ],
-        "v": 66
+        "v": 65
       },
       {
         "d": [
@@ -4188,33 +4188,15 @@
       },
       {
         "d": [
-          "Turin, Piedmont"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Macaé, Rio de Janeiro (state)"
         ],
         "v": 2
       },
       {
         "d": [
-          "Cosquín, Córdoba"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "San Luis, San Luis"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Osogbo, Osun State"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4226,13 +4208,25 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 55
+        "v": 54
       },
       {
         "d": [
           "General Villegas, Buenos Aires"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "José León Suárez, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Akure, Ondo State"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4243,6 +4237,18 @@
       {
         "d": [
           "Bogotá, Distrito Especial"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Río Cuarto, Córdoba"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Havana, Havana"
         ],
         "v": 1
       },
@@ -4272,18 +4278,6 @@
       },
       {
         "d": [
-          "Azul, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Paraná, Entre Rios"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "General Belgrano, Buenos Aires"
         ],
         "v": 2
@@ -4302,15 +4296,9 @@
       },
       {
         "d": [
-          "La Rioja, La Rioja"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Quiroga, Buenos Aires"
         ],
-        "v": 4
+        "v": 3
       },
       {
         "d": [
@@ -4320,21 +4308,15 @@
       },
       {
         "d": [
+          "Lobos, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Villa de la Quebrada, San Luis"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Villa María, Córdoba"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Aarhus, Central Denmark Region"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4346,7 +4328,13 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1048
+        "v": 1050
+      },
+      {
+        "d": [
+          "Ituzaingó, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4358,25 +4346,13 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 16
-      },
-      {
-        "d": [
-          "Garín, Buenos Aires"
-        ],
-        "v": 1
+        "v": 15
       },
       {
         "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
         "v": 5
-      },
-      {
-        "d": [
-          "El Palomar, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4392,19 +4368,37 @@
       },
       {
         "d": [
+          "Santa Fe, Santa Fe"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Quimilí, Santiago del Estero"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "San Carlos de Bolívar, Buenos Aires"
         ],
         "v": 9
       },
       {
         "d": [
-          "San Gregorio, Santa Fe"
+          "Venado Tuerto, Santa Fe"
+        ],
+        "v": 2
+      },
+      {
+        "d": [
+          "Santo Tomé, Santa Fe"
         ],
         "v": 1
       },
       {
         "d": [
-          "Venado Tuerto, Santa Fe"
+          "Chos Malal, Neuquén"
         ],
         "v": 2
       },
@@ -4416,21 +4410,27 @@
       },
       {
         "d": [
-          "Chos Malal, Neuquén"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
           "Rosario, Santa Fe"
         ],
         "v": 4
       },
       {
         "d": [
+          "Pimocha, Los Ríos Province"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "San Vicente, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "La Plata, Buenos Aires"
         ],
-        "v": 11
+        "v": 12
       },
       {
         "d": [
@@ -4537,7 +4537,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-26T12:02:19.815Z"
+    "el": "2026-12-27T09:01:33.996Z"
   },
   "dias": {
     "2026-10-11": {
