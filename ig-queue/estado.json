@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-26T01:01:43.074Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-27 07:15": "ok"
+    "2026-12-27 07:15": "ok",
+    "2026-12-27 13:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -32,18 +33,20 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-27T15:01:40.807Z",
+  "statsEl": "2026-12-27T16:01:57.933Z",
   "stUltima": {
-    "cuando": "2026-12-27T11:01:47.112Z",
-    "franja": "07:15",
+    "cuando": "2026-12-27T16:01:52.957Z",
+    "franja": "13:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-27T15:01:36.549Z",
+    "cuando": "2026-12-27T16:01:36.052Z",
     "cola": 26,
     "enRepo": 26,
-    "pendientes": []
+    "pendientes": [
+      "13:00"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -317,7 +320,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (17:15) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxi4ye16d8h",
+  "stUltimaId": "mxfeqlzthp7",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-15T12:02:49.450Z",
@@ -333,7 +336,7 @@
     "mxi4yjlcqsi": "2026-12-25T20:01:54.666Z",
     "mxityte79a0": "2026-12-26T23:19:55.202Z",
     "mxi4ye16d8h": "2026-12-27T11:01:47.112Z",
-    "mxfeqlzthp7": "2026-12-13T23:01:41.764Z",
+    "mxfeqlzthp7": "2026-12-27T16:01:52.957Z",
     "mxpzpytsmnj": "2026-12-18T11:01:56.833Z",
     "mxsulzyhu84": "2026-12-18T23:01:52.427Z",
     "mxtnro7a201": "2026-12-19T19:01:49.857Z",
@@ -347,7 +350,8 @@
     "my0sr5j2xq8": "2026-12-25T11:01:49.359Z"
   },
   "stUsadosDia": {
-    "mxi4ye16d8h": "2026-12-27"
+    "mxi4ye16d8h": "2026-12-27",
+    "mxfeqlzthp7": "2026-12-27"
   },
   "autoBase": {},
   "autoPausa": {},
@@ -376,7 +380,12 @@
     "de": "19:30",
     "tramo": "mediodía"
   },
-  "stPruebaRec": [],
+  "stPruebaRec": [
+    {
+      "t": "2026-12-27T16:01:52.957Z",
+      "tramo": "mediodía"
+    }
+  ],
   "agendaInicial": {
     "stories/config.json": "ya-tenia",
     "feed-ig/config.json": "ya-tenia",
