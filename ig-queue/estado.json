@@ -36,7 +36,7 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-27T01:01:43.577Z",
+  "statsEl": "2026-12-27T02:01:37.936Z",
   "stUltima": {
     "cuando": "2026-12-26T23:19:55.202Z",
     "franja": "20:15",
@@ -44,7 +44,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-27T01:01:37.613Z",
+    "cuando": "2026-12-27T02:01:32.876Z",
     "cola": 26,
     "enRepo": 26,
     "pendientes": []
@@ -185,7 +185,8 @@
   },
   "fdfb": {
     "franjas": {
-      "2026-12-26 08:00": "omitida"
+      "2026-12-26 08:00": "omitida",
+      "2026-12-26 20:00": "omitida"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
