@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-27 07:15": "ok",
     "2026-12-27 13:00": "ok",
-    "2026-12-27 15:15": "ok"
+    "2026-12-27 15:15": "ok",
+    "2026-12-27 17:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -34,21 +35,25 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-27T20:01:42.241Z",
+  "statsEl": "2026-12-27T21:03:00.948Z",
   "stUltima": {
-    "cuando": "2026-12-27T19:02:47.642Z",
-    "franja": "15:15",
+    "cuando": "2026-12-27T21:02:57.280Z",
+    "franja": "17:15",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-27T20:01:37.910Z",
+    "cuando": "2026-12-27T21:01:35.310Z",
     "cola": 26,
     "enRepo": 26,
-    "pendientes": []
+    "pendientes": [
+      "17:15"
+    ]
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-27 15:00": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -321,7 +326,7 @@
     "infoMenos": "Prueba de cantidad hoy: una salida menos (17:15) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwmsskmj1ie",
+  "stUltimaId": "mx0k3s7ppe6",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-15T12:02:49.450Z",
@@ -331,7 +336,7 @@
     "mwmsskmj1ie": "2026-12-27T19:02:47.642Z",
     "mvig7p62n3p": "2026-12-23T12:02:31.274Z",
     "mx0hs9bkzh0": "2026-12-23T23:02:20.884Z",
-    "mx0k3s7ppe6": "2026-12-15T11:03:05.751Z",
+    "mx0k3s7ppe6": "2026-12-27T21:02:57.280Z",
     "mx9ng31s3as": "2026-12-21T13:01:59.281Z",
     "mxajt1qbftd": "2026-12-21T20:02:07.677Z",
     "mxi4yjlcqsi": "2026-12-25T20:01:54.666Z",
@@ -353,7 +358,8 @@
   "stUsadosDia": {
     "mxi4ye16d8h": "2026-12-27",
     "mxfeqlzthp7": "2026-12-27",
-    "mwmsskmj1ie": "2026-12-27"
+    "mwmsskmj1ie": "2026-12-27",
+    "mx0k3s7ppe6": "2026-12-27"
   },
   "autoBase": {},
   "autoPausa": {},
