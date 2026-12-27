@@ -2031,8 +2031,8 @@
     "18000370848070412": {
       "t": "2026-12-26T23:19:48+0000",
       "tipo": "IMAGE",
-      "a": 133,
-      "v": 149
+      "a": 135,
+      "v": 151
     }
   },
   "seguidores": {
@@ -2121,13 +2121,13 @@
     "follows_count": 671,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-27T07:01:33.586Z"
+    "el": "2026-12-27T08:01:39.831Z"
   },
   "res30": {
-    "reach": 1842,
-    "views": 20653,
-    "profile_views": 64,
-    "accounts_engaged": 71
+    "reach": 1830,
+    "views": 20108,
+    "profile_views": 63,
+    "accounts_engaged": 69
   },
   "posts": [
     {
@@ -4016,7 +4016,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-27T07:01:36.503Z",
+  "actualizado": "2026-12-27T08:01:43.020Z",
   "aud": {
     "edad": [
       {
