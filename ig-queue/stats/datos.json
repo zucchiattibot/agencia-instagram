@@ -2027,6 +2027,12 @@
       "tipo": "IMAGE",
       "a": 182,
       "v": 206
+    },
+    "18000370848070412": {
+      "t": "2026-12-26T23:19:48+0000",
+      "tipo": "IMAGE",
+      "a": 12,
+      "v": 22
     }
   },
   "seguidores": {
@@ -2111,16 +2117,16 @@
   "cuenta": {
     "username": "agenciaalbor",
     "followers_count": 1401,
-    "follows_count": 667,
+    "follows_count": 668,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-26T23:02:51.646Z"
+    "el": "2026-12-27T00:01:44.381Z"
   },
   "res30": {
-    "reach": 1835,
-    "views": 20476,
+    "reach": 1837,
+    "views": 20493,
     "profile_views": 64,
-    "accounts_engaged": 70
+    "accounts_engaged": 71
   },
   "posts": [
     {
@@ -2144,8 +2150,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 61,
-      "views": 95,
+      "reach": 63,
+      "views": 98,
       "saved": 0,
       "shares": 0
     },
@@ -2170,8 +2176,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿Sentís el ruido del motor rugiendo en cada curva? 🏎️ El Chevrolet 2014 de Matías Rossi llega con todo el detalle que los fanáticos de los fierros buscan para completar la vitrina. \n\nPasá a buscarlo por Maipú 175, Agencia Albor. Comentá ROSSI si querés que te lo guardemos.\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n#turismocarretera #matiasrossi #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 47,
-      "views": 70,
+      "reach": 48,
+      "views": 71,
       "saved": 0,
       "shares": 0
     },
@@ -4009,7 +4015,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-26T23:02:54.328Z",
+  "actualizado": "2026-12-27T00:01:48.261Z",
   "aud": {
     "edad": [
       {
