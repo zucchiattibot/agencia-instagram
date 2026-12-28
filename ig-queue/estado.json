@@ -36,7 +36,7 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-27T23:02:40.052Z",
+  "statsEl": "2026-12-28T00:01:51.617Z",
   "stUltima": {
     "cuando": "2026-12-27T23:02:35.105Z",
     "franja": "20:00",
@@ -44,12 +44,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-27T23:01:41.148Z",
+    "cuando": "2026-12-28T00:01:47.172Z",
     "cola": 26,
     "enRepo": 26,
-    "pendientes": [
-      "20:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
