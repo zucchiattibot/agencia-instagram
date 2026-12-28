@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-28 07:15": "ok",
     "2026-12-28 09:15": "ok",
-    "2026-12-28 17:00": "ok"
+    "2026-12-28 17:00": "ok",
+    "2026-12-28 20:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -36,21 +37,24 @@
   ],
   "statsEl": "2026-12-28T23:01:50.267Z",
   "stUltima": {
-    "cuando": "2026-12-28T20:01:54.826Z",
-    "franja": "17:00",
+    "cuando": "2026-12-28T23:56:20.215Z",
+    "franja": "20:15",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-28T23:01:46.295Z",
+    "cuando": "2026-12-28T23:56:07.433Z",
     "cola": 31,
     "enRepo": 30,
-    "pendientes": []
+    "pendientes": [
+      "20:15"
+    ]
   },
   "fdig": {
     "franjas": {
       "2026-12-28 08:00": "omitida",
-      "2026-12-28 15:00": "ok"
+      "2026-12-28 15:00": "ok",
+      "2026-12-28 17:15": "omitida"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -259,7 +263,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmx0k3f5ft10bf2-fb": "2026-11-28T23:02:13.086Z",
       "mrcmvfvlsvkwcj6fc-fb": "2026-11-29T11:02:01.830Z",
       "mrcmx0hrgmrkcowxs-fb": "2026-11-29T20:01:50.968Z",
       "cmx4rxcrd-fb": "2026-12-01T15:01:41.782Z",
@@ -328,10 +331,11 @@
       "2026-12-17",
       "2026-12-21",
       "2026-12-27"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxsulzyhu84",
+  "stUltimaId": "mxtnro7a201",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-27T23:02:35.105Z",
@@ -350,7 +354,7 @@
     "mxfeqlzthp7": "2026-12-27T16:01:52.957Z",
     "mxpzpytsmnj": "2026-12-28T12:55:21.486Z",
     "mxsulzyhu84": "2026-12-28T20:01:54.826Z",
-    "mxtnro7a201": "2026-12-19T19:01:49.857Z",
+    "mxtnro7a201": "2026-12-28T23:56:20.215Z",
     "mxtnrvetv1m": "2026-12-19T20:49:22.392Z",
     "mxtns0lo6pi": "2026-12-20T19:02:09.493Z",
     "mxv7q2xm3h0": "2026-12-20T21:01:55.621Z",
@@ -363,7 +367,8 @@
   "stUsadosDia": {
     "mwfq9hkkpel": "2026-12-28",
     "mxpzpytsmnj": "2026-12-28",
-    "mxsulzyhu84": "2026-12-28"
+    "mxsulzyhu84": "2026-12-28",
+    "mxtnro7a201": "2026-12-28"
   },
   "autoBase": {},
   "autoPausa": {},
