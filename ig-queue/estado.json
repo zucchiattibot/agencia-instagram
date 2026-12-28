@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-26T01:01:43.074Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-28 07:15": "ok"
+    "2026-12-28 07:15": "ok",
+    "2026-12-28 09:15": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -34,16 +35,18 @@
   ],
   "statsEl": "2026-12-28T12:01:43.299Z",
   "stUltima": {
-    "cuando": "2026-12-28T10:16:40.062Z",
-    "franja": "07:15",
+    "cuando": "2026-12-28T12:55:21.486Z",
+    "franja": "09:15",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-28T12:01:37.568Z",
+    "cuando": "2026-12-28T12:55:08.094Z",
     "cola": 26,
     "enRepo": 26,
-    "pendientes": []
+    "pendientes": [
+      "09:15"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -316,7 +319,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mwfq9hkkpel",
+  "stUltimaId": "mxpzpytsmnj",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-27T23:02:35.105Z",
@@ -333,7 +336,7 @@
     "mxityte79a0": "2026-12-26T23:19:55.202Z",
     "mxi4ye16d8h": "2026-12-27T11:01:47.112Z",
     "mxfeqlzthp7": "2026-12-27T16:01:52.957Z",
-    "mxpzpytsmnj": "2026-12-18T11:01:56.833Z",
+    "mxpzpytsmnj": "2026-12-28T12:55:21.486Z",
     "mxsulzyhu84": "2026-12-18T23:01:52.427Z",
     "mxtnro7a201": "2026-12-19T19:01:49.857Z",
     "mxtnrvetv1m": "2026-12-19T20:49:22.392Z",
@@ -346,7 +349,8 @@
     "my0sr5j2xq8": "2026-12-25T11:01:49.359Z"
   },
   "stUsadosDia": {
-    "mwfq9hkkpel": "2026-12-28"
+    "mwfq9hkkpel": "2026-12-28",
+    "mxpzpytsmnj": "2026-12-28"
   },
   "autoBase": {},
   "autoPausa": {},
