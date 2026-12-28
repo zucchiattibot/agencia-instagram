@@ -2037,32 +2037,32 @@
     "18001247811026913": {
       "t": "2026-12-27T11:01:40+0000",
       "tipo": "IMAGE",
-      "a": 181,
-      "v": 203
+      "a": 190,
+      "v": 214
     },
     "18366518635220117": {
       "t": "2026-12-27T16:01:44+0000",
       "tipo": "IMAGE",
-      "a": 145,
-      "v": 156
+      "a": 153,
+      "v": 165
     },
     "17972850603218217": {
       "t": "2026-12-27T19:02:13+0000",
       "tipo": "VIDEO",
-      "a": 113,
-      "v": 124
+      "a": 122,
+      "v": 134
     },
     "18142023217818605": {
       "t": "2026-12-27T21:02:28+0000",
       "tipo": "VIDEO",
-      "a": 91,
-      "v": 101
+      "a": 104,
+      "v": 113
     },
     "18006928644102600": {
       "t": "2026-12-27T23:02:10+0000",
       "tipo": "VIDEO",
-      "a": 68,
-      "v": 74
+      "a": 80,
+      "v": 88
     }
   },
   "seguidores": {
@@ -2143,7 +2143,8 @@
     "2026-12-24": 1402,
     "2026-12-25": 1402,
     "2026-12-26": 1401,
-    "2026-12-27": 1401
+    "2026-12-27": 1401,
+    "2026-12-28": 1401
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -2151,11 +2152,11 @@
     "follows_count": 674,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-28T02:01:35.703Z"
+    "el": "2026-12-28T03:01:35.168Z"
   },
   "res30": {
-    "reach": 1840,
-    "views": 20865,
+    "reach": 1850,
+    "views": 20937,
     "profile_views": 63,
     "accounts_engaged": 69
   },
@@ -2168,8 +2169,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Si todavía te acordás de cuando gritabas «¡Yo tengo el poder!» frente a la tele, esta colección te va a volar la peluca. ⚡\nYa podés pasar por Maipú 175, Agencia Albor, para conseguir la primera entrega de Masters of the Universe con He-Man y su fascículo a solo $34.990. 🗡️\n¿A qué villano de Eternia estabas esperando coleccionar primero?\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 19,
-      "views": 35,
+      "reach": 34,
+      "views": 47,
       "saved": 0,
       "shares": 0
     },
@@ -4046,7 +4047,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-28T02:01:38.492Z",
+  "actualizado": "2026-12-28T03:01:37.612Z",
   "aud": {
     "edad": [
       {
@@ -4993,6 +4994,10 @@
     "2026-12-26": {
       "a": 168,
       "v": 266
+    },
+    "2026-12-27": {
+      "a": 228,
+      "v": 828
     }
   }
 }
