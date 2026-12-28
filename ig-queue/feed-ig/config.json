@@ -917,6 +917,28 @@
       "shas": [
         "bc9a96c543889c25faee48807b6adfacfb43fc85"
       ]
+    },
+    {
+      "id": "mrcmy7kium07jrjcy-ig",
+      "matId": "rcmy7kium07jrjcy",
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmy7kium07jrjcy.jpg",
+      "caption": "Tomá nota de cada pequeño detalle del día a día 📝📓\nEste cuaderno es ideal para anotar recetas, ideas sueltas o dejar por escrito esas anécdotas divertidas de la familia que nadie quiere olvidar. Con diseño de tapa rosa y detalles bordados, se viene el gran lanzamiento el 5 de enero 🌸\nPasá por Maipú 175, Agencia Albor para reservarlo antes de que vuele. Mandanos un mensaje con la palabra NOTAS y te lo guardamos 📲\n\n#hellokitty #cuadernos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1798480003269,
+      "prov": "Clarin",
+      "medias": [
+        "ig-queue/feed/media/rcmy7kium07jrjcy.jpg",
+        "ig-queue/feed/media/rcmy7kjdqqegwiay.jpg"
+      ],
+      "matIds": [
+        "rcmy7kium07jrjcy",
+        "rcmy7kjdqqegwiay"
+      ],
+      "shas": [
+        "5d2c0585f779baf18ba0aafeebf3777ede6b0254",
+        "671e58ea351a21686ccb79b4e293aeb9a1ce3d37"
+      ]
     }
   ],
   "publicadas": [
