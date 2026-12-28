@@ -1016,45 +1016,27 @@
       ]
     },
     {
-      "id": "mrcmy7kium07jrjcy-fb",
-      "matId": "rcmy7kium07jrjcy",
-      "tipo": "image",
-      "fmt": "feed",
-      "media": "ig-queue/feed/media/rcmy7kium07jrjcy.jpg",
-      "caption": "Deslizá para descubrir las páginas del nuevo cuaderno de Hello Kitty 🎀, que trae anotaciones tiernas sobre el día a día, recuerdos de familia, travesuras de hermanos y mucho más para arrancar el año. \n\nPasá a reservarlo por Maipú 175, Agencia Albor, Maipú 175, o escribinos por mensaje privado para no quedarte sin el tuyo.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1798480029849,
-      "prov": "Clarin",
-      "medias": [
-        "ig-queue/feed/media/rcmy7kium07jrjcy.jpg",
-        "ig-queue/feed/media/rcmy7kizikqbrlrr.jpg",
-        "ig-queue/feed/media/rcmy7kj3zdycu9sk.jpg",
-        "ig-queue/feed/media/rcmy7kjdqqegwiay.jpg"
-      ],
+      "id": "cmy7kn4m1-fb",
+      "matId": "rcmy7kj90n6xt1hy",
       "matIds": [
+        "rcmy7kj90n6xt1hy",
         "rcmy7kium07jrjcy",
         "rcmy7kizikqbrlrr",
         "rcmy7kj3zdycu9sk",
         "rcmy7kjdqqegwiay"
       ],
-      "shas": [
-        "5d2c0585f779baf18ba0aafeebf3777ede6b0254",
-        "c26c3d029f68a85c88364ddb06483103e4a8dfd8",
-        "6af40e2e31987e579fb640f9017bfe25bdd9dc99",
-        "671e58ea351a21686ccb79b4e293aeb9a1ce3d37"
-      ]
-    },
-    {
-      "id": "mrcmy7kj90n6xt1hy-fb",
-      "matId": "rcmy7kj90n6xt1hy",
       "tipo": "image",
       "fmt": "feed",
       "media": "ig-queue/feed/media/rcmy7kj90n6xt1hy.jpg",
+      "medias": [
+        "ig-queue/feed/media/rcmy7kj90n6xt1hy.jpg",
+        "ig-queue/feed/media/rcmy7kium07jrjcy.jpg",
+        "ig-queue/feed/media/rcmy7kizikqbrlrr.jpg",
+        "ig-queue/feed/media/rcmy7kj3zdycu9sk.jpg",
+        "ig-queue/feed/media/rcmy7kjdqqegwiay.jpg"
+      ],
       "caption": "Las pequeñas manías familiares, desde la tía que se cree chef hasta las travesuras de los hermanos, merecen quedar por escrito en un lugar único 🥧🐾 Mirá las fotos de este cuaderno y recordá que el gran lanzamiento llega el 5 de enero. Mandanos un mensaje o escribinos por WhatsApp para reservarlo en Maipú 175, Agencia Albor.\n#hellokitty #agendaycuadernos #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "ord": 1798480121283,
-      "prov": "Clarin",
-      "shas": [
-        "b771e3fb88b384288e3c1990beb7b6444bef7ce4"
-      ]
+      "ord": 1798480121283
     }
   ],
   "publicadas": [
