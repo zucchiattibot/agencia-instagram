@@ -42,16 +42,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-28T20:01:38.936Z",
-    "cola": 27,
-    "enRepo": 26,
-    "pendientes": [
-      "17:00"
-    ]
+    "cuando": "2026-12-28T20:51:36.453Z",
+    "cola": 31,
+    "enRepo": 30,
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
-      "2026-12-28 08:00": "omitida"
+      "2026-12-28 08:00": "omitida",
+      "2026-12-28 15:00": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
@@ -106,11 +105,12 @@
       "mrcmxuc1boxfh1s8f-ig",
       "cmxz7ci9o-ig",
       "mrcmy07dwfgt0gjd2-ig",
-      "mrcmy1ry8bymhwx5p-ig"
+      "mrcmy1ry8bymhwx5p-ig",
+      "mrcmy7kizikqbrlrr-ig"
     ],
     "ultima": {
-      "cuando": "2026-12-24T17:02:20.497Z",
-      "franja": "13:45",
+      "cuando": "2026-12-28T20:52:09.018Z",
+      "franja": "15:00",
       "ok": 1,
       "fallos": 0
     },
@@ -142,9 +142,12 @@
       "mrcmxuc1boxfh1s8f-ig": "2026-12-19T12:02:13.474Z",
       "cmxz7ci9o-ig": "2026-12-23T01:02:28.642Z",
       "mrcmy07dwfgt0gjd2-ig": "2026-12-24T01:01:47.309Z",
-      "mrcmy1ry8bymhwx5p-ig": "2026-12-24T17:02:20.496Z"
+      "mrcmy1ry8bymhwx5p-ig": "2026-12-24T17:02:20.496Z",
+      "mrcmy7kizikqbrlrr-ig": "2026-12-28T20:52:09.017Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmy7kizikqbrlrr-ig": "2026-12-28"
+    },
     "carga": {
       "nivel": 1,
       "dia": "2026-12-28",
@@ -154,8 +157,8 @@
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 22:15.",
-    "ultimaProv": "La Nacion",
+    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 22:15.",
+    "ultimaProv": "Clarin",
     "prueba": {
       "dia": "2026-12-28",
       "h": "08:00",
@@ -298,7 +301,7 @@
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 1 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:00.",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:00.",
     "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-28",
