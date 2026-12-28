@@ -2037,32 +2037,32 @@
     "18001247811026913": {
       "t": "2026-12-27T11:01:40+0000",
       "tipo": "IMAGE",
-      "a": 190,
-      "v": 214
+      "a": 200,
+      "v": 220
     },
     "18366518635220117": {
       "t": "2026-12-27T16:01:44+0000",
       "tipo": "IMAGE",
-      "a": 153,
-      "v": 165
+      "a": 160,
+      "v": 175
     },
     "17972850603218217": {
       "t": "2026-12-27T19:02:13+0000",
       "tipo": "VIDEO",
-      "a": 122,
-      "v": 134
+      "a": 132,
+      "v": 144
     },
     "18142023217818605": {
       "t": "2026-12-27T21:02:28+0000",
       "tipo": "VIDEO",
-      "a": 104,
-      "v": 113
+      "a": 112,
+      "v": 123
     },
     "18006928644102600": {
       "t": "2026-12-27T23:02:10+0000",
       "tipo": "VIDEO",
-      "a": 80,
-      "v": 88
+      "a": 94,
+      "v": 101
     }
   },
   "seguidores": {
@@ -2152,11 +2152,11 @@
     "follows_count": 674,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-28T03:01:35.168Z"
+    "el": "2026-12-28T04:01:52.030Z"
   },
   "res30": {
-    "reach": 1850,
-    "views": 20937,
+    "reach": 1852,
+    "views": 20996,
     "profile_views": 63,
     "accounts_engaged": 69
   },
@@ -2169,10 +2169,10 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Si todavía te acordás de cuando gritabas «¡Yo tengo el poder!» frente a la tele, esta colección te va a volar la peluca. ⚡\nYa podés pasar por Maipú 175, Agencia Albor, para conseguir la primera entrega de Masters of the Universe con He-Man y su fascículo a solo $34.990. 🗡️\n¿A qué villano de Eternia estabas esperando coleccionar primero?\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 34,
-      "views": 47,
+      "reach": 42,
+      "views": 55,
       "saved": 0,
-      "shares": 0
+      "shares": 1
     },
     {
       "id": "18118519868129736",
@@ -2195,8 +2195,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 34,
-      "views": 81,
+      "reach": 35,
+      "views": 82,
       "saved": 0,
       "shares": 0
     },
@@ -4047,7 +4047,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-28T03:01:37.612Z",
+  "actualizado": "2026-12-28T04:01:56.266Z",
   "aud": {
     "edad": [
       {
