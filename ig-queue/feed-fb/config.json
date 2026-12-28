@@ -1014,6 +1014,34 @@
       "shas": [
         "bc9a96c543889c25faee48807b6adfacfb43fc85"
       ]
+    },
+    {
+      "id": "mrcmy7kium07jrjcy-fb",
+      "matId": "rcmy7kium07jrjcy",
+      "tipo": "image",
+      "fmt": "feed",
+      "media": "ig-queue/feed/media/rcmy7kium07jrjcy.jpg",
+      "caption": "Deslizá para descubrir las páginas del nuevo cuaderno de Hello Kitty 🎀, que trae anotaciones tiernas sobre el día a día, recuerdos de familia, travesuras de hermanos y mucho más para arrancar el año. \n\nPasá a reservarlo por Maipú 175, Agencia Albor, Maipú 175, o escribinos por mensaje privado para no quedarte sin el tuyo.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "ord": 1798480029849,
+      "prov": "Clarin",
+      "medias": [
+        "ig-queue/feed/media/rcmy7kium07jrjcy.jpg",
+        "ig-queue/feed/media/rcmy7kizikqbrlrr.jpg",
+        "ig-queue/feed/media/rcmy7kj3zdycu9sk.jpg",
+        "ig-queue/feed/media/rcmy7kjdqqegwiay.jpg"
+      ],
+      "matIds": [
+        "rcmy7kium07jrjcy",
+        "rcmy7kizikqbrlrr",
+        "rcmy7kj3zdycu9sk",
+        "rcmy7kjdqqegwiay"
+      ],
+      "shas": [
+        "5d2c0585f779baf18ba0aafeebf3777ede6b0254",
+        "c26c3d029f68a85c88364ddb06483103e4a8dfd8",
+        "6af40e2e31987e579fb640f9017bfe25bdd9dc99",
+        "671e58ea351a21686ccb79b4e293aeb9a1ce3d37"
+      ]
     }
   ],
   "publicadas": [
