@@ -2037,32 +2037,32 @@
     "18001247811026913": {
       "t": "2026-12-27T11:01:40+0000",
       "tipo": "IMAGE",
-      "a": 200,
-      "v": 220
+      "a": 201,
+      "v": 222
     },
     "18366518635220117": {
       "t": "2026-12-27T16:01:44+0000",
       "tipo": "IMAGE",
-      "a": 160,
-      "v": 175
+      "a": 167,
+      "v": 177
     },
     "17972850603218217": {
       "t": "2026-12-27T19:02:13+0000",
       "tipo": "VIDEO",
-      "a": 132,
-      "v": 144
+      "a": 137,
+      "v": 148
     },
     "18142023217818605": {
       "t": "2026-12-27T21:02:28+0000",
       "tipo": "VIDEO",
-      "a": 112,
-      "v": 123
+      "a": 119,
+      "v": 129
     },
     "18006928644102600": {
       "t": "2026-12-27T23:02:10+0000",
       "tipo": "VIDEO",
-      "a": 94,
-      "v": 101
+      "a": 102,
+      "v": 107
     }
   },
   "seguidores": {
@@ -2152,11 +2152,11 @@
     "follows_count": 674,
     "media_count": 726,
     "id": "28888466970748824",
-    "el": "2026-12-28T04:01:52.030Z"
+    "el": "2026-12-28T05:01:50.738Z"
   },
   "res30": {
-    "reach": 1852,
-    "views": 20996,
+    "reach": 1857,
+    "views": 21039,
     "profile_views": 63,
     "accounts_engaged": 69
   },
@@ -2169,8 +2169,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Si todavía te acordás de cuando gritabas «¡Yo tengo el poder!» frente a la tele, esta colección te va a volar la peluca. ⚡\nYa podés pasar por Maipú 175, Agencia Albor, para conseguir la primera entrega de Masters of the Universe con He-Man y su fascículo a solo $34.990. 🗡️\n¿A qué villano de Eternia estabas esperando coleccionar primero?\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 42,
-      "views": 55,
+      "reach": 45,
+      "views": 60,
       "saved": 0,
       "shares": 1
     },
@@ -2195,8 +2195,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Sumar la 6ª entrega de la novela romántica más leída es un viaje directo al corazón de la historia de Inés y Esteban. 📖 ¿Te falta este tomo para completar toda la saga en la estantería? Podés pasar a buscarlo por Maipú 175, Agencia Albor.\n\n#florenciabonelli #indiasblancas #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 35,
-      "views": 82,
+      "reach": 36,
+      "views": 87,
       "saved": 0,
       "shares": 0
     },
@@ -4047,7 +4047,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-28T04:01:56.266Z",
+  "actualizado": "2026-12-28T05:01:54.008Z",
   "aud": {
     "edad": [
       {
@@ -4069,7 +4069,7 @@
           "25-34",
           "F"
         ],
-        "v": 116
+        "v": 115
       },
       {
         "d": [
@@ -4207,6 +4207,12 @@
       },
       {
         "d": [
+          "Santa Ana, Corrientes"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -4225,6 +4231,18 @@
       },
       {
         "d": [
+          "Cosquín, Córdoba"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Buenavista, Michoacán de Ocampo"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "San Luis, San Luis"
         ],
         "v": 2
@@ -4239,7 +4257,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 54
+        "v": 51
       },
       {
         "d": [
@@ -4249,45 +4267,21 @@
       },
       {
         "d": [
-          "José León Suárez, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Akure, Ondo State"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
       },
       {
         "d": [
-          "Bogotá, Distrito Especial"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Río Cuarto, Córdoba"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Havana, Havana"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Luján, Buenos Aires"
         ],
         "v": 3
+      },
+      {
+        "d": [
+          "Gobernador Benegas, Mendoza"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4305,7 +4299,7 @@
         "d": [
           "Buenos Aires, Ciudad Autónoma de Buenos Aires"
         ],
-        "v": 29
+        "v": 28
       },
       {
         "d": [
@@ -4323,7 +4317,7 @@
         "d": [
           "Moctezuma, Buenos Aires"
         ],
-        "v": 17
+        "v": 18
       },
       {
         "d": [
@@ -4333,19 +4327,31 @@
       },
       {
         "d": [
+          "Panama City, Panamá Province"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "González Catán, Buenos Aires"
         ],
         "v": 2
       },
       {
         "d": [
-          "Lobos, Buenos Aires"
+          "Villa de la Quebrada, San Luis"
+        ],
+        "v": 2
+      },
+      {
+        "d": [
+          "Remedios de Escalada de San Martín, Buenos Aires"
         ],
         "v": 1
       },
       {
         "d": [
-          "Villa de la Quebrada, San Luis"
+          "Daireaux, Buenos Aires"
         ],
         "v": 2
       },
@@ -4359,7 +4365,13 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1050
+        "v": 1052
+      },
+      {
+        "d": [
+          "Cañuelas, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4381,9 +4393,21 @@
       },
       {
         "d": [
+          "Arroyo Seco, Santa Fe"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
         "v": 5
+      },
+      {
+        "d": [
+          "San Clemente del Tuyú, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4399,18 +4423,6 @@
       },
       {
         "d": [
-          "Santa Fe, Santa Fe"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Quimilí, Santiago del Estero"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "San Carlos de Bolívar, Buenos Aires"
         ],
         "v": 9
@@ -4420,12 +4432,6 @@
           "Venado Tuerto, Santa Fe"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Santo Tomé, Santa Fe"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4447,13 +4453,7 @@
       },
       {
         "d": [
-          "Pimocha, Los Ríos Province"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "San Vicente, Buenos Aires"
+          "General Daniel Cerri, Buenos Aires"
         ],
         "v": 1
       },
@@ -4461,13 +4461,13 @@
         "d": [
           "La Plata, Buenos Aires"
         ],
-        "v": 12
+        "v": 11
       },
       {
         "d": [
           "Tandil, Buenos Aires"
         ],
-        "v": 2
+        "v": 1
       }
     ],
     "paises": [
@@ -4541,7 +4541,7 @@
         "d": [
           "AR"
         ],
-        "v": 1341
+        "v": 1340
       },
       {
         "d": [
@@ -4568,7 +4568,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-27T09:01:33.996Z"
+    "el": "2026-12-28T05:01:52.964Z"
   },
   "dias": {
     "2026-10-11": {
