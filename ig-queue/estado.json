@@ -3,7 +3,8 @@
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
     "2026-12-28 07:15": "ok",
-    "2026-12-28 09:15": "ok"
+    "2026-12-28 09:15": "ok",
+    "2026-12-28 17:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -33,18 +34,20 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-28T19:01:49.642Z",
+  "statsEl": "2026-12-28T20:02:11.509Z",
   "stUltima": {
-    "cuando": "2026-12-28T12:55:21.486Z",
-    "franja": "09:15",
+    "cuando": "2026-12-28T20:01:54.826Z",
+    "franja": "17:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-28T19:01:43.444Z",
+    "cuando": "2026-12-28T20:01:38.936Z",
     "cola": 27,
     "enRepo": 26,
-    "pendientes": []
+    "pendientes": [
+      "17:00"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -180,7 +183,8 @@
   },
   "fdfb": {
     "franjas": {
-      "2026-12-28 08:00": "omitida"
+      "2026-12-28 08:00": "omitida",
+      "2026-12-28 16:45": "ok"
     },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
@@ -242,11 +246,12 @@
       "mrcmwezr7g7je100z-fb",
       "cmxz7ci9o-fb",
       "mrcmy07dwfgt0gjd2-fb",
-      "mrcmy1ry8bymhwx5p-fb"
+      "mrcmy1ry8bymhwx5p-fb",
+      "cmy7kqj18-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-24T20:58:58.497Z",
-      "franja": "17:45",
+      "cuando": "2026-12-28T20:02:06.973Z",
+      "franja": "16:45",
       "ok": 1,
       "fallos": 0
     },
@@ -280,9 +285,12 @@
       "mrcmwezr7g7je100z-fb": "2026-12-22T00:02:40.384Z",
       "cmxz7ci9o-fb": "2026-12-22T22:01:42.765Z",
       "mrcmy07dwfgt0gjd2-fb": "2026-12-23T15:01:44.532Z",
-      "mrcmy1ry8bymhwx5p-fb": "2026-12-24T20:58:58.494Z"
+      "mrcmy1ry8bymhwx5p-fb": "2026-12-24T20:58:58.494Z",
+      "cmy7kqj18-fb": "2026-12-28T20:02:06.972Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "cmy7kqj18-fb": "2026-12-28"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-28",
@@ -317,11 +325,10 @@
       "2026-12-17",
       "2026-12-21",
       "2026-12-27"
-    ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    ]
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxpzpytsmnj",
+  "stUltimaId": "mxsulzyhu84",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-27T23:02:35.105Z",
@@ -339,7 +346,7 @@
     "mxi4ye16d8h": "2026-12-27T11:01:47.112Z",
     "mxfeqlzthp7": "2026-12-27T16:01:52.957Z",
     "mxpzpytsmnj": "2026-12-28T12:55:21.486Z",
-    "mxsulzyhu84": "2026-12-18T23:01:52.427Z",
+    "mxsulzyhu84": "2026-12-28T20:01:54.826Z",
     "mxtnro7a201": "2026-12-19T19:01:49.857Z",
     "mxtnrvetv1m": "2026-12-19T20:49:22.392Z",
     "mxtns0lo6pi": "2026-12-20T19:02:09.493Z",
@@ -352,7 +359,8 @@
   },
   "stUsadosDia": {
     "mwfq9hkkpel": "2026-12-28",
-    "mxpzpytsmnj": "2026-12-28"
+    "mxpzpytsmnj": "2026-12-28",
+    "mxsulzyhu84": "2026-12-28"
   },
   "autoBase": {},
   "autoPausa": {},
