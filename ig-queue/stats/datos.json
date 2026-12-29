@@ -2085,26 +2085,32 @@
     "18143385793734000": {
       "t": "2026-12-28T23:56:14+0000",
       "tipo": "IMAGE",
-      "a": 140,
-      "v": 169
+      "a": 145,
+      "v": 177
     },
     "18145379539539424": {
       "t": "2026-12-29T11:01:50+0000",
       "tipo": "IMAGE",
-      "a": 104,
-      "v": 122
+      "a": 109,
+      "v": 131
     },
     "18139789733502700": {
       "t": "2026-12-29T12:01:47+0000",
       "tipo": "IMAGE",
-      "a": 94,
-      "v": 114
+      "a": 99,
+      "v": 123
     },
     "18129705847934209": {
       "t": "2026-12-29T20:01:47+0000",
       "tipo": "IMAGE",
-      "a": 36,
-      "v": 47
+      "a": 45,
+      "v": 64
+    },
+    "18150982456580910": {
+      "t": "2026-12-29T23:01:53+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -2195,11 +2201,11 @@
     "follows_count": 681,
     "media_count": 727,
     "id": "28888466970748824",
-    "el": "2026-12-29T22:01:56.267Z"
+    "el": "2026-12-29T23:02:02.340Z"
   },
   "res30": {
-    "reach": 1857,
-    "views": 21268,
+    "reach": 1862,
+    "views": 21313,
     "profile_views": 63,
     "accounts_engaged": 68
   },
@@ -2212,8 +2218,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 71,
-      "views": 176,
+      "reach": 74,
+      "views": 178,
       "saved": 0,
       "shares": 0
     },
@@ -4103,7 +4109,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-29T22:02:00.941Z",
+  "actualizado": "2026-12-29T23:02:06.081Z",
   "aud": {
     "edad": [
       {
