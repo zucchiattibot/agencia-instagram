@@ -2073,20 +2073,26 @@
     "17922930105493117": {
       "t": "2026-12-28T12:55:14+0000",
       "tipo": "IMAGE",
-      "a": 135,
-      "v": 148
+      "a": 138,
+      "v": 155
     },
     "18084478862412346": {
       "t": "2026-12-28T20:01:45+0000",
       "tipo": "IMAGE",
-      "a": 105,
-      "v": 114
+      "a": 108,
+      "v": 120
     },
     "18143385793734000": {
       "t": "2026-12-28T23:56:14+0000",
       "tipo": "IMAGE",
-      "a": 88,
-      "v": 94
+      "a": 93,
+      "v": 100
+    },
+    "18145379539539424": {
+      "t": "2026-12-29T11:01:50+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -2177,11 +2183,11 @@
     "follows_count": 677,
     "media_count": 727,
     "id": "28888466970748824",
-    "el": "2026-12-29T10:01:37.365Z"
+    "el": "2026-12-29T11:01:57.528Z"
   },
   "res30": {
     "reach": 1850,
-    "views": 20803,
+    "views": 20828,
     "profile_views": 63,
     "accounts_engaged": 68
   },
@@ -2194,8 +2200,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 64,
-      "views": 142,
+      "reach": 66,
+      "views": 145,
       "saved": 0,
       "shares": 0
     },
@@ -4085,7 +4091,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-29T10:01:39.751Z",
+  "actualizado": "2026-12-29T11:02:00.310Z",
   "aud": {
     "edad": [
       {

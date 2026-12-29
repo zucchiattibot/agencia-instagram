@@ -1,7 +1,9 @@
 {
   "tokenRenovado": "2026-12-26T01:01:43.074Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {},
+  "stFranjas": {
+    "2026-12-29 08:00": "ok"
+  },
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -30,18 +32,20 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-29T10:01:39.751Z",
+  "statsEl": "2026-12-29T11:02:00.310Z",
   "stUltima": {
-    "cuando": "2026-12-28T23:56:20.215Z",
-    "franja": "20:15",
+    "cuando": "2026-12-29T11:01:56.551Z",
+    "franja": "08:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-29T10:01:36.462Z",
+    "cuando": "2026-12-29T11:01:43.598Z",
     "cola": 31,
     "enRepo": 30,
-    "pendientes": []
+    "pendientes": [
+      "08:00"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -317,7 +321,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "mxtnro7a201",
+  "stUltimaId": "mxtnrvetv1m",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-27T23:02:35.105Z",
@@ -337,7 +341,7 @@
     "mxpzpytsmnj": "2026-12-28T12:55:21.486Z",
     "mxsulzyhu84": "2026-12-28T20:01:54.826Z",
     "mxtnro7a201": "2026-12-28T23:56:20.215Z",
-    "mxtnrvetv1m": "2026-12-19T20:49:22.392Z",
+    "mxtnrvetv1m": "2026-12-29T11:01:56.551Z",
     "mxtns0lo6pi": "2026-12-20T19:02:09.493Z",
     "mxv7q2xm3h0": "2026-12-20T21:01:55.621Z",
     "mxtnritusls": "2026-12-20T23:02:33.518Z",
@@ -346,7 +350,9 @@
     "mxz6xz8oao0": "2026-12-25T00:02:36.762Z",
     "my0sr5j2xq8": "2026-12-25T11:01:49.359Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "mxtnrvetv1m": "2026-12-29"
+  },
   "autoBase": {},
   "autoPausa": {},
   "autoOptimizacionUltimoChequeo": "2026-12-23T23:02:25.889Z",
