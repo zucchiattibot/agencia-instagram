@@ -2067,26 +2067,26 @@
     "18003954539825782": {
       "t": "2026-12-28T10:16:26+0000",
       "tipo": "VIDEO",
-      "a": 124,
-      "v": 140
+      "a": 128,
+      "v": 146
     },
     "17922930105493117": {
       "t": "2026-12-28T12:55:14+0000",
       "tipo": "IMAGE",
-      "a": 113,
-      "v": 124
+      "a": 120,
+      "v": 134
     },
     "18084478862412346": {
       "t": "2026-12-28T20:01:45+0000",
       "tipo": "IMAGE",
-      "a": 79,
-      "v": 88
+      "a": 89,
+      "v": 98
     },
     "18143385793734000": {
       "t": "2026-12-28T23:56:14+0000",
       "tipo": "IMAGE",
-      "a": 32,
-      "v": 36
+      "a": 48,
+      "v": 54
     }
   },
   "seguidores": {
@@ -2176,11 +2176,11 @@
     "follows_count": 677,
     "media_count": 727,
     "id": "28888466970748824",
-    "el": "2026-12-29T01:01:46.382Z"
+    "el": "2026-12-29T02:01:41.189Z"
   },
   "res30": {
     "reach": 1872,
-    "views": 21258,
+    "views": 21314,
     "profile_views": 63,
     "accounts_engaged": 68
   },
@@ -2193,8 +2193,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 51,
-      "views": 115,
+      "reach": 53,
+      "views": 118,
       "saved": 0,
       "shares": 0
     },
@@ -2206,8 +2206,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Si todavía te acordás de cuando gritabas «¡Yo tengo el poder!» frente a la tele, esta colección te va a volar la peluca. ⚡\nYa podés pasar por Maipú 175, Agencia Albor, para conseguir la primera entrega de Masters of the Universe con He-Man y su fascículo a solo $34.990. 🗡️\n¿A qué villano de Eternia estabas esperando coleccionar primero?\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 64,
-      "views": 81,
+      "reach": 66,
+      "views": 82,
       "saved": 0,
       "shares": 1
     },
@@ -4084,7 +4084,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-29T01:01:51.145Z",
+  "actualizado": "2026-12-29T02:01:45.396Z",
   "aud": {
     "edad": [
       {
@@ -4127,7 +4127,7 @@
           "55-64",
           "F"
         ],
-        "v": 103
+        "v": 102
       },
       {
         "d": [
@@ -4225,7 +4225,7 @@
           "55-64",
           "U"
         ],
-        "v": 9
+        "v": 10
       },
       {
         "d": [
@@ -4244,7 +4244,7 @@
       },
       {
         "d": [
-          "Santa Ana, Corrientes"
+          "Suipacha, Buenos Aires"
         ],
         "v": 1
       },
@@ -4268,13 +4268,7 @@
       },
       {
         "d": [
-          "Cosquín, Córdoba"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Buenavista, Michoacán de Ocampo"
+          "Villa Cañás, Santa Fe"
         ],
         "v": 1
       },
@@ -4286,6 +4280,12 @@
       },
       {
         "d": [
+          "Lagos, Lagos State"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Junín, Buenos Aires"
         ],
         "v": 2
@@ -4294,7 +4294,13 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 51
+        "v": 56
+      },
+      {
+        "d": [
+          "Lincoln, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4310,15 +4316,15 @@
       },
       {
         "d": [
-          "Luján, Buenos Aires"
+          "Bogotá, Distrito Especial"
         ],
-        "v": 3
+        "v": 1
       },
       {
         "d": [
-          "Gobernador Benegas, Mendoza"
+          "Luján, Buenos Aires"
         ],
-        "v": 1
+        "v": 3
       },
       {
         "d": [
@@ -4340,6 +4346,18 @@
       },
       {
         "d": [
+          "Paraná, Entre Rios"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Hinojo, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "General Belgrano, Buenos Aires"
         ],
         "v": 2
@@ -4358,15 +4376,15 @@
       },
       {
         "d": [
-          "Quiroga, Buenos Aires"
+          "Munro, Buenos Aires"
         ],
-        "v": 3
+        "v": 1
       },
       {
         "d": [
-          "Panama City, Panamá Province"
+          "Quiroga, Buenos Aires"
         ],
-        "v": 1
+        "v": 3
       },
       {
         "d": [
@@ -4382,7 +4400,13 @@
       },
       {
         "d": [
-          "Remedios de Escalada de San Martín, Buenos Aires"
+          "Miramar, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Alta Floresta, Mato Grosso"
         ],
         "v": 1
       },
@@ -4402,19 +4426,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1052
-      },
-      {
-        "d": [
-          "Cañuelas, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Ituzaingó, Buenos Aires"
-        ],
-        "v": 1
+        "v": 1048
       },
       {
         "d": [
@@ -4426,11 +4438,11 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 15
+        "v": 14
       },
       {
         "d": [
-          "Arroyo Seco, Santa Fe"
+          "Domselaar, Buenos Aires"
         ],
         "v": 1
       },
@@ -4439,12 +4451,6 @@
           "Santiago, Santiago Metropolitan Region"
         ],
         "v": 5
-      },
-      {
-        "d": [
-          "San Clemente del Tuyú, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4466,13 +4472,13 @@
       },
       {
         "d": [
-          "Venado Tuerto, Santa Fe"
+          "City Bell, Buenos Aires"
         ],
-        "v": 2
+        "v": 1
       },
       {
         "d": [
-          "Chos Malal, Neuquén"
+          "Venado Tuerto, Santa Fe"
         ],
         "v": 2
       },
@@ -4484,27 +4490,21 @@
       },
       {
         "d": [
+          "Chos Malal, Neuquén"
+        ],
+        "v": 2
+      },
+      {
+        "d": [
           "Rosario, Santa Fe"
         ],
         "v": 4
       },
       {
         "d": [
-          "General Daniel Cerri, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "La Plata, Buenos Aires"
         ],
         "v": 11
-      },
-      {
-        "d": [
-          "Tandil, Buenos Aires"
-        ],
-        "v": 1
       }
     ],
     "paises": [
@@ -4605,7 +4605,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-28T05:01:52.964Z"
+    "el": "2026-12-29T02:01:43.653Z"
   },
   "dias": {
     "2026-10-11": {
