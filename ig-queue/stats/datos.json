@@ -2085,20 +2085,26 @@
     "18143385793734000": {
       "t": "2026-12-28T23:56:14+0000",
       "tipo": "IMAGE",
-      "a": 128,
-      "v": 152
+      "a": 131,
+      "v": 155
     },
     "18145379539539424": {
       "t": "2026-12-29T11:01:50+0000",
       "tipo": "IMAGE",
-      "a": 88,
-      "v": 103
+      "a": 92,
+      "v": 108
     },
     "18139789733502700": {
       "t": "2026-12-29T12:01:47+0000",
       "tipo": "IMAGE",
-      "a": 80,
-      "v": 91
+      "a": 83,
+      "v": 96
+    },
+    "18129705847934209": {
+      "t": "2026-12-29T20:01:47+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -2189,11 +2195,11 @@
     "follows_count": 679,
     "media_count": 727,
     "id": "28888466970748824",
-    "el": "2026-12-29T18:57:29.453Z"
+    "el": "2026-12-29T20:01:57.536Z"
   },
   "res30": {
     "reach": 1855,
-    "views": 21162,
+    "views": 21177,
     "profile_views": 63,
     "accounts_engaged": 68
   },
@@ -2207,7 +2213,7 @@
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 71,
-      "views": 167,
+      "views": 171,
       "saved": 0,
       "shares": 0
     },
@@ -2233,7 +2239,7 @@
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 77,
-      "views": 114,
+      "views": 115,
       "saved": 0,
       "shares": 0
     },
@@ -4097,7 +4103,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-29T18:57:33.928Z",
+  "actualizado": "2026-12-29T20:02:00.423Z",
   "aud": {
     "edad": [
       {
