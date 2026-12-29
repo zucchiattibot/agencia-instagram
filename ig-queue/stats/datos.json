@@ -2067,26 +2067,26 @@
     "18003954539825782": {
       "t": "2026-12-28T10:16:26+0000",
       "tipo": "VIDEO",
-      "a": 128,
-      "v": 146
+      "a": 132,
+      "v": 150
     },
     "17922930105493117": {
       "t": "2026-12-28T12:55:14+0000",
       "tipo": "IMAGE",
-      "a": 120,
-      "v": 134
+      "a": 122,
+      "v": 136
     },
     "18084478862412346": {
       "t": "2026-12-28T20:01:45+0000",
       "tipo": "IMAGE",
-      "a": 89,
-      "v": 98
+      "a": 91,
+      "v": 100
     },
     "18143385793734000": {
       "t": "2026-12-28T23:56:14+0000",
       "tipo": "IMAGE",
-      "a": 48,
-      "v": 54
+      "a": 57,
+      "v": 68
     }
   },
   "seguidores": {
@@ -2168,7 +2168,8 @@
     "2026-12-25": 1402,
     "2026-12-26": 1401,
     "2026-12-27": 1401,
-    "2026-12-28": 1401
+    "2026-12-28": 1401,
+    "2026-12-29": 1401
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -2176,11 +2177,11 @@
     "follows_count": 677,
     "media_count": 727,
     "id": "28888466970748824",
-    "el": "2026-12-29T02:01:41.189Z"
+    "el": "2026-12-29T03:01:37.085Z"
   },
   "res30": {
     "reach": 1872,
-    "views": 21314,
+    "views": 21345,
     "profile_views": 63,
     "accounts_engaged": 68
   },
@@ -2193,8 +2194,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 53,
-      "views": 118,
+      "reach": 60,
+      "views": 132,
       "saved": 0,
       "shares": 0
     },
@@ -4084,7 +4085,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-29T02:01:45.396Z",
+  "actualizado": "2026-12-29T03:01:40.943Z",
   "aud": {
     "edad": [
       {
@@ -5035,6 +5036,10 @@
     "2026-12-27": {
       "a": 228,
       "v": 828
+    },
+    "2026-12-28": {
+      "a": 212,
+      "v": 760
     }
   }
 }

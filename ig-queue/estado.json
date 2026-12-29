@@ -1,12 +1,7 @@
 {
   "tokenRenovado": "2026-12-26T01:01:43.074Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {
-    "2026-12-28 07:15": "ok",
-    "2026-12-28 09:15": "ok",
-    "2026-12-28 17:00": "ok",
-    "2026-12-28 20:15": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -35,7 +30,7 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8"
   ],
-  "statsEl": "2026-12-29T02:01:45.396Z",
+  "statsEl": "2026-12-29T03:01:40.943Z",
   "stUltima": {
     "cuando": "2026-12-28T23:56:20.215Z",
     "franja": "20:15",
@@ -43,17 +38,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-29T02:01:39.528Z",
+    "cuando": "2026-12-29T03:01:35.017Z",
     "cola": 31,
     "enRepo": 30,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-28 08:00": "omitida",
-      "2026-12-28 15:00": "ok",
-      "2026-12-28 17:15": "omitida"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -147,25 +138,23 @@
       "mrcmy1ry8bymhwx5p-ig": "2026-12-24T17:02:20.496Z",
       "mrcmy7kizikqbrlrr-ig": "2026-12-28T20:52:09.017Z"
     },
-    "usadosDia": {
-      "mrcmy7kizikqbrlrr-ig": "2026-12-28"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-28",
+      "dia": "2026-12-29",
       "extras": [
         "15:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "3 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 22:15.",
+    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-28",
-      "h": "08:00",
-      "de": "22:15",
-      "tramo": "primera mañana"
+      "dia": "2026-12-29",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [],
     "pruebaUlt": "2026-12-28",
@@ -187,10 +176,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-28 08:00": "omitida",
-      "2026-12-28 16:45": "ok"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -292,23 +278,21 @@
       "mrcmy1ry8bymhwx5p-fb": "2026-12-24T20:58:58.494Z",
       "cmy7kqj18-fb": "2026-12-28T20:02:06.972Z"
     },
-    "usadosDia": {
-      "cmy7kqj18-fb": "2026-12-28"
-    },
+    "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-28",
+      "dia": "2026-12-29",
       "extras": [],
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:00.",
+    "infoCarga": "3 salidas hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "La Nacion",
     "prueba": {
-      "dia": "2026-12-28",
-      "h": "08:00",
-      "de": "12:00",
-      "tramo": "primera mañana"
+      "dia": "2026-12-29",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [],
     "pruebaUlt": "2026-12-28",
@@ -362,12 +346,7 @@
     "mxz6xz8oao0": "2026-12-25T00:02:36.762Z",
     "my0sr5j2xq8": "2026-12-25T11:01:49.359Z"
   },
-  "stUsadosDia": {
-    "mwfq9hkkpel": "2026-12-28",
-    "mxpzpytsmnj": "2026-12-28",
-    "mxsulzyhu84": "2026-12-28",
-    "mxtnro7a201": "2026-12-28"
-  },
+  "stUsadosDia": {},
   "autoBase": {},
   "autoPausa": {},
   "autoOptimizacionUltimoChequeo": "2026-12-23T23:02:25.889Z",
@@ -390,17 +369,12 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-09T21:02:33.776Z",
   "stPrueba": {
-    "dia": "2026-12-28",
+    "dia": "2026-12-29",
     "h": "",
     "de": "",
     "tramo": ""
   },
-  "stPruebaRec": [
-    {
-      "t": "2026-12-27T16:01:52.957Z",
-      "tramo": "mediodía"
-    }
-  ],
+  "stPruebaRec": [],
   "agendaInicial": {
     "stories/config.json": "ya-tenia",
     "feed-ig/config.json": "ya-tenia",
