@@ -1,7 +1,9 @@
 {
   "tokenRenovado": "2026-12-26T01:01:43.074Z",
   "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {},
+  "stFranjas": {
+    "2026-12-30 07:30": "ok"
+  },
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -29,20 +31,23 @@
     "mxzdqulm35d",
     "mxz6xz8oao0",
     "my0sr5j2xq8",
-    "my7pjlv6kmy"
+    "my7pjlv6kmy",
+    "my9f5496u2k"
   ],
-  "statsEl": "2026-12-30T10:01:49.362Z",
+  "statsEl": "2026-12-30T11:02:26.255Z",
   "stUltima": {
-    "cuando": "2026-12-29T23:02:00.449Z",
-    "franja": "19:45",
+    "cuando": "2026-12-30T11:02:21.075Z",
+    "franja": "07:30",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-30T10:01:44.496Z",
+    "cuando": "2026-12-30T11:01:40.926Z",
     "cola": 33,
     "enRepo": 32,
-    "pendientes": []
+    "pendientes": [
+      "07:30"
+    ]
   },
   "fdig": {
     "franjas": {},
@@ -174,7 +179,8 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
     "franjas": {},
@@ -314,10 +320,11 @@
       "2026-12-17",
       "2026-12-21",
       "2026-12-27"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "my7pjlv6kmy",
+  "stUltimaId": "my9f5496u2k",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-27T23:02:35.105Z",
@@ -345,9 +352,12 @@
     "mxzdqulm35d": "2026-12-24T20:58:19.361Z",
     "mxz6xz8oao0": "2026-12-25T00:02:36.762Z",
     "my0sr5j2xq8": "2026-12-25T11:01:49.359Z",
-    "my7pjlv6kmy": "2026-12-29T23:02:00.449Z"
+    "my7pjlv6kmy": "2026-12-29T23:02:00.449Z",
+    "my9f5496u2k": "2026-12-30T11:02:21.075Z"
   },
-  "stUsadosDia": {},
+  "stUsadosDia": {
+    "my9f5496u2k": "2026-12-30"
+  },
   "autoBase": {},
   "autoPausa": {},
   "autoOptimizacionUltimoChequeo": "2026-12-23T23:02:25.889Z",
