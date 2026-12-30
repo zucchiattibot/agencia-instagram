@@ -2091,26 +2091,26 @@
     "18145379539539424": {
       "t": "2026-12-29T11:01:50+0000",
       "tipo": "IMAGE",
-      "a": 117,
-      "v": 139
+      "a": 122,
+      "v": 147
     },
     "18139789733502700": {
       "t": "2026-12-29T12:01:47+0000",
       "tipo": "IMAGE",
-      "a": 112,
-      "v": 135
+      "a": 116,
+      "v": 142
     },
     "18129705847934209": {
       "t": "2026-12-29T20:01:47+0000",
       "tipo": "IMAGE",
-      "a": 66,
-      "v": 84
+      "a": 74,
+      "v": 100
     },
     "18150982456580910": {
       "t": "2026-12-29T23:01:53+0000",
       "tipo": "IMAGE",
-      "a": 29,
-      "v": 35
+      "a": 46,
+      "v": 53
     }
   },
   "seguidores": {
@@ -2201,13 +2201,13 @@
     "follows_count": 681,
     "media_count": 728,
     "id": "28888466970748824",
-    "el": "2026-12-30T01:02:44.416Z"
+    "el": "2026-12-30T02:01:38.974Z"
   },
   "res30": {
-    "reach": 1862,
-    "views": 21399,
-    "profile_views": 63,
-    "accounts_engaged": 68
+    "reach": 1905,
+    "views": 21507,
+    "profile_views": 64,
+    "accounts_engaged": 69
   },
   "posts": [
     {
@@ -2215,11 +2215,11 @@
       "timestamp": "2026-12-30T01:02:12+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhjbM_ts5AV/",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "caption": "¿Querés lucirte con un presente casero este fin de semana? 🍫✨ Pasá por Maipú 175, Agencia Albor, elegí los moldes de Super Repostería y armá el regalo más rico.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 0,
-      "views": 0,
+      "reach": 35,
+      "views": 90,
       "saved": 0,
       "shares": 0
     },
@@ -2232,7 +2232,7 @@
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 74,
-      "views": 178,
+      "views": 180,
       "saved": 0,
       "shares": 0
     },
@@ -4122,7 +4122,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-30T01:02:50.055Z",
+  "actualizado": "2026-12-30T02:01:45.529Z",
   "aud": {
     "edad": [
       {
