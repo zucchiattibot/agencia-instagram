@@ -2,7 +2,8 @@
   "tokenRenovado": "2026-12-26T01:01:43.074Z",
   "latido": "2026-12-11T03:01:32.312Z",
   "stFranjas": {
-    "2026-12-30 07:30": "ok"
+    "2026-12-30 07:30": "ok",
+    "2026-12-30 09:00": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -32,21 +33,22 @@
     "mxz6xz8oao0",
     "my0sr5j2xq8",
     "my7pjlv6kmy",
-    "my9f5496u2k"
+    "my9f5496u2k",
+    "my7pj34v598"
   ],
-  "statsEl": "2026-12-30T11:02:26.255Z",
+  "statsEl": "2026-12-30T12:02:02.051Z",
   "stUltima": {
-    "cuando": "2026-12-30T11:02:21.075Z",
-    "franja": "07:30",
+    "cuando": "2026-12-30T12:01:56.153Z",
+    "franja": "09:00",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-30T11:01:40.926Z",
+    "cuando": "2026-12-30T12:01:41.576Z",
     "cola": 33,
     "enRepo": 32,
     "pendientes": [
-      "07:30"
+      "09:00"
     ]
   },
   "fdig": {
@@ -324,7 +326,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "my9f5496u2k",
+  "stUltimaId": "my7pj34v598",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-27T23:02:35.105Z",
@@ -353,10 +355,12 @@
     "mxz6xz8oao0": "2026-12-25T00:02:36.762Z",
     "my0sr5j2xq8": "2026-12-25T11:01:49.359Z",
     "my7pjlv6kmy": "2026-12-29T23:02:00.449Z",
-    "my9f5496u2k": "2026-12-30T11:02:21.075Z"
+    "my9f5496u2k": "2026-12-30T11:02:21.075Z",
+    "my7pj34v598": "2026-12-30T12:01:56.153Z"
   },
   "stUsadosDia": {
-    "my9f5496u2k": "2026-12-30"
+    "my9f5496u2k": "2026-12-30",
+    "my7pj34v598": "2026-12-30"
   },
   "autoBase": {},
   "autoPausa": {},
