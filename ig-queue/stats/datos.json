@@ -2103,26 +2103,26 @@
     "18129705847934209": {
       "t": "2026-12-29T20:01:47+0000",
       "tipo": "IMAGE",
-      "a": 125,
-      "v": 151
+      "a": 126,
+      "v": 157
     },
     "18150982456580910": {
       "t": "2026-12-29T23:01:53+0000",
       "tipo": "IMAGE",
-      "a": 104,
-      "v": 113
+      "a": 108,
+      "v": 125
     },
     "18123902846003141": {
       "t": "2026-12-30T11:02:08+0000",
       "tipo": "VIDEO",
-      "a": 37,
-      "v": 39
+      "a": 47,
+      "v": 53
     },
     "18170686291496000": {
       "t": "2026-12-30T12:01:48+0000",
       "tipo": "IMAGE",
-      "a": 20,
-      "v": 23
+      "a": 30,
+      "v": 41
     }
   },
   "seguidores": {
@@ -2214,13 +2214,13 @@
     "follows_count": 680,
     "media_count": 728,
     "id": "28888466970748824",
-    "el": "2026-12-30T13:01:42.621Z"
+    "el": "2026-12-30T14:01:52.696Z"
   },
   "res30": {
     "reach": 1862,
-    "views": 21123,
+    "views": 21156,
     "profile_views": 61,
-    "accounts_engaged": 68
+    "accounts_engaged": 69
   },
   "posts": [
     {
@@ -2245,7 +2245,7 @@
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 76,
-      "views": 184,
+      "views": 185,
       "saved": 0,
       "shares": 0
     },
@@ -2271,7 +2271,7 @@
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 79,
-      "views": 117,
+      "views": 119,
       "saved": 0,
       "shares": 0
     },
@@ -4135,7 +4135,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-30T13:01:46.151Z",
+  "actualizado": "2026-12-30T14:01:56.120Z",
   "aud": {
     "edad": [
       {

@@ -36,7 +36,7 @@
     "my9f5496u2k",
     "my7pj34v598"
   ],
-  "statsEl": "2026-12-30T13:01:46.151Z",
+  "statsEl": "2026-12-30T14:01:56.120Z",
   "stUltima": {
     "cuando": "2026-12-30T12:01:56.153Z",
     "franja": "09:00",
@@ -44,13 +44,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-30T13:01:41.268Z",
+    "cuando": "2026-12-30T14:01:51.307Z",
     "cola": 33,
     "enRepo": 32,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-30 08:00": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -183,7 +185,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-30 08:00": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
