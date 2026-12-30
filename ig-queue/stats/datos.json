@@ -2109,20 +2109,26 @@
     "18150982456580910": {
       "t": "2026-12-29T23:01:53+0000",
       "tipo": "IMAGE",
-      "a": 121,
-      "v": 138
+      "a": 127,
+      "v": 145
     },
     "18123902846003141": {
       "t": "2026-12-30T11:02:08+0000",
       "tipo": "VIDEO",
-      "a": 77,
-      "v": 86
+      "a": 84,
+      "v": 94
     },
     "18170686291496000": {
       "t": "2026-12-30T12:01:48+0000",
       "tipo": "IMAGE",
-      "a": 71,
-      "v": 80
+      "a": 76,
+      "v": 87
+    },
+    "18095945918687758": {
+      "t": "2026-12-30T20:56:31+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 2
     }
   },
   "seguidores": {
@@ -2214,11 +2220,11 @@
     "follows_count": 681,
     "media_count": 728,
     "id": "28888466970748824",
-    "el": "2026-12-30T20:01:39.407Z"
+    "el": "2026-12-30T21:01:43.125Z"
   },
   "res30": {
     "reach": 1867,
-    "views": 21287,
+    "views": 21308,
     "profile_views": 61,
     "accounts_engaged": 69
   },
@@ -2270,7 +2276,7 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 81,
+      "reach": 82,
       "views": 121,
       "saved": 0,
       "shares": 0
@@ -4135,7 +4141,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-30T20:01:42.724Z",
+  "actualizado": "2026-12-30T21:01:46.082Z",
   "aud": {
     "edad": [
       {
