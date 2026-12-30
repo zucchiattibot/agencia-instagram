@@ -2091,26 +2091,26 @@
     "18145379539539424": {
       "t": "2026-12-29T11:01:50+0000",
       "tipo": "IMAGE",
-      "a": 122,
-      "v": 147
+      "a": 126,
+      "v": 151
     },
     "18139789733502700": {
       "t": "2026-12-29T12:01:47+0000",
       "tipo": "IMAGE",
-      "a": 116,
-      "v": 142
+      "a": 120,
+      "v": 145
     },
     "18129705847934209": {
       "t": "2026-12-29T20:01:47+0000",
       "tipo": "IMAGE",
-      "a": 74,
-      "v": 100
+      "a": 84,
+      "v": 105
     },
     "18150982456580910": {
       "t": "2026-12-29T23:01:53+0000",
       "tipo": "IMAGE",
-      "a": 46,
-      "v": 53
+      "a": 55,
+      "v": 63
     }
   },
   "seguidores": {
@@ -2193,7 +2193,8 @@
     "2026-12-26": 1401,
     "2026-12-27": 1401,
     "2026-12-28": 1401,
-    "2026-12-29": 1401
+    "2026-12-29": 1401,
+    "2026-12-30": 1401
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -2201,13 +2202,13 @@
     "follows_count": 681,
     "media_count": 728,
     "id": "28888466970748824",
-    "el": "2026-12-30T02:01:38.974Z"
+    "el": "2026-12-30T03:01:38.809Z"
   },
   "res30": {
-    "reach": 1905,
-    "views": 21507,
+    "reach": 1972,
+    "views": 21604,
     "profile_views": 64,
-    "accounts_engaged": 69
+    "accounts_engaged": 72
   },
   "posts": [
     {
@@ -2215,12 +2216,12 @@
       "timestamp": "2026-12-30T01:02:12+0000",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhjbM_ts5AV/",
-      "like_count": 1,
+      "like_count": 3,
       "comments_count": 0,
       "caption": "¿Querés lucirte con un presente casero este fin de semana? 🍫✨ Pasá por Maipú 175, Agencia Albor, elegí los moldes de Super Repostería y armá el regalo más rico.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 35,
-      "views": 90,
-      "saved": 0,
+      "reach": 123,
+      "views": 130,
+      "saved": 1,
       "shares": 0
     },
     {
@@ -4122,7 +4123,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-30T02:01:45.529Z",
+  "actualizado": "2026-12-30T03:01:43.055Z",
   "aud": {
     "edad": [
       {
@@ -5077,6 +5078,10 @@
     "2026-12-28": {
       "a": 212,
       "v": 760
+    },
+    "2026-12-29": {
+      "a": 285,
+      "v": 807
     }
   }
 }
