@@ -2103,26 +2103,26 @@
     "18129705847934209": {
       "t": "2026-12-29T20:01:47+0000",
       "tipo": "IMAGE",
-      "a": 134,
-      "v": 166
+      "a": 137,
+      "v": 171
     },
     "18150982456580910": {
       "t": "2026-12-29T23:01:53+0000",
       "tipo": "IMAGE",
-      "a": 115,
-      "v": 132
+      "a": 117,
+      "v": 134
     },
     "18123902846003141": {
       "t": "2026-12-30T11:02:08+0000",
       "tipo": "VIDEO",
-      "a": 61,
-      "v": 67
+      "a": 67,
+      "v": 75
     },
     "18170686291496000": {
       "t": "2026-12-30T12:01:48+0000",
       "tipo": "IMAGE",
-      "a": 52,
-      "v": 61
+      "a": 59,
+      "v": 68
     }
   },
   "seguidores": {
@@ -2211,14 +2211,14 @@
   "cuenta": {
     "username": "agenciaalbor",
     "followers_count": 1400,
-    "follows_count": 680,
+    "follows_count": 681,
     "media_count": 728,
     "id": "28888466970748824",
-    "el": "2026-12-30T16:01:51.546Z"
+    "el": "2026-12-30T17:01:41.099Z"
   },
   "res30": {
     "reach": 1867,
-    "views": 21229,
+    "views": 21250,
     "profile_views": 61,
     "accounts_engaged": 69
   },
@@ -2231,7 +2231,7 @@
       "like_count": 3,
       "comments_count": 0,
       "caption": "¿Querés lucirte con un presente casero este fin de semana? 🍫✨ Pasá por Maipú 175, Agencia Albor, elegí los moldes de Super Repostería y armá el regalo más rico.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 129,
+      "reach": 130,
       "views": 136,
       "saved": 1,
       "shares": 0
@@ -2241,11 +2241,11 @@
       "timestamp": "2026-12-28T20:52:04+0000",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DhgZz-WCSoX/",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 76,
-      "views": 185,
+      "reach": 77,
+      "views": 186,
       "saved": 0,
       "shares": 0
     },
@@ -4135,7 +4135,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-30T16:01:56.173Z",
+  "actualizado": "2026-12-30T17:01:44.334Z",
   "aud": {
     "edad": [
       {
