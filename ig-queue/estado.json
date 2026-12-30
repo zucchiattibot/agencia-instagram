@@ -36,7 +36,7 @@
     "my9f5496u2k",
     "my7pj34v598"
   ],
-  "statsEl": "2026-12-30T12:02:02.051Z",
+  "statsEl": "2026-12-30T13:01:46.151Z",
   "stUltima": {
     "cuando": "2026-12-30T12:01:56.153Z",
     "franja": "09:00",
@@ -44,12 +44,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-30T12:01:41.576Z",
+    "cuando": "2026-12-30T13:01:41.268Z",
     "cola": 33,
     "enRepo": 32,
-    "pendientes": [
-      "09:00"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {},

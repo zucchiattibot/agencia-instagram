@@ -2103,26 +2103,26 @@
     "18129705847934209": {
       "t": "2026-12-29T20:01:47+0000",
       "tipo": "IMAGE",
-      "a": 118,
-      "v": 144
+      "a": 125,
+      "v": 151
     },
     "18150982456580910": {
       "t": "2026-12-29T23:01:53+0000",
       "tipo": "IMAGE",
-      "a": 97,
-      "v": 109
+      "a": 104,
+      "v": 113
     },
     "18123902846003141": {
       "t": "2026-12-30T11:02:08+0000",
       "tipo": "VIDEO",
-      "a": 16,
-      "v": 29
+      "a": 37,
+      "v": 39
     },
     "18170686291496000": {
       "t": "2026-12-30T12:01:48+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 20,
+      "v": 23
     }
   },
   "seguidores": {
@@ -2206,19 +2206,19 @@
     "2026-12-27": 1401,
     "2026-12-28": 1401,
     "2026-12-29": 1401,
-    "2026-12-30": 1401
+    "2026-12-30": 1400
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1401,
-    "follows_count": 681,
+    "followers_count": 1400,
+    "follows_count": 680,
     "media_count": 728,
     "id": "28888466970748824",
-    "el": "2026-12-30T12:01:57.405Z"
+    "el": "2026-12-30T13:01:42.621Z"
   },
   "res30": {
     "reach": 1862,
-    "views": 21060,
+    "views": 21123,
     "profile_views": 61,
     "accounts_engaged": 68
   },
@@ -2271,7 +2271,7 @@
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 79,
-      "views": 116,
+      "views": 117,
       "saved": 0,
       "shares": 0
     },
@@ -4135,7 +4135,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-30T12:02:02.051Z",
+  "actualizado": "2026-12-30T13:01:46.151Z",
   "aud": {
     "edad": [
       {
