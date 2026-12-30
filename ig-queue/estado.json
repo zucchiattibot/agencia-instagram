@@ -4,7 +4,8 @@
   "stFranjas": {
     "2026-12-30 07:30": "ok",
     "2026-12-30 09:00": "ok",
-    "2026-12-30 17:45": "ok"
+    "2026-12-30 17:45": "ok",
+    "2026-12-30 19:45": "ok"
   },
   "stUsados": [
     "mvig7p62n3p",
@@ -36,20 +37,23 @@
     "my7pjlv6kmy",
     "my9f5496u2k",
     "my7pj34v598",
-    "my7piwdrt1i"
+    "my7piwdrt1i",
+    "my7pip1q0ei"
   ],
-  "statsEl": "2026-12-30T22:01:54.825Z",
+  "statsEl": "2026-12-30T23:02:02.061Z",
   "stUltima": {
-    "cuando": "2026-12-30T20:56:40.216Z",
-    "franja": "17:45",
+    "cuando": "2026-12-30T23:01:57.350Z",
+    "franja": "19:45",
     "ok": 1,
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-30T22:01:45.016Z",
+    "cuando": "2026-12-30T23:01:44.011Z",
     "cola": 33,
     "enRepo": 32,
-    "pendientes": []
+    "pendientes": [
+      "19:45"
+    ]
   },
   "fdig": {
     "franjas": {
@@ -329,7 +333,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
-  "stUltimaId": "my7piwdrt1i",
+  "stUltimaId": "my7pip1q0ei",
   "stPublicadoEn": {
     "mvzk7tbtj4y": "2026-12-23T21:03:20.534Z",
     "mwf0qmmpll8": "2026-12-27T23:02:35.105Z",
@@ -360,12 +364,14 @@
     "my7pjlv6kmy": "2026-12-29T23:02:00.449Z",
     "my9f5496u2k": "2026-12-30T11:02:21.075Z",
     "my7pj34v598": "2026-12-30T12:01:56.153Z",
-    "my7piwdrt1i": "2026-12-30T20:56:40.216Z"
+    "my7piwdrt1i": "2026-12-30T20:56:40.216Z",
+    "my7pip1q0ei": "2026-12-30T23:01:57.350Z"
   },
   "stUsadosDia": {
     "my9f5496u2k": "2026-12-30",
     "my7pj34v598": "2026-12-30",
-    "my7piwdrt1i": "2026-12-30"
+    "my7piwdrt1i": "2026-12-30",
+    "my7pip1q0ei": "2026-12-30"
   },
   "autoBase": {},
   "autoPausa": {},
