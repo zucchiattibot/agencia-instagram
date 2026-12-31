@@ -1,12 +1,7 @@
 {
   "tokenRenovado": "2026-12-26T01:01:43.074Z",
-  "latido": "2026-12-11T03:01:32.312Z",
-  "stFranjas": {
-    "2026-12-30 07:30": "ok",
-    "2026-12-30 09:00": "ok",
-    "2026-12-30 17:45": "ok",
-    "2026-12-30 19:45": "ok"
-  },
+  "latido": "2026-12-31T03:01:42.361Z",
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -40,7 +35,7 @@
     "my7piwdrt1i",
     "my7pip1q0ei"
   ],
-  "statsEl": "2026-12-31T02:01:54.624Z",
+  "statsEl": "2026-12-31T03:01:47.418Z",
   "stUltima": {
     "cuando": "2026-12-30T23:01:57.350Z",
     "franja": "19:45",
@@ -48,16 +43,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-31T02:01:50.525Z",
+    "cuando": "2026-12-31T03:01:42.401Z",
     "cola": 33,
     "enRepo": 32,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2026-12-30 08:00": "omitida",
-      "2026-12-30 18:30": "omitida"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -154,20 +146,20 @@
     "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2026-12-30",
+      "dia": "2026-12-31",
       "extras": [
-        "18:30"
+        "16:30"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "2 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:30.",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 1 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-30",
-      "h": "08:00",
-      "de": "12:30",
-      "tramo": "primera mañana"
+      "dia": "2026-12-31",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [],
     "pruebaUlt": "2026-12-30",
@@ -189,9 +181,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {
-      "2026-12-30 08:00": "omitida"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -296,29 +286,29 @@
     "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2026-12-30",
+      "dia": "2026-12-31",
       "extras": [],
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 1 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 12:00.",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 1 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de cantidad hoy: una salida menos (19:45) para comparar el alcance por publicación.",
     "ultimaProv": "Clarin",
     "prueba": {
-      "dia": "2026-12-30",
-      "h": "08:00",
-      "de": "12:00",
-      "tramo": "primera mañana"
+      "dia": "2026-12-31",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [],
     "pruebaUlt": "2026-12-30",
     "menos": {
-      "dia": "2026-12-27",
-      "ult": "2026-12-27",
-      "pos": 1,
-      "len": 2,
-      "h": "17:15"
+      "dia": "2026-12-31",
+      "ult": "2026-12-31",
+      "pos": 2,
+      "len": 3,
+      "h": "19:45"
     },
-    "menosRot": 8,
+    "menosRot": 9,
     "menosDias": [
       "2026-11-17",
       "2026-11-21",
@@ -327,9 +317,11 @@
       "2026-12-13",
       "2026-12-17",
       "2026-12-21",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-31"
     ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola.",
+    "infoMenos": "Prueba de cantidad hoy: una salida menos (19:45) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "my7pip1q0ei",
@@ -366,12 +358,7 @@
     "my7piwdrt1i": "2026-12-30T20:56:40.216Z",
     "my7pip1q0ei": "2026-12-30T23:01:57.350Z"
   },
-  "stUsadosDia": {
-    "my9f5496u2k": "2026-12-30",
-    "my7pj34v598": "2026-12-30",
-    "my7piwdrt1i": "2026-12-30",
-    "my7pip1q0ei": "2026-12-30"
-  },
+  "stUsadosDia": {},
   "autoBase": {},
   "autoPausa": {},
   "autoOptimizacionUltimoChequeo": "2026-12-31T00:02:05.138Z",
@@ -394,7 +381,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-09T21:02:33.776Z",
   "stPrueba": {
-    "dia": "2026-12-30",
+    "dia": "2026-12-31",
     "h": "",
     "de": "",
     "tramo": ""
