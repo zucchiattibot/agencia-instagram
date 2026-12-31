@@ -40,7 +40,7 @@
     "my7piwdrt1i",
     "my7pip1q0ei"
   ],
-  "statsEl": "2026-12-30T23:02:02.061Z",
+  "statsEl": "2026-12-31T00:02:05.136Z",
   "stUltima": {
     "cuando": "2026-12-30T23:01:57.350Z",
     "franja": "19:45",
@@ -48,12 +48,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-30T23:01:44.011Z",
+    "cuando": "2026-12-31T00:01:58.929Z",
     "cola": 33,
     "enRepo": 32,
-    "pendientes": [
-      "19:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -375,7 +373,7 @@
   },
   "autoBase": {},
   "autoPausa": {},
-  "autoOptimizacionUltimoChequeo": "2026-12-23T23:02:25.889Z",
+  "autoOptimizacionUltimoChequeo": "2026-12-31T00:02:05.138Z",
   "autoOptimizacionUltimoResultado": [
     {
       "red": "Instagram Feed/Reels",
@@ -435,7 +433,7 @@
   "fbFuente": {
     "fuente": "motor",
     "n": 0,
-    "revisado": "2026-12-23T23:02:25.889Z"
+    "revisado": "2026-12-31T00:02:05.138Z"
   },
   "stVueltas": 3
 }
