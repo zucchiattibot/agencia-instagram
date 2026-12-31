@@ -2127,14 +2127,14 @@
     "18095945918687758": {
       "t": "2026-12-30T20:56:31+0000",
       "tipo": "IMAGE",
-      "a": 84,
-      "v": 96
+      "a": 94,
+      "v": 109
     },
     "18114943184112336": {
       "t": "2026-12-30T23:01:50+0000",
       "tipo": "IMAGE",
-      "a": 78,
-      "v": 85
+      "a": 83,
+      "v": 91
     }
   },
   "seguidores": {
@@ -2219,19 +2219,19 @@
     "2026-12-28": 1401,
     "2026-12-29": 1401,
     "2026-12-30": 1399,
-    "2026-12-31": 1399
+    "2026-12-31": 1398
   },
   "cuenta": {
     "username": "agenciaalbor",
-    "followers_count": 1399,
+    "followers_count": 1398,
     "follows_count": 681,
     "media_count": 728,
     "id": "28888466970748824",
-    "el": "2026-12-31T12:01:50.471Z"
+    "el": "2026-12-31T13:01:40.988Z"
   },
   "res30": {
     "reach": 1857,
-    "views": 21089,
+    "views": 21112,
     "profile_views": 61,
     "accounts_engaged": 68
   },
@@ -2284,7 +2284,7 @@
       "comments_count": 0,
       "caption": "Hacer barritas dulces, budines o snacks caseros sin renegar con que se peguen ahora es más fácil con este molde de silicona con estructura rígida 🧁 Lo encontrás en Maipú 175, Agencia Albor. Escribinos un mensaje para encargar el tuyo 📲\n\nTambién realizamos entregas en consignación. Lo que no se vende, se devuelve. Escribinos.\n\n#reposteria #superreposteria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 84,
-      "views": 126,
+      "views": 127,
       "saved": 0,
       "shares": 0
     },
@@ -4148,7 +4148,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-31T12:01:53.932Z",
+  "actualizado": "2026-12-31T13:01:44.745Z",
   "aud": {
     "edad": [
       {
