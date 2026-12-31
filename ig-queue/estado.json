@@ -38,7 +38,7 @@
     "my7pip1q0ei",
     "my9e4q1cnd8"
   ],
-  "statsEl": "2026-12-31T21:02:39.031Z",
+  "statsEl": "2026-12-31T22:01:45.189Z",
   "stUltima": {
     "cuando": "2026-12-31T21:02:35.005Z",
     "franja": "17:15",
@@ -46,12 +46,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-31T21:01:35.440Z",
+    "cuando": "2026-12-31T22:01:39.953Z",
     "cola": 33,
     "enRepo": 32,
-    "pendientes": [
-      "17:15"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
@@ -335,8 +333,8 @@
       "2026-12-27",
       "2026-12-31"
     ],
-    "infoMenos": "Prueba de cantidad hoy: una salida menos (19:45) para comparar el alcance por publicación.",
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola.",
+    "infoMenos": "Prueba de cantidad hoy: una salida menos (19:45) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",
   "stUltimaId": "my9e4q1cnd8",
