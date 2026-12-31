@@ -35,7 +35,7 @@
     "my7piwdrt1i",
     "my7pip1q0ei"
   ],
-  "statsEl": "2026-12-31T19:01:53.562Z",
+  "statsEl": "2026-12-31T20:01:49.787Z",
   "stUltima": {
     "cuando": "2026-12-30T23:01:57.350Z",
     "franja": "19:45",
@@ -43,7 +43,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-31T19:01:49.108Z",
+    "cuando": "2026-12-31T20:01:44.959Z",
     "cola": 33,
     "enRepo": 32,
     "pendientes": []
@@ -183,7 +183,8 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-28"
-    ]
+    ],
+    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
     "franjas": {
