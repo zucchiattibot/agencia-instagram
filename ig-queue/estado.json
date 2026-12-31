@@ -35,7 +35,7 @@
     "my7piwdrt1i",
     "my7pip1q0ei"
   ],
-  "statsEl": "2026-12-31T14:01:42.606Z",
+  "statsEl": "2026-12-31T15:02:14.568Z",
   "stUltima": {
     "cuando": "2026-12-30T23:01:57.350Z",
     "franja": "19:45",
@@ -43,7 +43,7 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2026-12-31T14:01:39.515Z",
+    "cuando": "2026-12-31T15:01:40.968Z",
     "cola": 33,
     "enRepo": 32,
     "pendientes": []
@@ -181,7 +181,9 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {},
+    "franjas": {
+      "2026-12-31 12:00": "ok"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -244,11 +246,12 @@
       "mrcmy07dwfgt0gjd2-fb",
       "mrcmy1ry8bymhwx5p-fb",
       "cmy7kqj18-fb",
-      "mrcmy9e43nk4s42i1-fb"
+      "mrcmy9e43nk4s42i1-fb",
+      "mrcmy9ecbwhqu25wm-fb"
     ],
     "ultima": {
-      "cuando": "2026-12-30T01:02:42.150Z",
-      "franja": "20:15",
+      "cuando": "2026-12-31T15:02:07.689Z",
+      "franja": "12:00",
       "ok": 1,
       "fallos": 0
     },
@@ -281,9 +284,12 @@
       "mrcmy07dwfgt0gjd2-fb": "2026-12-23T15:01:44.532Z",
       "mrcmy1ry8bymhwx5p-fb": "2026-12-24T20:58:58.494Z",
       "cmy7kqj18-fb": "2026-12-28T20:02:06.972Z",
-      "mrcmy9e43nk4s42i1-fb": "2026-12-30T01:02:42.148Z"
+      "mrcmy9e43nk4s42i1-fb": "2026-12-30T01:02:42.148Z",
+      "mrcmy9ecbwhqu25wm-fb": "2026-12-31T15:02:07.688Z"
     },
-    "usadosDia": {},
+    "usadosDia": {
+      "mrcmy9ecbwhqu25wm-fb": "2026-12-31"
+    },
     "carga": {
       "nivel": 0,
       "dia": "2026-12-31",
@@ -292,7 +298,7 @@
       "cambio": "2026-11-27"
     },
     "infoCarga": "2 salidas hoy, separadas al menos 2 h; 1 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de cantidad hoy: una salida menos (19:45) para comparar el alcance por publicación.",
-    "ultimaProv": "Clarin",
+    "ultimaProv": "La Nacion",
     "prueba": {
       "dia": "2026-12-31",
       "h": "",
@@ -320,7 +326,6 @@
       "2026-12-27",
       "2026-12-31"
     ],
-    "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola.",
     "infoMenos": "Prueba de cantidad hoy: una salida menos (19:45) para comparar el alcance por publicación."
   },
   "errorStats": "facebook: Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (código 10)",

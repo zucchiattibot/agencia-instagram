@@ -2127,14 +2127,14 @@
     "18095945918687758": {
       "t": "2026-12-30T20:56:31+0000",
       "tipo": "IMAGE",
-      "a": 100,
-      "v": 114
+      "a": 107,
+      "v": 119
     },
     "18114943184112336": {
       "t": "2026-12-30T23:01:50+0000",
       "tipo": "IMAGE",
-      "a": 92,
-      "v": 100
+      "a": 98,
+      "v": 105
     }
   },
   "seguidores": {
@@ -2227,11 +2227,11 @@
     "follows_count": 681,
     "media_count": 728,
     "id": "28888466970748824",
-    "el": "2026-12-31T14:01:40.094Z"
+    "el": "2026-12-31T15:02:08.782Z"
   },
   "res30": {
-    "reach": 1857,
-    "views": 21129,
+    "reach": 1860,
+    "views": 21144,
     "profile_views": 61,
     "accounts_engaged": 68
   },
@@ -4148,7 +4148,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-31T14:01:42.606Z",
+  "actualizado": "2026-12-31T15:02:14.568Z",
   "aud": {
     "edad": [
       {
@@ -4212,7 +4212,7 @@
           "18-24",
           "M"
         ],
-        "v": 16
+        "v": 15
       },
       {
         "d": [
@@ -4308,12 +4308,6 @@
       },
       {
         "d": [
-          "Monteros, Tucuman"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Trenque Lauquen, Buenos Aires"
         ],
         "v": 2
@@ -4344,12 +4338,6 @@
       },
       {
         "d": [
-          "Junín, Mendoza"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Junín, Buenos Aires"
         ],
         "v": 2
@@ -4358,7 +4346,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 56
+        "v": 55
       },
       {
         "d": [
@@ -4374,13 +4362,7 @@
       },
       {
         "d": [
-          "Ingeniero Budge, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Formosa, Formosa"
+          "Bogotá, Distrito Especial"
         ],
         "v": 1
       },
@@ -4406,7 +4388,7 @@
         "d": [
           "Buenos Aires, Ciudad Autónoma de Buenos Aires"
         ],
-        "v": 28
+        "v": 29
       },
       {
         "d": [
@@ -4424,11 +4406,17 @@
         "d": [
           "Moctezuma, Buenos Aires"
         ],
-        "v": 18
+        "v": 16
       },
       {
         "d": [
-          "La Lucila, Buenos Aires"
+          "La Rioja, La Rioja"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Murphy, Santa Fe"
         ],
         "v": 1
       },
@@ -4452,15 +4440,21 @@
       },
       {
         "d": [
-          "Daireaux, Buenos Aires"
+          "Remedios de Escalada de San Martín, Buenos Aires"
         ],
-        "v": 2
+        "v": 1
       },
       {
         "d": [
-          "Francisco Madero, Buenos Aires"
+          "Tegucigalpa, Francisco Morazán Department"
         ],
         "v": 1
+      },
+      {
+        "d": [
+          "Daireaux, Buenos Aires"
+        ],
+        "v": 2
       },
       {
         "d": [
@@ -4478,13 +4472,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1048
-      },
-      {
-        "d": [
-          "Ituzaingó, Buenos Aires"
-        ],
-        "v": 1
+        "v": 1051
       },
       {
         "d": [
@@ -4496,11 +4484,11 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 14
+        "v": 16
       },
       {
         "d": [
-          "Garín, Buenos Aires"
+          "Arroyo Seco, Santa Fe"
         ],
         "v": 1
       },
@@ -4512,9 +4500,21 @@
       },
       {
         "d": [
+          "Florida, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Lanús, Buenos Aires"
         ],
         "v": 2
+      },
+      {
+        "d": [
+          "Patricios, Buenos Aires"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4530,25 +4530,7 @@
       },
       {
         "d": [
-          "San Gregorio, Santa Fe"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Venado Tuerto, Santa Fe"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
-          "Santo Tomé, Santa Fe"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Chos Malal, Neuquén"
         ],
         "v": 2
       },
@@ -4560,15 +4542,33 @@
       },
       {
         "d": [
+          "Chos Malal, Neuquén"
+        ],
+        "v": 2
+      },
+      {
+        "d": [
           "Rosario, Santa Fe"
         ],
         "v": 4
       },
       {
         "d": [
+          "Sáenz Peña, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "La Plata, Buenos Aires"
         ],
-        "v": 11
+        "v": 10
+      },
+      {
+        "d": [
+          "Tandil, Buenos Aires"
+        ],
+        "v": 1
       }
     ],
     "paises": [
@@ -4642,7 +4642,7 @@
         "d": [
           "AR"
         ],
-        "v": 1340
+        "v": 1339
       },
       {
         "d": [
@@ -4669,7 +4669,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-30T19:01:56.213Z"
+    "el": "2026-12-31T15:02:12.951Z"
   },
   "dias": {
     "2026-10-11": {
