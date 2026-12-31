@@ -2127,14 +2127,14 @@
     "18095945918687758": {
       "t": "2026-12-30T20:56:31+0000",
       "tipo": "IMAGE",
-      "a": 108,
-      "v": 120
+      "a": 112,
+      "v": 124
     },
     "18114943184112336": {
       "t": "2026-12-30T23:01:50+0000",
       "tipo": "IMAGE",
-      "a": 100,
-      "v": 106
+      "a": 102,
+      "v": 108
     }
   },
   "seguidores": {
@@ -2225,17 +2225,30 @@
     "username": "agenciaalbor",
     "followers_count": 1398,
     "follows_count": 681,
-    "media_count": 728,
+    "media_count": 729,
     "id": "28888466970748824",
-    "el": "2026-12-31T16:01:42.854Z"
+    "el": "2026-12-31T17:02:08.999Z"
   },
   "res30": {
     "reach": 1860,
-    "views": 21147,
+    "views": 21156,
     "profile_views": 61,
     "accounts_engaged": 68
   },
   "posts": [
+    {
+      "id": "18057463616601560",
+      "timestamp": "2026-12-31T17:02:01+0000",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dhnt2avptyJ/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption": "Imposible no acordarse de esa época en la que cada disco era un ritual y los recitales te dejaban afónico. 🎵 Te esperamos en Maipú 175, Agencia Albor.\nComentá VIEJASLOCAS para encargarlo\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "17919692541592280",
       "timestamp": "2026-12-30T01:02:12+0000",
@@ -2257,8 +2270,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 78,
-      "views": 194,
+      "reach": 79,
+      "views": 195,
       "saved": 0,
       "shares": 0
     },
@@ -2270,8 +2283,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "Si todavía te acordás de cuando gritabas «¡Yo tengo el poder!» frente a la tele, esta colección te va a volar la peluca. ⚡\nYa podés pasar por Maipú 175, Agencia Albor, para conseguir la primera entrega de Masters of the Universe con He-Man y su fascículo a solo $34.990. 🗡️\n¿A qué villano de Eternia estabas esperando coleccionar primero?\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 67,
-      "views": 83,
+      "reach": 68,
+      "views": 84,
       "saved": 0,
       "shares": 1
     },
@@ -4148,7 +4161,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-31T16:01:45.679Z",
+  "actualizado": "2026-12-31T17:02:14.124Z",
   "aud": {
     "edad": [
       {
