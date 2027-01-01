@@ -40,7 +40,7 @@
     "my7pip1q0ei",
     "my9e4q1cnd8"
   ],
-  "statsEl": "2027-01-01T21:02:08.677Z",
+  "statsEl": "2027-01-01T22:01:35.348Z",
   "stUltima": {
     "cuando": "2027-01-01T21:02:01.604Z",
     "franja": "17:45",
@@ -48,12 +48,10 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2027-01-01T21:01:43.355Z",
+    "cuando": "2027-01-01T22:01:32.415Z",
     "cola": 33,
     "enRepo": 32,
-    "pendientes": [
-      "17:45"
-    ]
+    "pendientes": []
   },
   "fdig": {
     "franjas": {
