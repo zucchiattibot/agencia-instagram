@@ -2139,14 +2139,14 @@
     "18097539143211963": {
       "t": "2026-12-31T21:01:59+0000",
       "tipo": "VIDEO",
-      "a": 42,
-      "v": 50
+      "a": 48,
+      "v": 59
     },
     "17987924066987772": {
       "t": "2027-01-01T00:01:48+0000",
       "tipo": "IMAGE",
-      "a": 0,
-      "v": 0
+      "a": 9,
+      "v": 15
     }
   },
   "seguidores": {
@@ -2239,13 +2239,13 @@
     "follows_count": 681,
     "media_count": 729,
     "id": "28888466970748824",
-    "el": "2027-01-01T00:01:56.623Z"
+    "el": "2027-01-01T01:01:41.950Z"
   },
   "res30": {
     "reach": 1862,
-    "views": 21266,
+    "views": 21285,
     "profile_views": 61,
-    "accounts_engaged": 68
+    "accounts_engaged": 69
   },
   "posts": [
     {
@@ -2269,7 +2269,7 @@
       "like_count": 3,
       "comments_count": 0,
       "caption": "¿Querés lucirte con un presente casero este fin de semana? 🍫✨ Pasá por Maipú 175, Agencia Albor, elegí los moldes de Super Repostería y armá el regalo más rico.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 131,
+      "reach": 132,
       "views": 138,
       "saved": 1,
       "shares": 0
@@ -4173,7 +4173,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2027-01-01T00:02:00.956Z",
+  "actualizado": "2027-01-01T01:01:46.461Z",
   "aud": {
     "edad": [
       {
