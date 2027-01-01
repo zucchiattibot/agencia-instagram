@@ -2139,17 +2139,23 @@
     "18097539143211963": {
       "t": "2026-12-31T21:01:59+0000",
       "tipo": "VIDEO",
-      "a": 105,
-      "v": 121
+      "a": 107,
+      "v": 126
     },
     "17987924066987772": {
       "t": "2027-01-01T00:01:48+0000",
       "tipo": "IMAGE",
-      "a": 82,
-      "v": 88
+      "a": 86,
+      "v": 94
     },
     "18352497946259991": {
       "t": "2027-01-01T11:01:44+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 7
+    },
+    "17896210380689719": {
+      "t": "2027-01-01T12:01:50+0000",
       "tipo": "IMAGE",
       "a": 0,
       "v": 0
@@ -2246,11 +2252,11 @@
     "follows_count": 681,
     "media_count": 729,
     "id": "28888466970748824",
-    "el": "2027-01-01T11:01:51.831Z"
+    "el": "2027-01-01T12:01:59.617Z"
   },
   "res30": {
     "reach": 1765,
-    "views": 20823,
+    "views": 20835,
     "profile_views": 60,
     "accounts_engaged": 62
   },
@@ -4180,7 +4186,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2027-01-01T11:01:54.764Z",
+  "actualizado": "2027-01-01T12:02:04.311Z",
   "aud": {
     "edad": [
       {
@@ -4209,7 +4215,7 @@
           "35-44",
           "F"
         ],
-        "v": 264
+        "v": 263
       },
       {
         "d": [
@@ -4293,7 +4299,7 @@
           "18-24",
           "U"
         ],
-        "v": 19
+        "v": 18
       },
       {
         "d": [
@@ -4358,13 +4364,19 @@
       },
       {
         "d": [
+          "Villa Cañás, Santa Fe"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "San Luis, San Luis"
         ],
         "v": 2
       },
       {
         "d": [
-          "Marbella, Andalusia"
+          "Tijuana, Baja California"
         ],
         "v": 1
       },
@@ -4388,13 +4400,37 @@
       },
       {
         "d": [
+          "Olivos, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
       },
       {
         "d": [
-          "Bogotá, Distrito Especial"
+          "Estanislao Severo Zeballos, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "San Isidro, Catamarca"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Longchamps, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Colonia San Bartolomé, Córdoba"
         ],
         "v": 1
       },
@@ -4424,6 +4460,12 @@
       },
       {
         "d": [
+          "Paraná, Entre Rios"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "General Belgrano, Buenos Aires"
         ],
         "v": 2
@@ -4436,21 +4478,15 @@
       },
       {
         "d": [
+          "Melincué, Santa Fe"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Moctezuma, Buenos Aires"
         ],
         "v": 16
-      },
-      {
-        "d": [
-          "La Rioja, La Rioja"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Murphy, Santa Fe"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4466,19 +4502,7 @@
       },
       {
         "d": [
-          "Villa de la Quebrada, San Luis"
-        ],
-        "v": 2
-      },
-      {
-        "d": [
-          "Remedios de Escalada de San Martín, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Tegucigalpa, Francisco Morazán Department"
+          "José C. Paz, Buenos Aires"
         ],
         "v": 1
       },
@@ -4490,12 +4514,6 @@
       },
       {
         "d": [
-          "Manuel Ocampo, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Coronel Martínez de Hoz, Buenos Aires"
         ],
         "v": 9
@@ -4504,7 +4522,7 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1051
+        "v": 1049
       },
       {
         "d": [
@@ -4516,11 +4534,11 @@
         "d": [
           "Pehuajó, Buenos Aires"
         ],
-        "v": 16
+        "v": 15
       },
       {
         "d": [
-          "Arroyo Seco, Santa Fe"
+          "Garín, Buenos Aires"
         ],
         "v": 1
       },
@@ -4532,21 +4550,9 @@
       },
       {
         "d": [
-          "Florida, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Lanús, Buenos Aires"
         ],
         "v": 2
-      },
-      {
-        "d": [
-          "Patricios, Buenos Aires"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4562,13 +4568,19 @@
       },
       {
         "d": [
-          "Venado Tuerto, Santa Fe"
+          "Ayacucho, Buenos Aires"
         ],
-        "v": 2
+        "v": 1
       },
       {
         "d": [
-          "Bragado, Buenos Aires"
+          "San Gregorio, Santa Fe"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Venado Tuerto, Santa Fe"
         ],
         "v": 2
       },
@@ -4580,27 +4592,21 @@
       },
       {
         "d": [
+          "Bragado, Buenos Aires"
+        ],
+        "v": 2
+      },
+      {
+        "d": [
           "Rosario, Santa Fe"
         ],
         "v": 4
       },
       {
         "d": [
-          "Sáenz Peña, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "La Plata, Buenos Aires"
         ],
         "v": 10
-      },
-      {
-        "d": [
-          "Tandil, Buenos Aires"
-        ],
-        "v": 1
       }
     ],
     "paises": [
@@ -4674,7 +4680,7 @@
         "d": [
           "AR"
         ],
-        "v": 1339
+        "v": 1337
       },
       {
         "d": [
@@ -4701,7 +4707,7 @@
         "v": 2
       }
     ],
-    "el": "2026-12-31T15:02:12.951Z"
+    "el": "2027-01-01T12:02:02.827Z"
   },
   "dias": {
     "2026-10-11": {
