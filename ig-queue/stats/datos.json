@@ -2139,26 +2139,26 @@
     "18097539143211963": {
       "t": "2026-12-31T21:01:59+0000",
       "tipo": "VIDEO",
-      "a": 133,
-      "v": 156
+      "a": 140,
+      "v": 161
     },
     "17987924066987772": {
       "t": "2027-01-01T00:01:48+0000",
       "tipo": "IMAGE",
-      "a": 120,
-      "v": 138
+      "a": 126,
+      "v": 142
     },
     "18352497946259991": {
       "t": "2027-01-01T11:01:44+0000",
       "tipo": "IMAGE",
-      "a": 78,
-      "v": 93
+      "a": 91,
+      "v": 104
     },
     "17896210380689719": {
       "t": "2027-01-01T12:01:50+0000",
       "tipo": "IMAGE",
-      "a": 67,
-      "v": 81
+      "a": 81,
+      "v": 91
     }
   },
   "seguidores": {
@@ -2252,11 +2252,11 @@
     "follows_count": 681,
     "media_count": 729,
     "id": "28888466970748824",
-    "el": "2027-01-01T17:01:41.461Z"
+    "el": "2027-01-01T18:01:41.365Z"
   },
   "res30": {
-    "reach": 1765,
-    "views": 21077,
+    "reach": 1770,
+    "views": 21125,
     "profile_views": 60,
     "accounts_engaged": 62
   },
@@ -2269,8 +2269,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible no acordarse de esa época en la que cada disco era un ritual y los recitales te dejaban afónico. 🎵 Te esperamos en Maipú 175, Agencia Albor.\nComentá VIEJASLOCAS para encargarlo\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 18,
-      "views": 33,
+      "reach": 19,
+      "views": 34,
       "saved": 0,
       "shares": 0
     },
@@ -2283,7 +2283,7 @@
       "comments_count": 0,
       "caption": "¿Querés lucirte con un presente casero este fin de semana? 🍫✨ Pasá por Maipú 175, Agencia Albor, elegí los moldes de Super Repostería y armá el regalo más rico.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 133,
-      "views": 139,
+      "views": 140,
       "saved": 1,
       "shares": 0
     },
@@ -4186,7 +4186,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2027-01-01T17:01:45.589Z",
+  "actualizado": "2027-01-01T18:01:47.538Z",
   "aud": {
     "edad": [
       {
