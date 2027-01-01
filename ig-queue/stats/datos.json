@@ -2139,26 +2139,26 @@
     "18097539143211963": {
       "t": "2026-12-31T21:01:59+0000",
       "tipo": "VIDEO",
-      "a": 122,
-      "v": 141
+      "a": 128,
+      "v": 147
     },
     "17987924066987772": {
       "t": "2027-01-01T00:01:48+0000",
       "tipo": "IMAGE",
-      "a": 105,
-      "v": 121
+      "a": 115,
+      "v": 129
     },
     "18352497946259991": {
       "t": "2027-01-01T11:01:44+0000",
       "tipo": "IMAGE",
-      "a": 48,
-      "v": 66
+      "a": 65,
+      "v": 79
     },
     "17896210380689719": {
       "t": "2027-01-01T12:01:50+0000",
       "tipo": "IMAGE",
-      "a": 44,
-      "v": 58
+      "a": 56,
+      "v": 68
     }
   },
   "seguidores": {
@@ -2252,11 +2252,11 @@
     "follows_count": 681,
     "media_count": 729,
     "id": "28888466970748824",
-    "el": "2027-01-01T15:01:43.815Z"
+    "el": "2027-01-01T16:01:38.743Z"
   },
   "res30": {
     "reach": 1765,
-    "views": 20981,
+    "views": 21042,
     "profile_views": 60,
     "accounts_engaged": 62
   },
@@ -2269,8 +2269,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible no acordarse de esa época en la que cada disco era un ritual y los recitales te dejaban afónico. 🎵 Te esperamos en Maipú 175, Agencia Albor.\nComentá VIEJASLOCAS para encargarlo\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 16,
-      "views": 31,
+      "reach": 18,
+      "views": 33,
       "saved": 0,
       "shares": 0
     },
@@ -2283,7 +2283,7 @@
       "comments_count": 0,
       "caption": "¿Querés lucirte con un presente casero este fin de semana? 🍫✨ Pasá por Maipú 175, Agencia Albor, elegí los moldes de Super Repostería y armá el regalo más rico.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 132,
-      "views": 138,
+      "views": 139,
       "saved": 1,
       "shares": 0
     },
@@ -2295,8 +2295,8 @@
       "like_count": 1,
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 81,
-      "views": 200,
+      "reach": 83,
+      "views": 201,
       "saved": 0,
       "shares": 0
     },
@@ -4186,7 +4186,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2027-01-01T15:01:47.224Z",
+  "actualizado": "2027-01-01T16:01:41.137Z",
   "aud": {
     "edad": [
       {
