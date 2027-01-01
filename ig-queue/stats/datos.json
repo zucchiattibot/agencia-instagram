@@ -2139,14 +2139,14 @@
     "18097539143211963": {
       "t": "2026-12-31T21:01:59+0000",
       "tipo": "VIDEO",
-      "a": 55,
-      "v": 67
+      "a": 60,
+      "v": 71
     },
     "17987924066987772": {
       "t": "2027-01-01T00:01:48+0000",
       "tipo": "IMAGE",
-      "a": 25,
-      "v": 30
+      "a": 34,
+      "v": 37
     }
   },
   "seguidores": {
@@ -2231,7 +2231,8 @@
     "2026-12-28": 1401,
     "2026-12-29": 1401,
     "2026-12-30": 1399,
-    "2026-12-31": 1398
+    "2026-12-31": 1398,
+    "2027-01-01": 1398
   },
   "cuenta": {
     "username": "agenciaalbor",
@@ -2239,11 +2240,11 @@
     "follows_count": 681,
     "media_count": 729,
     "id": "28888466970748824",
-    "el": "2027-01-01T02:01:35.885Z"
+    "el": "2027-01-01T03:01:52.580Z"
   },
   "res30": {
     "reach": 1862,
-    "views": 21312,
+    "views": 21328,
     "profile_views": 61,
     "accounts_engaged": 69
   },
@@ -2256,8 +2257,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible no acordarse de esa época en la que cada disco era un ritual y los recitales te dejaban afónico. 🎵 Te esperamos en Maipú 175, Agencia Albor.\nComentá VIEJASLOCAS para encargarlo\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 11,
-      "views": 19,
+      "reach": 12,
+      "views": 20,
       "saved": 0,
       "shares": 0
     },
@@ -2283,7 +2284,7 @@
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 80,
-      "views": 196,
+      "views": 197,
       "saved": 0,
       "shares": 0
     },
@@ -4173,7 +4174,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2027-01-01T02:01:39.855Z",
+  "actualizado": "2027-01-01T03:01:55.491Z",
   "aud": {
     "edad": [
       {
@@ -5136,6 +5137,10 @@
     "2026-12-30": {
       "a": 152,
       "v": 533
+    },
+    "2026-12-31": {
+      "a": 118,
+      "v": 270
     }
   }
 }
