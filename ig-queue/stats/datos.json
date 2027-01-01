@@ -2139,8 +2139,14 @@
     "18097539143211963": {
       "t": "2026-12-31T21:01:59+0000",
       "tipo": "VIDEO",
-      "a": 27,
-      "v": 34
+      "a": 42,
+      "v": 50
+    },
+    "17987924066987772": {
+      "t": "2027-01-01T00:01:48+0000",
+      "tipo": "IMAGE",
+      "a": 0,
+      "v": 0
     }
   },
   "seguidores": {
@@ -2233,11 +2239,11 @@
     "follows_count": 681,
     "media_count": 729,
     "id": "28888466970748824",
-    "el": "2026-12-31T23:01:47.794Z"
+    "el": "2027-01-01T00:01:56.623Z"
   },
   "res30": {
     "reach": 1862,
-    "views": 21246,
+    "views": 21266,
     "profile_views": 61,
     "accounts_engaged": 68
   },
@@ -2250,8 +2256,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible no acordarse de esa época en la que cada disco era un ritual y los recitales te dejaban afónico. 🎵 Te esperamos en Maipú 175, Agencia Albor.\nComentá VIEJASLOCAS para encargarlo\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 10,
-      "views": 18,
+      "reach": 11,
+      "views": 19,
       "saved": 0,
       "shares": 0
     },
@@ -2264,7 +2270,7 @@
       "comments_count": 0,
       "caption": "¿Querés lucirte con un presente casero este fin de semana? 🍫✨ Pasá por Maipú 175, Agencia Albor, elegí los moldes de Super Repostería y armá el regalo más rico.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 131,
-      "views": 137,
+      "views": 138,
       "saved": 1,
       "shares": 0
     },
@@ -2277,7 +2283,7 @@
       "comments_count": 0,
       "caption": "¿La tía hace la tarta de la familia o la abuela investiga el misterio del alfajor desaparecido? 🥧🕵️‍♀️\n\nMirá todas las páginas del cuaderno de Hello Kitty deslizando el carrusel; gran lanzamiento el 5 de enero 🎀✨\n\nReservalo en Maipú 175, Agencia Albor.\n\nTambién hacemos ventas por mayor: consultá por cantidades y precios.\n\n#sanrio #papeleria #carloscasares\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
       "reach": 80,
-      "views": 195,
+      "views": 196,
       "saved": 0,
       "shares": 0
     },
@@ -4167,7 +4173,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2026-12-31T23:01:52.225Z",
+  "actualizado": "2027-01-01T00:02:00.956Z",
   "aud": {
     "edad": [
       {
