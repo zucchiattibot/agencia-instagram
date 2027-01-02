@@ -2151,26 +2151,26 @@
     "18352497946259991": {
       "t": "2027-01-01T11:01:44+0000",
       "tipo": "IMAGE",
-      "a": 143,
-      "v": 158
+      "a": 146,
+      "v": 161
     },
     "17896210380689719": {
       "t": "2027-01-01T12:01:50+0000",
       "tipo": "IMAGE",
-      "a": 130,
-      "v": 147
+      "a": 133,
+      "v": 150
     },
     "18463374172122660": {
       "t": "2027-01-01T21:01:50+0000",
       "tipo": "IMAGE",
-      "a": 91,
-      "v": 96
+      "a": 95,
+      "v": 100
     },
     "18404168248161758": {
       "t": "2027-01-01T23:02:15+0000",
       "tipo": "VIDEO",
-      "a": 76,
-      "v": 81
+      "a": 80,
+      "v": 85
     }
   },
   "seguidores": {
@@ -2265,13 +2265,13 @@
     "follows_count": 681,
     "media_count": 729,
     "id": "28888466970748824",
-    "el": "2027-01-02T05:01:56.711Z"
+    "el": "2027-01-02T06:01:35.621Z"
   },
   "res30": {
     "reach": 1772,
-    "views": 21481,
+    "views": 21498,
     "profile_views": 60,
-    "accounts_engaged": 62
+    "accounts_engaged": 63
   },
   "posts": [
     {
@@ -2295,7 +2295,7 @@
       "like_count": 4,
       "comments_count": 0,
       "caption": "¿Querés lucirte con un presente casero este fin de semana? 🍫✨ Pasá por Maipú 175, Agencia Albor, elegí los moldes de Super Repostería y armá el regalo más rico.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 134,
+      "reach": 135,
       "views": 142,
       "saved": 1,
       "shares": 0
@@ -4199,7 +4199,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2027-01-02T05:02:00.237Z",
+  "actualizado": "2027-01-02T06:01:39.695Z",
   "aud": {
     "edad": [
       {
