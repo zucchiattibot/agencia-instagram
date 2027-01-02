@@ -38,7 +38,7 @@
     "my7pip1q0ei",
     "my9e4q1cnd8"
   ],
-  "statsEl": "2027-01-02T16:01:40.979Z",
+  "statsEl": "2027-01-02T17:01:35.002Z",
   "stUltima": {
     "cuando": "2027-01-02T13:02:37.291Z",
     "franja": "09:30",
@@ -46,13 +46,15 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2027-01-02T16:01:35.178Z",
+    "cuando": "2027-01-02T17:01:30.530Z",
     "cola": 33,
     "enRepo": 32,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {},
+    "franjas": {
+      "2027-01-02 10:30": "omitida"
+    },
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -255,7 +257,6 @@
       "fallos": 0
     },
     "publicadoEn": {
-      "mrcmx59d9t703zbd4-fb": "2026-12-03T16:02:01.838Z",
       "mrcmx9f0yuuxbk99j-fb": "2026-12-05T01:01:39.041Z",
       "mrcmxajt9pfm82sw8-fb": "2026-12-06T20:01:48.430Z",
       "mrcmx96gkh1g5ui5e-fb": "2026-12-07T16:01:58.190Z",
