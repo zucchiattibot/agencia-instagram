@@ -2169,8 +2169,8 @@
     "18404168248161758": {
       "t": "2027-01-01T23:02:15+0000",
       "tipo": "VIDEO",
-      "a": 81,
-      "v": 86
+      "a": 82,
+      "v": 87
     }
   },
   "seguidores": {
@@ -2265,11 +2265,11 @@
     "follows_count": 681,
     "media_count": 729,
     "id": "28888466970748824",
-    "el": "2027-01-02T08:01:45.389Z"
+    "el": "2027-01-02T09:01:33.281Z"
   },
   "res30": {
     "reach": 1682,
-    "views": 21040,
+    "views": 21041,
     "profile_views": 56,
     "accounts_engaged": 60
   },
@@ -4199,7 +4199,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2027-01-02T08:01:48.941Z",
+  "actualizado": "2027-01-02T09:01:35.941Z",
   "aud": {
     "edad": [
       {
@@ -4389,12 +4389,6 @@
       },
       {
         "d": [
-          "Tijuana, Baja California"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Junín, Buenos Aires"
         ],
         "v": 2
@@ -4403,7 +4397,7 @@
         "d": [
           "C. Casares, Buenos Aires"
         ],
-        "v": 55
+        "v": 57
       },
       {
         "d": [
@@ -4413,45 +4407,27 @@
       },
       {
         "d": [
-          "Olivos, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "9 de Julio, Buenos Aires"
         ],
         "v": 9
       },
       {
         "d": [
-          "Estanislao Severo Zeballos, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "San Isidro, Catamarca"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Longchamps, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "Colonia San Bartolomé, Córdoba"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Luján, Buenos Aires"
         ],
         "v": 3
+      },
+      {
+        "d": [
+          "David, Chiriquí Province"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "La Carlota, Córdoba"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4470,12 +4446,6 @@
           "Buenos Aires, Ciudad Autónoma de Buenos Aires"
         ],
         "v": 29
-      },
-      {
-        "d": [
-          "Paraná, Entre Rios"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4503,9 +4473,21 @@
       },
       {
         "d": [
+          "Murphy, Santa Fe"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Quiroga, Buenos Aires"
         ],
         "v": 3
+      },
+      {
+        "d": [
+          "Panama City, Panamá Province"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4515,7 +4497,19 @@
       },
       {
         "d": [
-          "José C. Paz, Buenos Aires"
+          "Gorina, Buenos Aires"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Villa de la Quebrada, San Luis"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
+          "Timon, Maranhão"
         ],
         "v": 1
       },
@@ -4527,6 +4521,12 @@
       },
       {
         "d": [
+          "Aarhus, Central Denmark Region"
+        ],
+        "v": 1
+      },
+      {
+        "d": [
           "Coronel Martínez de Hoz, Buenos Aires"
         ],
         "v": 9
@@ -4535,7 +4535,13 @@
         "d": [
           "Carlos Casares, Buenos Aires"
         ],
-        "v": 1049
+        "v": 1048
+      },
+      {
+        "d": [
+          "Salta, Salta"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4551,15 +4557,15 @@
       },
       {
         "d": [
-          "Garín, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
           "Santiago, Santiago Metropolitan Region"
         ],
         "v": 5
+      },
+      {
+        "d": [
+          "Florida, Buenos Aires"
+        ],
+        "v": 2
       },
       {
         "d": [
@@ -4578,18 +4584,6 @@
           "San Carlos de Bolívar, Buenos Aires"
         ],
         "v": 9
-      },
-      {
-        "d": [
-          "Ayacucho, Buenos Aires"
-        ],
-        "v": 1
-      },
-      {
-        "d": [
-          "San Gregorio, Santa Fe"
-        ],
-        "v": 1
       },
       {
         "d": [
@@ -4614,6 +4608,12 @@
           "Rosario, Santa Fe"
         ],
         "v": 4
+      },
+      {
+        "d": [
+          "Los Cóndores, Córdoba"
+        ],
+        "v": 1
       },
       {
         "d": [
@@ -4720,7 +4720,7 @@
         "v": 2
       }
     ],
-    "el": "2027-01-01T12:02:02.827Z"
+    "el": "2027-01-02T09:01:34.707Z"
   },
   "dias": {
     "2026-10-11": {
