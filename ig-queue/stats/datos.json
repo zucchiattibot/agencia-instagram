@@ -2163,20 +2163,20 @@
     "18463374172122660": {
       "t": "2027-01-01T21:01:50+0000",
       "tipo": "IMAGE",
-      "a": 125,
-      "v": 136
+      "a": 139,
+      "v": 147
     },
     "18404168248161758": {
       "t": "2027-01-01T23:02:15+0000",
       "tipo": "VIDEO",
-      "a": 112,
-      "v": 119
+      "a": 122,
+      "v": 129
     },
     "18045435269892788": {
       "t": "2027-01-02T13:02:01+0000",
       "tipo": "VIDEO",
-      "a": 17,
-      "v": 27
+      "a": 38,
+      "v": 55
     }
   },
   "seguidores": {
@@ -2271,11 +2271,11 @@
     "follows_count": 681,
     "media_count": 729,
     "id": "28888466970748824",
-    "el": "2027-01-02T14:01:37.156Z"
+    "el": "2027-01-02T15:01:35.721Z"
   },
   "res30": {
     "reach": 1684,
-    "views": 21143,
+    "views": 21198,
     "profile_views": 57,
     "accounts_engaged": 60
   },
@@ -2288,8 +2288,8 @@
       "like_count": 0,
       "comments_count": 0,
       "caption": "Imposible no acordarse de esa época en la que cada disco era un ritual y los recitales te dejaban afónico. 🎵 Te esperamos en Maipú 175, Agencia Albor.\nComentá VIEJASLOCAS para encargarlo\n\n¿Tenés kiosco o comercio? Trabajamos en consignación: te dejamos los títulos y lo que no vendés se devuelve.\n\n📲 WhatsApp: 2395 41-7834\n🔗 Link directo en la bio",
-      "reach": 22,
-      "views": 40,
+      "reach": 23,
+      "views": 41,
       "saved": 0,
       "shares": 0
     },
@@ -4205,7 +4205,7 @@
       "shares": 0
     }
   ],
-  "actualizado": "2027-01-02T14:01:40.927Z",
+  "actualizado": "2027-01-02T15:01:39.975Z",
   "aud": {
     "edad": [
       {
