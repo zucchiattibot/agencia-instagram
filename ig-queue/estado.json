@@ -1,12 +1,7 @@
 {
   "tokenRenovado": "2026-12-26T01:01:43.074Z",
   "latido": "2026-12-31T03:01:42.361Z",
-  "stFranjas": {
-    "2027-01-01 07:30": "ok",
-    "2027-01-01 09:00": "ok",
-    "2027-01-01 17:45": "ok",
-    "2027-01-01 19:45": "ok"
-  },
+  "stFranjas": {},
   "stUsados": [
     "mvig7p62n3p",
     "mvzk7tbtj4y",
@@ -41,7 +36,7 @@
     "my7pip1q0ei",
     "my9e4q1cnd8"
   ],
-  "statsEl": "2027-01-02T02:01:41.956Z",
+  "statsEl": "2027-01-02T03:01:44.188Z",
   "stUltima": {
     "cuando": "2027-01-01T23:02:46.769Z",
     "franja": "19:45",
@@ -49,18 +44,13 @@
     "fallos": 0
   },
   "stChequeo": {
-    "cuando": "2027-01-02T02:01:34.949Z",
+    "cuando": "2027-01-02T03:01:36.787Z",
     "cola": 33,
     "enRepo": 32,
     "pendientes": []
   },
   "fdig": {
-    "franjas": {
-      "2027-01-01 08:00": "omitida",
-      "2027-01-01 12:30": "omitida",
-      "2027-01-01 15:00": "omitida",
-      "2027-01-01 18:00": "omitida"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-ig",
       "mrcmvig01i5uxqlqa-ig",
@@ -156,20 +146,20 @@
     "usadosDia": {},
     "carga": {
       "nivel": 1,
-      "dia": "2027-01-01",
+      "dia": "2027-01-02",
       "extras": [
         "15:00"
       ],
       "motivo": "las estadísticas no justifican cambiar la cantidad",
       "cambio": "2026-12-16"
     },
-    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad). Hay 3 Reels programados hoy (recomendado hasta 2). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 21:15.",
+    "infoCarga": "4 salidas hoy (1 sumada por estadísticas), separadas al menos 2 h; 0 esperando (las estadísticas no justifican cambiar la cantidad).",
     "ultimaProv": "La Nacion",
     "prueba": {
-      "dia": "2027-01-01",
-      "h": "08:00",
-      "de": "21:15",
-      "tramo": "primera mañana"
+      "dia": "2027-01-02",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [],
     "pruebaUlt": "2027-01-01",
@@ -191,9 +181,7 @@
     "aviso": "No hay material nuevo para publicar: cuando cargues publicidad nueva y abras el panel, se suma sola."
   },
   "fdfb": {
-    "franjas": {
-      "2027-01-01 08:00": "omitida"
-    },
+    "franjas": {},
     "usados": [
       "mrcmvjw5vgqq1prmt-fb",
       "mrcmvig01i5uxqlqa-fb",
@@ -297,18 +285,18 @@
     "usadosDia": {},
     "carga": {
       "nivel": 0,
-      "dia": "2027-01-01",
+      "dia": "2027-01-02",
       "extras": [],
       "motivo": "sin estadísticas suficientes: se mantiene tu ritmo",
       "cambio": "2026-11-27"
     },
-    "infoCarga": "1 salida hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo). Prueba de horario hoy: 08:00 (primera mañana) en lugar de 19:45.",
+    "infoCarga": "2 salidas hoy, separadas al menos 2 h; 0 esperando (sin estadísticas suficientes: se mantiene tu ritmo).",
     "ultimaProv": "La Nacion",
     "prueba": {
-      "dia": "2027-01-01",
-      "h": "08:00",
-      "de": "19:45",
-      "tramo": "primera mañana"
+      "dia": "2027-01-02",
+      "h": "",
+      "de": "",
+      "tramo": ""
     },
     "pruebaRec": [],
     "pruebaUlt": "2027-01-01",
@@ -369,12 +357,7 @@
     "my7pip1q0ei": "2026-12-30T23:01:57.350Z",
     "my9e4q1cnd8": "2026-12-31T21:02:35.005Z"
   },
-  "stUsadosDia": {
-    "mxuaef5pppd": "2027-01-01",
-    "mx9ng31s3as": "2027-01-01",
-    "mxajt1qbftd": "2027-01-01",
-    "mwl7awh0ddv": "2027-01-01"
-  },
+  "stUsadosDia": {},
   "autoBase": {},
   "autoPausa": {},
   "autoOptimizacionUltimoChequeo": "2026-12-31T00:02:05.138Z",
@@ -397,7 +380,7 @@
   ],
   "autoOptimizacionUltimoAjuste": "2026-12-09T21:02:33.776Z",
   "stPrueba": {
-    "dia": "2027-01-01",
+    "dia": "2027-01-02",
     "h": "",
     "de": "",
     "tramo": ""
